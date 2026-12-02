@@ -27,8 +27,8 @@
       url: "/ai-sketchbook"
     - title: "Reliable AI Workshops"
       url: "/reliable-ai"
-    - title: "Local LLMs"
-      url: "/local-llms"
+    - title: "Local AI"
+      url: "/ai/local-ai"
 
 
 - title: "Public Scholarship"
