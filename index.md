@@ -11,56 +11,75 @@ nav-below-hero: false
 date: 2024-12-02
 features:
 
-  - title: "Classroom integrations"
-    image: "/assets/images/headers/oil-painting.jpg"
-    text: "We work with instructors to make digital work part of humanities courses without turning the course into a tech demo: collaborative class sites, AI-assisted primary-source projects, public exhibits, maps, audio, and physical models. The goal is students who can direct a digital project, evaluate its outputs, and explain why their choices matter."
-    link: "websites/class-projects"
-    link-text: "Bring students into the work →"
+  - title: "About the studio"
+    image: "/assets/images/headers/DP826009.jpg"
+    text: "The studio keeps a public record of its own thinking: how we approach collaboration, what digital humanities means at UNM, what a year of projects actually produced, and where the work goes next. Our research agenda runs from AI-assisted humanities workflows to digital cultural heritage, tactile pedagogy, open documentation, and community collaboration."
+    link: "/about/ethos"
+    link-text: "How we work →"
     zoom: 110%
+    more:
+      - title: "The Studio"
+        url: "/about/space"
+      - title: "Digital Humanities"
+        url: "/about/digital-humanities"
+      - title: "AY 25-26 in Review"
+        url: "/about/annual-report-25-26"
+      - title: "Future Directions"
+        url: "/about/future-directions"
 
   - title: "AI for humanities research"
-    image: "/assets/images/headers/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg"
-    text: "AI is not a shortcut around humanistic judgment. It is a new research environment that needs close reading, source criticism, provenance, and ethical attention. We build accountable methods for transcription, corpus exploration, image description, structured data, and public research."
-    link: "projects/ai-humanities"
+    image: "/assets/images/headers/eniac-programmers.jpg"
+    text: "AI enables new research workflows that need close reading, source criticism, provenance, and ethical attention. We help scholars develop accountable methods for using AI for research tasks like transcription, paleography, bibliography, and mapping."
+    link: "/ai/humanities-research"
     link-text: "Explore AI + research →"
+    more:
+      - title: "Humanities for AI"
+        url: "/ai/humanities-for-ai"
+      - title: "AI Sketchbook"
+        url: "/ai/sketchbook"
 
-
-  - title: "Research agenda"
-    image: "/assets/images/headers/DP826009.jpg"
-    text: "Amaranth's research program runs from AI-assisted humanities workflows to digital cultural heritage, tactile pedagogy, open documentation, and community collaboration. We experiment carefully, document what happens, and share what we learn before it hardens into boilerplate."
-    link: "studio/future-directions"
-    link-text: "Where we're headed →"
+  - title: "Public scholarship"
+    image: "/assets/images/headers/press.webp"
+    filter: "woodcut"
+    text: "Websites, exhibits, posters, and scroll-driven narratives are forms of argument. We work with instructors and researchers to build them on open infrastructure that the authors own: class sites where students write for readers beyond the instructor, portfolios that move with a scholar between institutions, and projects that stay online long after the semester ends."
+    link: "/public-scholarship/class-projects"
+    link-text: "Bring students into the work →"
     zoom: 110%
-
+    more:
+      - title: "Xanthan"
+        url: "/public-scholarship/xanthan"
+      - title: "Portfolio Websites"
+        url: "/public-scholarship/portfolios"
+      - title: "ScrollStories"
+        url: "/public-scholarship/scrollstories"
+      - title: "Posters"
+        url: "/public-scholarship/posters"
+      - title: "Gallery"
+        url: "/public-scholarship/gallery"
 
   - title: "3D pedagogy"
     image: "/assets/images/headers/com-statue-close.jpg"
-    text: "A 3D print is not automatically pedagogy. It becomes useful when it helps students compare, handle, question, and remember. We study how replicas, terrain models, and scanned objects can make scale, texture, and spatial relationships part of humanities learning."
-    link: "projects/3d-pedagogy"
+    text: "3D printing becomes pedagogically useful when it helps students compare, handle, question, and remember. We study how replicas, terrain models, and scanned objects can make scale, texture, and spatial relationships part of humanities learning."
+    link: "/3d-pedagogy"
     link-text: "Tactile learning →"
-
-  
-  - title: "Making as method"
-    image: "/assets/images/headers/press.webp"
-    filter: "woodcut"
-    text: "Websites, oral histories, podcasts, exhibits, and interactive narratives are not containers for scholarship after the real work is done. They are forms of argument. So are the workflows behind them: documented, version-controlled, reusable records of how knowledge was made."
-    link: "studio/making-as-method"
-    link-text: "Think through form →"
-    zoom: 110%
-
+    more:
+      - title: "3D Prints"
+        url: "/3d-pedagogy/printing"
+      - title: "Objex"
+        url: "/3d-pedagogy/objex"
 
   - title: "Collaborate"
     image: "/assets/images/headers/collaboration.jpg"
-    text: "We work with faculty, students, interdisciplinary teams, and community partners from the first question through the public life of a project. Come early, before the format has hardened. The best conversations are about what the work is trying to discover, teach, preserve, or make possible."
-    link: "collaborate"
+    text: "We work with faculty, students, interdisciplinary teams, and community partners from the moment of their first question through the public life of their project. Come early, before the format has hardened. The best conversations are about what the work is trying to discover, teach, preserve, or make possible."
+    link: "/collaborate"
     link-text: "Collaborate →"
 ---
 
-Amaranth is UNM's digital humanities studio: a research and teaching space where faculty, students, and community partners investigate how digital methods can deepen humanistic inquiry, strengthen public scholarship, and build the digital literacy students need for an AI-shaped world.
+Amaranth is UNM's digital humanities studio: a research and teaching space where faculty, students, and community partners investigate how digital methods can deepen humanistic inquiry, strengthen public scholarship, and build the digital and AI literacy students need.
 {: .lead}
 
 ## What we are here to do
-Amaranth is not a makerspace or a service shop. The equipment, software, and publishing systems matter, but only because they let us ask better questions: How can AI help humanists work across larger archives without giving up interpretive control? What happens when students build public work instead of disposable assignments? How can community projects preserve context, credit, and care? What forms of scholarship become possible when research is designed for readers, listeners, viewers, and participants beyond the classroom?
+Amaranth exists to be much more than a makerspace or a service shop. The equipment, software, and publishing systems matter, but only because they let us ask better questions: How can AI help humanists work across larger archives without giving up interpretive control? What happens when students build public work instead of disposable assignments? How can community projects preserve context, credit, and care? What forms of scholarship become possible when research is designed for readers, listeners, viewers, and participants beyond the classroom?
 
 Our work is deliberately pedagogical. We help people build things, but the deeper goal is capability: students who understand how digital systems shape knowledge; faculty who can integrate emerging methods into courses without surrendering intellectual rigor; community partners who can share materials in forms that remain useful and accountable.
 
@@ -81,15 +100,15 @@ Our work is deliberately pedagogical. We help people build things, but the deepe
         <span>Metahistory</span>
       </a>
       <a href="https://hadas496.github.io/comics-and-Reaganomics-/" class="showcase-thumb">
-        <img src="/assets/images/projects/asylum.png" alt="Arkham Asylum">
+        <img src="/assets/images/projects/asylum.jpg" alt="Arkham Asylum">
         <span>Arkham Asylum</span>
       </a>
       <a href="https://jeseyfried.github.io/medieval-marriages/" class="showcase-thumb">
-        <img src="/assets/images/projects/medieval-marriages.png" alt="Medieval Marriages">
+        <img src="/assets/images/projects/medieval-marriages.jpg" alt="Medieval Marriages">
         <span>Medieval Marriages</span>
       </a>
     </div>
-    <p class="showcase-link"><a href="websites/gallery">See more public projects →</a></p>
+    <p class="showcase-link"><a href="/public-scholarship/gallery">See more public projects →</a></p>
   </div>
 </div>
 <div class="container">
@@ -99,13 +118,10 @@ Our work is deliberately pedagogical. We help people build things, but the deepe
 ## Bring the question early
 Some of the most interesting collaborations start as a half-formed research question, a course you want students to experience differently, a collection that deserves a public life, or a digital method you are not sure how to evaluate. We want to hear about it.
 
-We work alongside you from the first question through the public life of a project: framing the problem, choosing methods, designing assignments or workflows, building iteratively, and deciding how the work should be shared and sustained. Whether it is a class integration, an AI-assisted research project, a community collaboration, or something you have not quite figured out yet, the point is not simply to produce a thing. The point is to learn what the process makes thinkable. [Read more about our studio ethos →](/studio/ethos)
+We work alongside you from the first question through the public life of a project: framing the problem, choosing methods, designing assignments or workflows, building iteratively, and deciding how the work should be shared and sustained. Whether it is a class integration, an AI-assisted research project, a community collaboration, or something you have not quite figured out yet, what matters less is the finished thing and more what the process makes thinkable. [Read more about our studio ethos →](/about/ethos)
 
-{% include callout.html
-  title="Spring 2026 Studio Hours"
-  text="
-- **Tuesdays & Thursdays:** 9:30–11:00 // 12:30–2:00
-- **Wednesdays:** 10:00–12:00
-- Mesa Vista Hall 2068
-- [amaranth@unm.edu](mailto:amaranth@unm.edu) // [book a consultation →](collaborate)
-" %}
+{% include studio-hours.html %}
+
+Find us in Mesa Vista Hall 2068, or [book a consultation →](collaborate)
+
+{% include listserv.html %}

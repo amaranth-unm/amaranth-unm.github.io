@@ -1,14 +1,21 @@
 # Team names, titles and social links
 people:
 - name: Fred Gibbs
-  pic: gibbs.jpg
+  pic: gibbs_bio_photo.jpeg
   position: Director
   bio: Fred sets strategic direction for Amaranth, with a focus on outreach, grant writing, and lowering technical barriers for humanists.
   link: https://fredgibbs.net 
 
 - name: Jonathan Seyfried
   pic: seyfried.jpg
-  position: Studio Manager
-  bio: Jonathan manages the daily operations of the studio, including project management, studio consultations, class visits, and equipment support.
+  position: Studio Co-Manager
+  bio: Jonathan facilitates the daily operations of the studio, including project management, studio consultations, class visits, and equipment support.
   link: https://jonathanseyfried.net
+
+- name: Allie Love
+  pic: love.jpg
+  position: Studio Co-Manager
+  bio: Allie supports the studio’s class projects and daily activities, providing students and faculty with assistance in project development, equipment use, studio resources, and consultations.
+
+  
 
