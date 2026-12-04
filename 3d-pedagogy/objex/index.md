@@ -39,8 +39,17 @@ cards:
 redirect_from: /projects/objex/
 ---
 
-## What photographs miss
+## Gallery of 3D Printed Objex
 
-Each object in this collection is an experiment in what 3D reproduction can reveal that images can't. Scale, texture, the weight of a thing in your hand, the way details read differently when you can rotate them—these are qualities photographs systematically remove. Objex documents what we've printed, what we learned from it, and what questions each object raised.
+## Encounter
+{: .gallery-heading}
 
-{% include card-grid.html %}
+{% assign objex-encounter = site.data.3d-objex | where: "category", "encounter" | sort: "display-order" %}
+{% include feature-blocks.html cards=objex-encounter screenshot=false %}
+
+
+## Inquiry
+{: .gallery-heading}
+
+{% assign objex-inquiry = site.data.3d-objex | where: "category", "inquiry" | sort: "display-order" %}
+{% include feature-blocks.html cards=objex-inquiry screenshot=false %}

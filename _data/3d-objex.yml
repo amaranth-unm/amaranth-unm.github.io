@@ -1,4 +1,4 @@
-# Central data source for 3D print projects.
+# Central data source for 3D printed objects.
 # category: encounter | inquiry | comparison
 # featured: true → appears in gallery
 # display-order: controls sort order within each category
@@ -30,3 +30,7 @@
     - 3D printable files generated using AI
   category: inquiry
   featured: true
+
+  # Comparison
+
+  

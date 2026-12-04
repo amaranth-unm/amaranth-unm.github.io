@@ -17,15 +17,5 @@ alternate right to left orientations for gallery of projects
 
 
 
-## Encounter
-{: .gallery-heading}
 
-{% assign class_sites = site.data.3d-objex | where: "category", "encounter" | sort: "display-order" %}
-
-
-## Inquiry
-{: .gallery-heading}
-
-{% assign portfolio_sites = site.data.3d-objex | where: "category", "inquiry" | sort: "display-order" %}
-{% include feature-blocks.html cards=class_sites screenshot=true %}
 
