@@ -6,7 +6,7 @@
 # Encounter
 
 - title: Notre Dame de Paris
-  thumbnail: /3d-pedagogy/objex/images/notre-dame-top-1.jpg
+  thumbnail: images/notre-dame-top-1.jpg
   display-order: 1
   description: A 3D model of the famous cathedral in the heart of Paris.
   features:
@@ -21,7 +21,7 @@
   # Inquiry
 
 - title: IUD made in Mexico in the 1970s
-  thumbnail: /3d-pedagogy/objex/images/iud-1.jpg
+  thumbnail: images/iud-1.jpg
   display-order: 1
   description: A simulation of an IUD made in two materials
   features:
@@ -33,4 +33,3 @@
 
   # Comparison
 
-  
