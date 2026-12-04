@@ -1,0 +1,32 @@
+# Central data source for 3D print projects.
+# category: encounter | inquiry | comparison
+# featured: true → appears in gallery
+# display-order: controls sort order within each category
+
+# Encounter
+
+- title: Notre Dame de Paris
+  thumbnail: /3d-pedagogy/objex/images/notre-dame-top-1.jpg
+  display-order: 1
+  description: A 3D model of the famous cathedral in the heart of Paris.
+  features:
+    - The compressed scale illuminates architectural detail
+    - Intricate overhangs printed without support material
+    - A stone-like filament adds texture
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/notredame
+  link-text: "Learn More →"
+  category: encounter
+  featured: true
+
+  # Inquiry
+
+- title: IUD made in Mexico in the 1970s
+  thumbnail: /3d-pedagogy/objex/images/iud-1.jpg
+  display-order: 1
+  description: A simulation of an IUD made in two materials
+  features:
+    - This replica provides additional insight into the manufacturing process
+    - The original object survives only in 2D diagrams
+    - 3D printable files generated using AI
+  category: inquiry
+  featured: true

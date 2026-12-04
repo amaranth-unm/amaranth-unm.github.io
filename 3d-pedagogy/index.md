@@ -27,6 +27,15 @@ cards:
 redirect_from: /projects/3d-pedagogy/
 ---
 
+
+
+## Imagining 3D as the New 2D
+
+In the 1930s, the use of 35mm slide carousels became widely adopted by university faculty in their teaching. After almost a century of incorporating images into lectures, we now have the opportunity to introduce 3D objects. With the decrease in price of 3D printers to the range of $200-$400, 3D printed objects are now easy to produce for teaching and research. Perhaps within the next decade, instructors will regularly bring a totebag full of 3D printed objects to each class meeting.
+
+
+
+
 3D printing can struggle with object fidelity, but it still gives students tactile experience with material culture, physical comparisons that photos fail to capture, and new perspectives on landscape.
 {: .lead} 
 
