@@ -28,5 +28,16 @@ How does transforming space, scale, or dimensionality change historical understa
 ## Inquiry
 {: .gallery-heading}
 
+How can the fabrication of a new artifact reframe historical analysis and challenge narratives?
+
 {% assign objex-inquiry = site.data.3d-objex | where: "category", "inquiry" | sort: "display-order" %}
 {% include feature-blocks.html cards=objex-inquiry screenshot=false %}
+
+
+## Comparison
+{: .gallery-heading}
+
+How can 3D models communicate historical information through juxtaposition?
+
+{% assign objex-inquiry = site.data.3d-objex | where: "category", "comparison" | sort: "display-order" %}
+{% include feature-blocks.html cards=objex-comparison screenshot=false %}

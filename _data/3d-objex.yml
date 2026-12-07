@@ -28,9 +28,22 @@
   category: encounter
   featured: true
 
+- title: Chalchiuhtlicue
+  thumbnail: images/chalchiuhtlicue-temp.jpg
+  display-order: 3
+  description: A 3D model of the Teotihuacán goddess Chalchiuhtlicue.
+  features:
+    - The actual size of the original object is a surprise, especially since it was found half-buried in the ground.
+    - The statue was excavated in the late nineteenth century and is now in the Museo Nacional de Antropología in Mexico City.
+    - Printing with a stone-like filament adds texture.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/chalchiuhtlicue
+  link-text: "Learn More →"
+  category: encounter
+  featured: true
+
 - title: 3D Map of Contemporary Venice
   thumbnail: images/venice.jpg
-  display-order: 2
+  display-order: 3
   description: A 3D model of contemporary Venice, Italy.
   features:
     - The model, printed in three filament colors, captures the city's unique architecture and waterways.
@@ -38,7 +51,32 @@
   category: encounter
   featured: true
 
-  # Inquiry
+- title: Brad and Chad
+  thumbnail: images/brad-and-chad-together.jpg
+  display-order: 3
+  description: Demonstrating the concept of memento mori.
+  features:
+    - An instructor with the History Department reached out to us to create a 3D model of a skull for a class.
+    - The 3D model, mostly anatomically correct, was available on Thingiverse.com.
+    - We printed it in a shiny bronze filament.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/skull
+  link-text: "Learn More →"
+  category: encounter
+  featured: true
+
+- title: Monument to Victims of Communism
+  thumbnail: images/anticommunist.png
+  display-order: 4
+  description: This model highlights the potential for capturing the texture of the original object.
+  features:
+    - The 3D model file came from Scan the World on Myminifactory.com.
+    - The original monument is located in London.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/anticommunist
+  link-text: "Learn More →"
+  category: encounter
+  featured: true  
+
+# Inquiry
 
 - title: IUD made in Mexico in the 1970s
   thumbnail: images/iud-1.png
@@ -51,21 +89,34 @@
   category: inquiry
   featured: true
 
-  # Comparison
+- title: Teotihuacán jaguars
+  thumbnail: images/jag-draft2.jpg
+  display-order: 3
+  description: Printing at varying levels of detail.
+  features:
+    - Print detail settings can alter the appearance of the same 3D model.
+    - You can find the versions of the jaguar models in the Amaranth Studio.
+    - We created the 3D model using our Revopoint POP3 scanner.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/jaguars
+  link-text: "Learn More →"
+  category: encounter
+  featured: true
 
-- title: Mesoamerican Pyraminds
+# Comparison
+
+- title: Mesoamerican Pyramids
   thumbnail: images/pyramid-series.png
   display-order: 1
   description: A series of Mesoamerican pyramids printed in proportional scale.
   features:
     - These models allow for a comparison of the different styles and construction methods used by the Maya, Aztec, and other Mesoamerican civilizations.
     - The models were available from Printables.com.
-  category: inquiry
+  category: comparison
   featured: true
 
 - title: WWI Monuments
   thumbnail: images/3-monuments.png
-  display-order: 1
+  display-order: 2
   description: Part of our Critical Fabrication project.
   features:
     - These three monuments were unusual in that they featured women.
