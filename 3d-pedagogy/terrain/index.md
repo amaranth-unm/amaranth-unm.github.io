@@ -5,6 +5,9 @@ subtitle:
 author: Jonathan Seyfried
 date: 2025-08-04
 header-image: /assets/images/headers/cliff-dwellings.jpg
+header-tier: section
+header-title: "Printing Terrain in 3D"
+
 redirect_from: /projects/3d-pedagogy/terrain/
 ---
 

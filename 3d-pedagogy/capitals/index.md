@@ -5,6 +5,8 @@ subtitle:
 author: Jonathan Seyfried
 date: 2025-06-19
 header-image: /assets/images/headers/capitals.jpg
+header-tier: section
+header-title: "Medieval Capitals"
 redirect_from: /projects/3d-pedagogy/capitals/
 ---
 

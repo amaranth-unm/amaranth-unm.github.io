@@ -7,6 +7,7 @@
 - title: WWI Monuments
   thumbnail: images/wwi-composite.jpg
   display-order: 1
+  position: top
   description: Claude.ai generated a composite of WWI monuments in England and Germany.
   features:
     - The project examined representations of gender in WWI monuments.
@@ -19,6 +20,7 @@
 
 - title: Ancient Mesopotamian Cylinder Seals
   thumbnail: images/cylinder-seal.jpg
+  position: top
   display-order: 2
   description: A replica of the seal of Queen Puabi of Ur
   features:
@@ -45,7 +47,7 @@
 
 - title: Terrain
   thumbnail: images/acrylic-terrain.jpg
-  display-order: 3
+  display-order: 4
   description: A set of 3D printed terrain models, showcasing various geographical features.
   features:
     - The terrain models are printed in a scale that allows for detailed examination.
