@@ -36,7 +36,7 @@ The most interesting 3D work focuses on process. A useful object may begin with 
 
 The above process connects 3D pedagogy to Amaranth's larger research agenda. Scanning and modeling 3D objects creates records that can support a range of other outputs:  visual analysis, AI-assisted comparison, public documentation, and physical replicas. Teaching and community use reveal what the object actually helps people understand.
 
-The projects below document some of our experiments with 3D printing for teaching and learning. We hope they spark ideas for how physical replicas might support your own courses and research.
+The sections below document some of our experiments with 3D printing for teaching and learning. We hope they spark ideas for how physical replicas might support your own courses and research.
 
 {% include card-list.html
 cards = page.cards
