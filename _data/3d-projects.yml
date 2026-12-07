@@ -1,0 +1,30 @@
+# Central data source for 3D print projects.
+# category: encounter | inquiry | comparison
+# featured: true → appears in gallery
+# display-order: controls sort order within each category
+
+
+- title: WWI Monuments
+  thumbnail: images/wwi-composite.jpg
+  display-order: 1
+  description: We used Claude.ai to generate a composite of WWI monuments in England and Germany.
+  features:
+    - The 
+    - In
+    - A 
+  link: https://amaranth.unm.edu/3d-pedagogy/wwi-monuments
+  link-text: "Learn More →"
+  featured: true
+
+
+- title: Medieval Capitals
+  thumbnail: /assets/images/site/capitals-together-small.jpg
+  display-order: 1
+  description: A set of 3D printed capitals from the medieval period, demonstrating the transition from Romanesque to Gothic styles.
+  features:
+    - The capitals are printed in a scale that allows for examination of their carvings.
+    - By comparing the capitals side by side, students can observe stylistic differences and similarities.
+    - 3D printable files were already available for each capital.
+  link: https://amaranth.unm.edu/3d-pedagogy/capitals
+  link-text: "Learn More →"
+  featured: true
