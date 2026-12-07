@@ -39,5 +39,5 @@ How can the fabrication of a new artifact reframe historical analysis and challe
 
 How can 3D models communicate historical information through juxtaposition?
 
-{% assign objex-inquiry = site.data.3d-objex | where: "category", "comparison" | sort: "display-order" %}
+{% assign objex-comparison = site.data.3d-objex | where: "category", "comparison" | sort: "display-order" %}
 {% include feature-blocks.html cards=objex-comparison screenshot=false %}
