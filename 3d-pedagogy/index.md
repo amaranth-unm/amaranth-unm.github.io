@@ -34,14 +34,15 @@ redirect_from: /projects/3d-pedagogy/
 In the 1930s, the use of 35mm slide carousels became widely adopted by university faculty in their teaching. After almost a century of incorporating images into lectures, we now have the opportunity to introduce 3D objects. With the decrease in price of 3D printers to the range of $200-$400, 3D printed objects are now easy to produce for teaching and research. Perhaps within the next decade, instructors will regularly bring a totebag full of 3D printed objects to each class meeting.
 
 
-{% include images/figure-wrap.html
-  image-path="/assets/images/3d-objex/amaranth-medieval-faire.jpg"
+{% include figure.html
+  class="left"
+  width="40%"
   caption="At our display at the Medieval Faire, participants manipulated 3D-printed decorations to learn about marginalia in medieval manuscripts."
   alt-text="The Amaranth Studio display at the 2026 UNM Medieval Faire."
-  image-position="right"
-  image-width="45%"
-  text="When studying material culture---artifacts, architecture, monuments, terrain---the physical qualities of objects often matter as much as their appearance. Holding a palm-sized replica of a 20-foot statue raises immediate questions about scale and presence. Arranging a series of architectural details side by side reveals stylistic differences that verbal descriptions struggle to convey."
+  image-path="/assets/images/3d-objex/amaranth-medieval-faire.jpg"
 %}
+When studying material culture---artifacts, architecture, monuments, terrain---the physical qualities of objects often matter as much as their appearance. Holding a palm-sized replica of a 20-foot statue raises immediate questions about scale and presence. Arranging a series of architectural details side by side reveals stylistic differences that verbal descriptions struggle to convey.
+
 
 
 
