@@ -43,9 +43,6 @@ In the 1930s, the use of 35mm slide carousels became widely adopted by universit
 %}
 When studying material culture---artifacts, architecture, monuments, terrain---the physical qualities of objects often matter as much as their appearance. Holding a palm-sized replica of a 20-foot statue raises immediate questions about scale and presence. Arranging a series of architectural details side by side reveals stylistic differences that verbal descriptions struggle to convey.
 
-
-
-
 Terrain maps printed with exaggerated elevation make geographic relationships tangible in ways that flat screens simply cannot. These aren't replacements for original artifacts or fieldwork, but they offer something valuable: a hands-on way to engage with material that would otherwise remain distant or abstract.
 
 ## From scan to classroom
@@ -60,7 +57,7 @@ The most interesting 3D work focuses on process. A useful object may begin with 
 %}
 The above process connects 3D pedagogy to Amaranth's larger research agenda. Scanning and modeling 3D objects creates records that can support a range of other outputs:  visual analysis, AI-assisted comparison, public documentation, and physical replicas. Teaching and community use reveal what the object actually helps people understand.
 
-The sections below document some of our experiments with 3D printing for teaching and learning. We hope they spark ideas for how physical replicas might support your own courses and research.
+The sections below document some of our experiments with 3D printing for teaching and learning. The **Projects** section features our 3D pedagogy case studies. The **Objex** collection contains a variety of objects printed in the Studio, each showing a different aspect of the 3D printing process. We hope what you see here sparks ideas for how physical replicas might support your own courses and research.
 
 {% include card-list.html
 cards = page.cards

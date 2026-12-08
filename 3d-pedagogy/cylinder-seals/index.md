@@ -22,5 +22,5 @@ We found the 3D model for this project on a popular repository, Thingiverse, so 
   width="90%"
   caption="The poster we made to explain the cylinder seal tactile pedagogy project."
   alt-text="The poster we made to explain the cylinder seal tactile pedagogy project."
-  image-path="/assets/images/3d-objex/cylinder-poster.jpeg"
+  image-path="images/cylinder-poster.jpeg"
 %}
