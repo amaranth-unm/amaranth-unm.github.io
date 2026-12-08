@@ -51,6 +51,13 @@ Terrain maps printed with exaggerated elevation make geographic relationships ta
 ## From scan to classroom
 The most interesting 3D work focuses on process. A useful object may begin with a scan, a model from a cultural heritage repository, a terrain dataset, or a research question from an instructor. From there, the work becomes interpretive: what details matter, what scale teaches best, what gets lost in reproduction, what context students need, and whether the object should travel beyond the classroom.
 
+{% include figure.html
+  class="right"
+  width="30%"
+  caption="A multi-filament print of northern Mexico and the southwest USA."
+  alt-text="The 3D printer at Amaranth Studio printing a terrain model of the southwest."
+  image-path="/assets/images/3d-objex/printing-3d-sw.jpg"
+%}
 The above process connects 3D pedagogy to Amaranth's larger research agenda. Scanning and modeling 3D objects creates records that can support a range of other outputs:  visual analysis, AI-assisted comparison, public documentation, and physical replicas. Teaching and community use reveal what the object actually helps people understand.
 
 The sections below document some of our experiments with 3D printing for teaching and learning. We hope they spark ideas for how physical replicas might support your own courses and research.
