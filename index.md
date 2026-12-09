@@ -27,14 +27,16 @@ features:
       - title: "Future Directions"
         url: "/about/future-directions"
 
-  - title: "AI for humanities research"
+  - title: "AI in research and teaching"
     image: "/assets/images/headers/eniac-programmers.jpg"
-    text: "AI enables new research workflows that need close reading, source criticism, provenance, and ethical attention. We help scholars develop accountable methods for using AI for research tasks like transcription, paleography, bibliography, and mapping."
+    text: "How much can you trust an AI transcription of a handwritten letter? What happens when students ask three historians to argue over coffee? In the AI Workbench we compare notes on research. In the AI Sketchbook we trade ideas for teaching."
     link: "/ai/humanities-research"
     link-text: "Explore AI + research →"
     more:
       - title: "Humanities for AI"
         url: "/ai/humanities-for-ai"
+      - title: "AI Workbench"
+        url: "/ai-workbench/"
       - title: "AI Sketchbook"
         url: "/ai/sketchbook"
 
