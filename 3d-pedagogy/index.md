@@ -22,7 +22,7 @@ cards:
 redirect_from: /projects/3d-pedagogy/
 ---
 
-3D pedagogy means moving beyond making replicas. 
+3D pedagogy means moving beyond replicas. 
 {: .lead} 
 
 ## Critical Fabrication
@@ -57,7 +57,7 @@ The most interesting 3D work focuses on process. A useful object may begin with 
 %}
 The above process connects 3D pedagogy to Amaranth's larger research agenda. Scanning and modeling 3D objects creates records that can support a range of other outputs:  visual analysis, AI-assisted comparison, public documentation, and physical replicas. Teaching and community use reveal what the object actually helps people understand.
 
-The sections below document some of our experiments with 3D printing for teaching and learning. The **Projects** section features our 3D pedagogy case studies. The **Objex** collection contains a variety of objects printed in the Studio, each showing a different aspect of the 3D printing process. We hope what you see here sparks ideas for how physical replicas might support your own courses and research.
+The sections below document some of our experiments with 3D printing for teaching and learning. The **Projects** section features our 3D pedagogy case studies. The **Objex** section contains a variety of objects printed in the Studio, each showing a different aspect of the 3D printing process. We hope what you see here sparks ideas for how physical replicas might support your own courses and research.
 
 {% include card-list.html
 cards = page.cards

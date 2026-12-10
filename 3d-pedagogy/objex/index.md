@@ -9,18 +9,14 @@ header-filter: photo
 redirect_from: /projects/objex/
 ---
 
-Each week we add to our collection of models printed in the Studio. We playfully title this collection Objex with an X to emphasize the artificiality of the models. Some of these prints originated from scans of things in the real world and others came into existence as AI-generated renderings.
+When the digital becomes physical
 {: .lead} 
 
-
-{% assign objex-encounter = site.data.3d-objex | where: "category", "encounter" | sort: "display-order" %}
-{% include feature-blocks.html cards=objex-encounter screenshot=false %}
+Each week we add to our collection of models printed in the Studio. We playfully title this collection Objex with an X to emphasize the artificiality of the models. Some of these prints originated from scans of things in the real world and others came into existence as AI-generated renderings.
 
 
+{% assign objex-placeholder = site.data.3d-objex | where: "category", "placeholder" | sort: "display-order" %}
+{% include feature-blocks.html cards=objex-placeholder screenshot=false %}
 
-{% assign objex-inquiry = site.data.3d-objex | where: "category", "inquiry" | sort: "display-order" %}
-{% include feature-blocks.html cards=objex-inquiry screenshot=false %}
 
 
-{% assign objex-comparison = site.data.3d-objex | where: "category", "comparison" | sort: "display-order" %}
-{% include feature-blocks.html cards=objex-comparison screenshot=false %}
