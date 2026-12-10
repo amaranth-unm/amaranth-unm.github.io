@@ -1,0 +1,129 @@
+# Central data source for 3D printed objects.
+# category: encounter | inquiry | comparison
+# featured: true → appears in gallery
+# display-order: controls sort order within each category
+
+# Encounter
+
+- title: Notre Dame de Paris
+  thumbnail: images/notre-dame-top-1.jpg
+  display-order: 1
+  description: A 3D model of the famous cathedral in the heart of Paris.
+  features:
+    - The compressed scale illuminates architectural detail
+    - Intricate overhangs printed without support material
+    - A stone-like filament adds texture
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/notredame
+  link-text: "Learn More →"
+  category: placeholder
+  featured: true
+
+- title: Jewish Quarter of Medieval Worms
+  thumbnail: images/jewish-quarter.jpg
+  display-order: 2
+  description: A 3D model of the Jewish Quarter in Medieval Worms, Germany.
+  features:
+    - The model captures the centrality of the synagogue in the community.
+    - The model was created as part of an archeological project to document the Jewish Quarter.
+  category: placeholder
+  featured: true
+
+- title: Chalchiuhtlicue
+  thumbnail: images/chalchiuhtlicue-temp.jpg
+  display-order: 3
+  position: top
+  description: A 3D model of the Teotihuacán goddess Chalchiuhtlicue.
+  features:
+    - The actual size of the original object is a surprise, especially since it was found half-buried in the ground.
+    - The statue was excavated in the late nineteenth century and is now in the Museo Nacional de Antropología in Mexico City.
+    - Printing with a stone-like filament adds texture.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/chalchiuhtlicue
+  link-text: "Learn More →"
+  category: placeholder
+  featured: true
+
+- title: 3D Map of Contemporary Venice
+  thumbnail: images/venice.jpg
+  display-order: 4
+  description: A 3D model of contemporary Venice, Italy.
+  features:
+    - The model, printed in three filament colors, captures the city's unique architecture and waterways.
+    - The model was created using the webapp Miniskyline.com.
+  category: placeholder
+  featured: true
+
+- title: Brad and Chad
+  thumbnail: images/brad-and-chad-together.jpg
+  display-order: 5
+  description: Demonstrating the concept of memento mori.
+  features:
+    - An instructor with the History Department reached out to us to create a 3D model of a skull for a class.
+    - The 3D model, mostly anatomically correct, was available on Thingiverse.com.
+    - We printed it in a shiny bronze filament.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/skull
+  link-text: "Learn More →"
+  category: placeholder
+  featured: true
+
+- title: Monument to Victims of Communism
+  thumbnail: images/anticommunist.png
+  display-order: 6
+  description: This model highlights the potential for capturing the texture of the original object.
+  features:
+    - The 3D model file came from Scan the World on Myminifactory.com.
+    - The original monument is located in London.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/anticommunist
+  link-text: "Learn More →"
+  category: placeholder
+  featured: true  
+
+# Inquiry
+
+- title: IUD made in Mexico in the 1970s
+  thumbnail: images/iud-1.png
+  display-order: 7
+  description: A simulation of an IUD made in two materials.
+  features:
+    - This replica provides additional insight into the manufacturing process
+    - The original object survives only in 2D diagrams
+    - 3D printable files generated using AI
+  category: placeholder
+  featured: true
+
+- title: Teotihuacán jaguars
+  thumbnail: images/jag-draft-2.jpg
+  display-order: 8
+  description: Printing at varying levels of detail.
+  features:
+    - Print detail settings can alter the appearance of the same 3D model.
+    - You can find the versions of the jaguar models in the Amaranth Studio.
+    - We created the 3D model using our Revopoint POP3 scanner.
+  link: https://amaranth.unm.edu/3d-pedagogy/objex/jaguars
+  link-text: "Learn More →"
+  category: placeholder
+  featured: true
+
+# Comparison
+
+- title: Mesoamerican Pyramids
+  thumbnail: images/pyramid-series.png
+  display-order: 9
+  description: A series of Mesoamerican pyramids printed in proportional scale.
+  features:
+    - These models allow for a comparison of the different styles and construction methods used by the Maya, Aztec, and other Mesoamerican civilizations.
+    - The models were available from Printables.com.
+  category: placeholder
+  featured: true
+
+- title: WWI Monuments
+  thumbnail: images/3-monuments.png
+  display-order: 10
+  description: Part of our Critical Fabrication project.
+  features:
+    - These three monuments were unusual in that they featured women.
+    - The memorial on the left caused great controversy because town leaders objected to the subordinate position of the soldiers to a female figure.
+    - The AI-generated 3D file for the righthand monument removed the woman's clenched fist and angry facial expression.
+  link: https://amaranth.unm.edu/3d-pedagogy/wwi-monuments
+  link-text: "Learn More →"
+  category: placeholder
+  featured: true

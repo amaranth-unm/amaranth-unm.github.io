@@ -258,6 +258,12 @@ body > .container {
   flex-direction: row-reverse;
 }
 
+/* Alternate image/text sides automatically for plain feature blocks
+   (screenshot mode already does this via .feature-block-screenshot:nth-child(even)) */
+.feature-block:not(.feature-block-screenshot):nth-child(even) {
+  flex-direction: row-reverse;
+}
+
 .feature-block-image {
   flex: 0 0 45%;
   height: 280px;

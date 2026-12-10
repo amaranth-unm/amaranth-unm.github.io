@@ -52,9 +52,9 @@
 
 - title: "3D Pedagogy"
   items:
-    - title: "Tactile Learning"
+    - title: "Critical Fabrication"
       url: "/3d-pedagogy"
-    - title: "3D Prints"
-      url: "/3d-pedagogy/printing"
+    - title: "Projects"
+      url: "/3d-pedagogy/3d-projects"
     - title: "Objex"
       url: "/3d-pedagogy/objex"
