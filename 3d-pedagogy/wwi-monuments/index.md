@@ -14,7 +14,14 @@ redirect_from: /projects/3d-pedagogy/wwi-monuments/
 Analyzing thousands of photos would take a human researcher months to accomplish, but generative AI created a composite in about an hour. 
 {: .lead} 
 
-For this project, we combined two of Amaranth's research areas. We wanted to use both 3D printing and generative AI to see if we could get an interesting new angle on the question of how WWI memorials reflected gender norms of the 1920s. A lot of scholarhip has already been done on some of the iconoclastic WWI memorials, such as the one created by Käthe Kollwitz. If we had the results of a comparison of gendered representations in the memorials at scale, we could gain a deeper understanding of radicalism Kollwitz's memorial.
+{% include figure.html
+  class="right"
+  width="30%"
+  caption="Memorial sculpture titled 'Grieving Parents' by Käthe Kollwitz, completed in the early 1930s."
+  alt-text="A photo of the memorial sculpture titled 'Grieving Parents' by Käthe Kollwitz, completed in the early 1930s."
+  image-path="images/kollwitz-actual-2.png"
+%}
+For this project, we combined two of Amaranth's research areas. We wanted to use both 3D printing and generative AI to see if we could get an interesting new angle on the question of how WWI memorials reflected gender norms of the 1920s and 1930s. A lot of scholarhip has already been done on some of the iconoclastic WWI memorials, such as the one created by Käthe Kollwitz. If we had the results of a comparison of gendered representations in the memorials at scale, we could gain a deeper understanding of radicalism Kollwitz's memorial.
 
 # The Volume and Uniformity of WWI Memorials
 

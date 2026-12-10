@@ -20,7 +20,6 @@ The projects highlight a distinction between replicating historical objects and 
 
 In different ways the projects also address history communication and how to reach a variety public history audiences.
 
-## 3D Projects
 
 {% assign 3d-projects = site.data.3d-projects | sort: "display-order" %}
 {% include feature-blocks.html cards=3d-projects screenshot=false %}
