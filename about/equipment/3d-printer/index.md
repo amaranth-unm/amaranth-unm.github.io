@@ -1,13 +1,14 @@
 ---
 layout: base
 title: 3D Printer
+description: "The Amaranth studio at UNM has an Anycubic Kobra 3 that prints with up to four filaments at once. Start here to find our 3D printing guides."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-06-19
 redirect_from: /equipment/3d-printer/
+header-id: 3d-printer
+header-parent: /about/space#whats-here
 ---
-
-## 3D Printer
 
 {% include figure.html
   class="center"

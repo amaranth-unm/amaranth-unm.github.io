@@ -1,0 +1,125 @@
+# Sizes are the source dimensions. Keep the complete sheet visible in each pairing.
+# The six WPA reproductions and the Vitascope come from the Library of Congress
+# Free to Use and Reuse sets "WPA Posters" and "Poster Parade".
+lettering:
+  - title: The Vacation Reading Club
+    image: /assets/images/posters/vacation-reading.jpg
+    width: 703
+    height: 1024
+    alt: "A yellow ribbon winds out of a library book, circles a blue and white target and carries the title along its curve."
+    note: "The title takes the long way around the target. The two words that tell you what to do fit neatly inside it."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/98510373/
+  - title: In March
+    image: /assets/images/posters/in-march.jpg
+    width: 688
+    height: 1024
+    alt: "A reader in a blue coat strides through a gust of books labeled Austen, Dickens, Tolstoy and other authors."
+    note: "A reading list blew off somebody’s desk. Imagine how much less windy March would be if all the authors’ names lined up."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/98507722/
+  - title: National Letter Writing Week
+    image: /assets/images/posters/letter-writing.jpg
+    width: 699
+    height: 1024
+    alt: "A mail carrier hurries along between two slanting lines of lettering, an envelope in one hand."
+    note: "The headline and the line at the bottom lean at the same angle. Even the date seems to be in a hurry."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/98508422/
+  - title: Bands on Parade
+    image: /assets/images/posters/bands-on-parade.jpg
+    width: 711
+    height: 1024
+    alt: "The title marches around a tall band hat against a yellow circle. The event date runs down the right edge."
+    note: "The hat gets most of the page. The words have to go around it, which turns out to be a pretty good way to suggest a parade."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/98508363/
+
+journal:
+  - title: "Pierre Bonnard · 1894"
+    image: /assets/images/posters/bonnard-revue.jpg
+    width: 695
+    height: 893
+    alt: "Bonnard’s La Revue blanche. Tall pale letters run across the dark coats of a woman and a child in front of a wall of notices."
+    credit: Cleveland Museum of Art
+    source: https://www.clevelandart.org/art/2009.556
+  - title: "Henri de Toulouse-Lautrec · 1895"
+    image: /assets/images/posters/lautrec-revue.jpg
+    width: 800
+    height: 1102
+    alt: "Toulouse-Lautrec’s La Revue blanche. The title fills the space beside a woman’s plumed hat, above her blue dress with orange dots."
+    credit: Wikimedia Commons
+    source: https://commons.wikimedia.org/wiki/File:Lautrec_la_revue_blanche_(poster)_1895.jpg
+
+photography:
+  - title: Photography Exhibition
+    image: /assets/images/posters/photography-exhibition.jpg
+    width: 653
+    height: 1024
+    alt: "A black bellows camera above a tilted photograph of a city. A vertical white line connects the lens to a building."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/98507251/
+  - title: Sioux City Camera Club
+    image: /assets/images/posters/camera-club.jpg
+    width: 673
+    height: 1024
+    alt: "A geometric figure holds a camera up to one eye. A vertical line splits the face, lens and background into light and dark."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/96510383/
+
+audience:
+  - title: "Edison’s Greatest Marvel · 1896"
+    image: /assets/images/posters/vitascope.jpg
+    width: 1024
+    height: 774
+    alt: "A beam of light passes over a seated audience to an enormous framed image of dancers. The words The Vitascope fill the bottom edge."
+    credit: Library of Congress
+    source: https://www.loc.gov/item/2003689462/
+  - title: "Divan Japonais · 1892–93"
+    image: /assets/images/posters/divan-japonais.jpg
+    width: 473
+    height: 625
+    alt: "A spectator in a black dress dominates Toulouse-Lautrec’s café scene. Only the singer’s long black gloves and part of her dress show at upper left."
+    credit: The Metropolitan Museum of Art
+    source: https://www.metmuseum.org/art/collection/search/334197
+
+# From UNM's Spatial Humanities Working Group site (spatialhumanities-unm.github.io).
+# Names in the lecture credits refer to the speakers.
+lectures:
+  - title: Atmo-Orientalism
+    image: /assets/images/posters/atmo-orientalism.jpg
+    width: 800
+    height: 1035
+    alt: "Fragments of streets and shop signs form the outline of a nose on white paper."
+    note: "From across the room you see a nose. Move closer and you can read the shop signs. How else might you picture the smell of a neighborhood?"
+    credit: A talk by Hsuan Hsu
+  - title: Creating Space
+    image: /assets/images/posters/creating-space.jpg
+    width: 768
+    height: 994
+    alt: "An orange and violet portrait fills the sheet. A streetscape appears across the woman’s shoulders."
+    note: "Put the portrait beside the street and you have two illustrations. Lay one over the other and you’ve started an argument about a writer and her surroundings."
+    credit: A talk by Julie Williams
+  - title: Bridging the Florida Keys
+    image: /assets/images/posters/florida-keys.jpg
+    width: 750
+    height: 971
+    alt: "A repeating pattern of Florida outlines, trains, keys and bridges is interrupted by the title and the event information."
+    note: "A train, a bridge, a key, a state. Once you’ve spotted the pattern, the interruption is practically an instruction to read."
+    credit: A talk by K. Maria D. Lane
+
+studio:
+  - title: Tactile Pedagogy
+    image: /3d-pedagogy/cylinder-seals/images/cylinder-poster.jpeg
+    width: 2880
+    height: 4320
+    alt: "A Mesopotamian cylinder appears beside its unrolled impressions. The last row shows the replica and its impression in red modeling dough."
+    credit: Explore the cylinder seal project
+    source: /3d-pedagogy/cylinder-seals/
+  - title: Critical Fabrication
+    image: /3d-pedagogy/wwi-monuments/images/monuments-poster.png
+    width: 1224
+    height: 1836
+    alt: "A grid of First World War memorials gives way to a single comparison of two sculpted figures on pedestals."
+    credit: Explore the monuments project
+    source: /3d-pedagogy/wwi-monuments/

@@ -1,14 +1,19 @@
 ---
 layout: base
 title: 3D Printing Filament
+header-breadcrumb: "Filament"
+description: "What 3D prints are made of, starting with the blob of PLA filament the printer throws away before every job."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-12
+header-title: "Weird Coils Shot Into the Air"
+header-id: weird-coils-shot-into-the-air
+header-note: "The first thing the printer makes goes straight into the discard pile."
 header-image: /assets/images/headers/extrusion-tub.jpg
+header-caption: "Our tub of discarded filament. The printer ejects a small coil of plastic before every print, and they add up."
 redirect_from: /projects/objex/filament
 ---
 
-# Weird Coils Shot Into the Air
 At first glance, 3D printing appears to make something out of nothing. But of course, that's not the case at all. Our 3D models are printed using a material called polylactic acid, PLA for short. To explain a little more about this material, we're starting in an unlikely place: the discard pile.
 
 If you watch the Anycubic Kobra 3 start a print job, you'll experience the unexpected launch of a blob from a little tray on its right side. Before laying filament down on the build plate, the printer tests the filament to make sure its speed and composition matches the programming in the print file. The test material then gets discarded. But we decided to keep it as a way to start the conversation about the material used to make 3D prints.

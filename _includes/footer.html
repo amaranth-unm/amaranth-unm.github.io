@@ -1,38 +1,23 @@
-<footer class="site-footer bg-dark text-light py-5 mt-5">
-  <div class="container">
-    <div class="row row-cols-2 row-cols-md-5 g-4">
-
-      {% for section in site.data.top-nav %}
-        <div class="col">
-          <h4 class="footer-heading">{{ section.title }}</h4>
-          <ul class="footer-list">
-            {% for item in section.items %}
-              {% unless item.divider or item.hidden or item.disabled %}
-                <li><a href="{{site.baseurl}}{{ item.url }}">{{ item.title }}</a></li>
-              {% endunless %}
-            {% endfor %}
-          </ul>
-        </div>
-      {% endfor %}
-
+<footer class="site-footer">
+  <div class="colophon">
+    <div class="colophon-identity">
+      <a class="colophon-brand" href="{{ '/' | relative_url }}">amaranth</a>
+      digital humanities studio<br>
+      <a href="https://www.unm.edu/">University of New Mexico</a>
     </div>
-
-    <hr class="my-4">
-
-    <div class="footer-bottom">
-      <div class="footer-bottom-brand">
-        <span class="footer-brand">amaranth</span>
-        <span class="footer-sep">·</span>
-        <span>Expanding digital horizons in the humanities</span>
-        <span class="footer-sep">·</span>
-        <span>Made with <span style="color: var(--unm-cherry)">&hearts;</span> in ABQ</span>
-      </div>
-      <div class="footer-bottom-contact">
-        <a href="mailto:amaranth@unm.edu">amaranth@unm.edu</a>
-        <span class="footer-sep">·</span>
-        <span>Mesa Vista Hall, Room 2068 · University of New Mexico</span>
-      </div>
+    <div class="colophon-imprint">
+      <img src="{{ '/assets/images/site/amaranth-plume.svg' | relative_url }}" width="120" height="68" alt="">
+      Made with <span role="img" aria-label="love">♥</span> in ABQ
     </div>
-
+    <div class="colophon-contact">
+      <address>
+        <a href="mailto:amaranth@unm.edu">amaranth@unm.edu</a><br>
+        Mesa Vista Hall, Room 2068
+      </address>
+      <nav aria-label="Visit and collaborate">
+        <a href="{{ '/about/space' | relative_url }}#come-by">Studio hours</a>
+        <a href="{{ '/collaborate' | relative_url }}">Collaborate</a>
+      </nav>
+    </div>
   </div>
 </footer>

@@ -1,0 +1,75 @@
+{%- comment -%}
+  Every interior page that has a header picture and a caption, grouped by menu.
+  Nothing here is kept by hand: the list comes from each page's front matter
+  and the credits in _data/header-art.yml. See HEADERS.md.
+  The picture treatment (color, mono or print) follows _includes/header-studio.html.
+{%- endcomment -%}
+{%- assign groups = "about|About,digital-humanities|Digital Humanities,ai|AI,3d-pedagogy|3D Pedagogy,public-scholarship|Public Scholarship,|Elsewhere on the site" | split: "," -%}
+{%- assign known_areas = "about,digital-humanities,ai,3d-pedagogy,public-scholarship" | split: "," -%}
+{%- assign illustrated = site.pages | sort: "url" -%}
+<div class="header-gallery">
+{%- for group in groups -%}
+  {%- assign parts = group | split: "|" -%}
+  {%- assign group_area = parts[0] -%}
+  {%- assign group_label = parts[1] -%}
+  {%- capture items -%}
+    {%- for p in illustrated -%}
+      {%- unless p.header-image and p.header-caption -%}{%- continue -%}{%- endunless -%}
+      {%- assign segments = p.url | split: "/" -%}
+      {%- assign area = segments[1] -%}
+      {%- if group_area == "" -%}
+        {%- if known_areas contains area -%}{%- continue -%}{%- endif -%}
+      {%- elsif area != group_area -%}
+        {%- continue -%}
+      {%- endif -%}
+
+      {%- assign image_path = p.header-image | strip -%}
+      {%- assign first_char = image_path | slice: 0, 1 -%}
+      {%- if image_path contains "://" -%}
+        {%- assign image_url = image_path -%}
+      {%- elsif first_char == "/" -%}
+        {%- assign image_url = image_path | relative_url -%}
+      {%- else -%}
+        {%- assign image_url = p.dir | append: image_path | relative_url -%}
+      {%- endif -%}
+      {%- assign art_path = image_url | remove_first: site.baseurl -%}
+      {%- assign work = site.data.header-art[art_path] -%}
+
+      {%- capture p_menu -%}{% include nav-lookup.html url=p.url field='menu' %}{%- endcapture -%}
+      {%- assign p_menu = p_menu | strip -%}
+      {%- if area == "3d-pedagogy" or p.header-color -%}
+        {%- assign artwork = "color" -%}
+      {%- elsif p_menu == "Digital Humanities" -%}
+        {%- assign artwork = "mono" -%}
+      {%- else -%}
+        {%- assign artwork = "print" -%}
+      {%- endif -%}
+      <article class="header-gallery__item">
+        <a class="header-gallery__image header-gallery__image--{{ artwork }}" href="{{ image_url | escape }}">
+          <span class="visually-hidden">View the full image. </span>
+          <img src="{{ image_url | escape }}" alt="{{ p.header-alt | default: work.alt | default: '' | escape }}" loading="lazy" decoding="async"
+            {%- if p.header-position %} style="object-position: {{ p.header-position | escape }}"{% endif %}>
+        </a>
+        <div class="header-gallery__text">
+          <h3><a href="{{ p.url | relative_url }}">{{ p.header-title | default: p.title | escape }}</a></h3>
+          <p class="header-gallery__caption">{{ p.header-caption | escape }}</p>
+          {%- if work %}
+          <p class="header-gallery__credit">
+            <span class="header-gallery__year">{{ work.year | escape }}</span>
+            <span>{{ work.credit | escape }}{% if work.photo %} · {{ work.photo | escape }}{% endif %}</span>
+            {%- if work.source %}
+            <a href="{{ work.source | escape }}">View the original<span class="visually-hidden"> of {{ work.credit | escape }}</span> <span aria-hidden="true">→</span></a>
+            {%- endif %}
+          </p>
+          {%- endif %}
+        </div>
+      </article>
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- assign items_text = items | strip -%}
+  {%- if items_text != "" %}
+  <h2 id="{{ group_area | default: 'elsewhere' }}">{{ group_label }}</h2>
+  {{ items }}
+  {%- endif -%}
+{%- endfor %}
+</div>

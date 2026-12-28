@@ -1,27 +1,33 @@
 ---
 layout: base
 title: Terrain
+header-parent: /3d-pedagogy/3d-projects/
+description: "Print a terrain model of the Santa Fe Trail and see what changing the vertical scale does to the valleys, passes, and distances."
 subtitle: 
 author: Jonathan Seyfried
 date: 2025-08-04
-header-image: /assets/images/headers/cliff-dwellings.jpg
-header-tier: section
 header-title: "Printing Terrain in 3D"
+header-links:
+  recommendations-for-3d-printing-terrain: "Choose a scale"
+  some-examples: "Sample landscapes"
+  use-multicolor-mode-to-create-visible-layers: "Color by elevation"
+  add-acrylic-paint: "Paint the Santa Fe Trail"
+header-image: /assets/images/headers/cliff-dwellings.jpg
+header-caption: "An illustration of a printed terrain model. The steps in the slopes are the layers of the print, each one a little higher than the last."
 
 redirect_from: /projects/3d-pedagogy/terrain/
 ---
 
-# Printing Terrain
-This page explains how to 3D print terrain as well as exploring additional 3D features to represent borderlands concepts.
+How much taller would you make the mountains on a map of the Santa Fe Trail so someone could trace the route by touch? Try changing the scale of a terrain model and watch what happens to the valleys, passes, and distances you want to discuss.
+{: .lead #printing-terrain}
 
 ## Recommendations for 3D Printing Terrain
-There are many ways to print terrain. Many include gathering and assembling relevant datafiles and transforming them into an STL file that can be loaded into slicing software (like Orca) for a 3D printer. This can be a very complex process, but allows for high levels of control and precision. 
 
-But sometimes it's fun just to play! Luckily, there's a quick and easy way to experiment with terrain printing. To get an STL file for terrain, go to [Touch Terrain](https://touchterrain.geol.iastate.edu/main) created by Iowa State University.
+You can assemble your own elevation data if you need precise control. For a first experiment, try [Touch Terrain](https://touchterrain.geol.iastate.edu/main) from Iowa State University. It prepares an STL file, a description of the shape that a program like Orca Slicer can turn into instructions for the printer.
 
-Drag and resize the rectangle to capture the area you want printed. The settings on the righthand side offer various customizations. Some cartographic sources that work better for certain parts of the world. 
+Drag the rectangle over the area you want to print and resize it to fit. The options on the right let you choose a source for the elevation data and change the shape of the model.
 
-The most important setting is the vertical distortion. We recommend using at least some vertical distortion to add more visual umph to the printed terrain. Generally speaking, the larger the terrain selected the more vertical distortion is necessary to really see a difference across the model. There is no magic number; it really depends on what kind and how much terrain you've selected.
+Pay particular attention to vertical distortion. Try a preview at the original scale, then exaggerate the heights. The more territory you fit onto a small print, the harder it can be to make out differences in elevation. Keep a note of the setting so you can tell students what you changed.
 
 After you choose your settings, click on the large green button at the bottom right. From the next screen you can preview the 3D print file, in STL format, or simply download it in a zipped folder. After unzipping that folder, you will have a 3D print file ready for slicing. 
 

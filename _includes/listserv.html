@@ -2,6 +2,8 @@
 {% capture command %}subscribe {{ ls.list_name }} firstname lastname{% endcapture %}
 <div class="callout">
   <div class="callout-heading">Join our mailing list</div>
-  <p>The best way to keep in touch and learn about Studio events and activities is to join our listserv. <a href="mailto:{{ ls.listserv_address }}?body={{ command | uri_escape }}">Click here</a> to send an email to {{ ls.listserv_address }} from the address you wish to be subscribed. Make sure your message has a BLANK subject field, and include this message with no other text: <code>{{ command }}</code></p>
-  <p>You can also just <a href="mailto:{{ ls.contact_email }}?subject=Please%20add%20me%20to%20the%20mailing%20list">email us</a> and request that we add you, instead of doing it yourself!</p>
+  <p>For workshop announcements and studio events, <a href="mailto:{{ ls.contact_email }}?subject=Please%20add%20me%20to%20the%20mailing%20list">ask us to add you to the list</a>.</p>
+  <p>To subscribe yourself, <a href="mailto:{{ ls.listserv_address }}?body={{ command | uri_escape }}">email {{ ls.listserv_address }}</a> from the address you want to use. Leave the subject blank. Put only the following line in the message, replacing <code>firstname lastname</code> with your name.</p>
+  <p><code>{{ command }}</code></p>
+
 </div>

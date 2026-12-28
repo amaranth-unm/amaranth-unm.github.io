@@ -1,13 +1,15 @@
 ---
 layout: base
 title: 360 Camera Guide
+description: "Record and edit 360° video and photos with the Insta360 ONE X2 camera at the Amaranth studio at UNM."
 subtitle: and using Insta360 studio
 author: Jonathan Seyfried
 date: 2025-06-19
 redirect_from: /equipment/360-camera/
+header-title: "The ONE X2 by Insta360"
+header-id: the-one-x2-by-insta360
+header-parent: /about/space#whats-here
 ---
-
-## The ONE X2 by Insta360
 
 Amaranth owns a 360 video camera which can also be used for 360 photos. The model is the ONE X2 by Insta360.
 

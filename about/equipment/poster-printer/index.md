@@ -1,13 +1,15 @@
 ---
 layout: base
 title: Poster Printer Guide
+description: "How to format and print a research poster up to 36 inches wide on the HP DesignJet T630 at the Amaranth studio at UNM."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-06-19
 redirect_from: /equipment/poster-printer/
+header-title: "HP DesignJet T630"
+header-id: hp-designjet-t630
+header-parent: /about/space#whats-here
 ---
-
-## HP DesignJet T630
 
 Amaranth's poster printer, the HP DesignJet T630, allows for prints up to 36 inches.
 

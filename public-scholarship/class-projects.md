@@ -3,40 +3,36 @@ title: Collaborative Class Projects
 layout: base
 date: 2024-10-26
 description: "Turn course assignments into public scholarship. Amaranth helps UNM instructors showcase class research with websites that are free, durable, and fundamentally collaborative."
+header-title: "Bring students together"
+header-links:
+  designing-for-an-audience: "Writing for the public"
+  built-to-last: "After the semester"
+  how-it-works: "Running a class site"
+  examples: "Student projects"
 header-image: /assets/images/headers/oil-painting.jpg
-header-tier: section
-header-filter: woodcut
-header-zoom: 110%
-header-position: center 40%
-header-title: Bring students together
+header-position: 72% 73%
+header-caption: "Everyone in this painter’s workshop has a job, from the master at the canvas to the apprentices practicing their drawing. A class project divides the work the same way."
 redirect_from: /websites/class-projects
 ---
 
-A collaborative class website changes the stakes of a course assignment. Instead of writing a paper that only the instructor reads, students build a shared project that lives on the open web — one a future student, a journalist, or a stranger who finds it through a search engine might actually read. Each contribution is small, but together they build something no single student could pull off alone. Students write more carefully, design more intentionally, and care more about clarity when they know the audience is bigger than one grader.
+The instructor usually knows why a student has written a paper on the history of a particular building at UNM. (Quite possibly the instructor assigned it.) Someone who finds the essay by looking up the building where her grandmother worked has an entirely different set of questions. What would it take to write for both of them?
 {: .lead}
 
-
-
 ## Designing for an audience
-Building a page on a collaborative website is a design challenge as much as a writing one. Students have to think about visual hierarchy: 
-- What does a reader see first? 
-- How do images and text work together to tell a story? 
-- How does the page guide someone through an argument? 
 
-These are communication skills that transfer far beyond a single course. Humanities graduates need to build these visual-based skills no matter what they do next, but they rarely get to practice them in humanities coursework.
-
+On a class website, one student’s essay becomes part of the context for another’s. Put a photograph of the building next to a floor plan. Can you see where people worked? Who got an office? If a classmate has written about the people who cleaned the building, where would you want to put the link?
 
 ## Digital literacy without coding
-Students edit plain text files and watch them turn into live webpages within minutes — which is how they start to understand how websites actually work: how a simple code block displays an image, how metadata quietly does the work of organizing a site, how version control lets a dozen people edit the same project without anyone overwriting anyone else's work. Many students also bring AI into the process, directing it on technical decisions while keeping their own focus on the argument. Learning to make those calls well — when to hand something off, when to double-check it, when to do it yourself — is its own kind of literacy, and it's one they carry into every project after this one.
 
+Students write in plain text files. They learn how to put an image on a page, how the title gets into the menu, and how to recover yesterday’s version of an essay. (This last skill tends to acquire a certain urgency all at once.)
 
 ## Built to last
-Commercial website builders lock content into proprietary platforms that charge subscription fees. Our sites run on GitHub Pages---free, open, and built on web standards that will still work decades from now. Some early class projects haven't been touched since the semester that produced them, nearly a decade ago, and they still load exactly as they did on the last day of class — by design, not by luck.
 
+We publish class sites on GitHub Pages and keep the source files together so another class can add to the project. Some of our earliest sites are still online nearly a decade later. It’s worth deciding early who will look after the site and how students would like to be credited, and making arrangements for anyone who’d prefer to keep their work private.
 
 ## How it works
-The process is the same for instructors and students: create a free GitHub account, duplicate the project template, and start editing the sample pages. No coding, no special software, no server administration. The [Xanthan getting started guide](https://xanthan-web.github.io/docs/getting-started) walks through every step, and we're always happy to visit a class to help. For guidance on how to integrate a class project website into the flow of your course, see our [Instructor's Guide](/public-scholarship/instructors-guide)
 
+The instructor can start with a GitHub account and a copy of the class template. Try replacing one sample page with an assignment you already use. The [Xanthan getting started guide](https://xanthan-web.github.io/docs/getting-started) walks through the setup. Our [Instructor’s Guide](/public-scholarship/instructors-guide) helps you decide when to work on the site during the semester. We’re [happy to visit your class](/collaborate).
 
 ## Examples
 

@@ -1,0 +1,17 @@
+{% comment %}
+  Signed population changes in the four-city Workbench table, 1900–1910.
+  The same values set the bar lengths and the visible counts.
+{% endcomment %}
+{% assign cities = "Albuquerque:+4,782|Raton:+999|Roswell:+4,123|Santa Fe:−531" | split: "|" %}
+<figure class="census-change">
+  <figcaption>Population change, 1900–1910</figcaption>
+  {% for city in cities %}
+    {% assign fields = city | split: ":" %}
+    {% assign count = fields[1] | remove: "," | remove: "+" | remove: "−" %}
+    <div class="census-change-row">
+      <span>{{ fields[0] }}</span>
+      <span class="census-change-bar{% if fields[1] contains "−" %} decrease{% endif %}" aria-hidden="true" style="--people: {{ count }}"></span>
+      <span>{{ fields[1] }}</span>
+    </div>
+  {% endfor %}
+</figure>

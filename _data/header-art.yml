@@ -1,0 +1,254 @@
+# The key is the full image path from the site root. Keep the interpretation on the page.
+# Use the date of the work or, for studio illustrations without a creation date, the named project or guide.
+
+/assets/images/headers/hondius-mercator-1613.jpg:
+  year: "1613"
+  credit: "Mercator and Hondius, anonymous engraving for the Atlas"
+  source: "https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-Jodocus-Hondius-en-Gerard-Mercator--866aececa1d728beae1bbca5ed0a798b"
+  alt: "Two mapmakers sit at the same table, each with a globe."
+
+/assets/images/headers/oil-painting.jpg:
+  year: "c. 1600"
+  credit: "Jan Collaert I after Stradanus, The Invention of Oil Painting"
+  source: "https://www.metmuseum.org/art/collection/search/659725"
+  alt: "In a crowded workshop one painter tackles a large canvas while a boy practices painting eyes."
+
+/assets/images/headers/woudanus-leiden-library-1610.jpg:
+  year: "1610"
+  credit: "Willem van Swanenburg after Woudanus, Leiden University Library"
+  source: "https://www.rijksmuseum.nl/nl/collectie/object/Bibliotheek-van-de-Universiteit-van-Leiden--f6333838c6ea4cbf9114b8c5ff810c6e"
+  alt: "Visitors stand in pairs in the aisles between two banks of bookcases."
+
+/assets/images/headers/TERRA_AUSTRALIS_INCOGNITA,_Hondius,_1618.jpg:
+  year: "1618"
+  credit: "Jodocus Hondius, detail of a map of the Americas"
+  source: "https://commons.wikimedia.org/wiki/File:TERRA_AUSTRALIS_INCOGNITA,_Hondius,_1618.jpg"
+  alt: "A sweeping coastline encloses an expanse labeled Terra Australis Incognita."
+
+/about/name-origins/images/parkinson-amaranthus-1629.jpg:
+  year: "1629"
+  credit: "“Flower gentle” in John Parkinson’s Paradisi in Sole, p. 373, hand-colored copy"
+  source: "https://archive.org/details/gri_33125012606931/page/373/mode/1up"
+  photo: "Getty Research Institute"
+  alt: "Different varieties of amaranth share a hand-colored page, some with crimson and purple plumes upright, others drooping."
+
+/assets/images/headers/DP826009.jpg:
+  year: "after 1558"
+  credit: "Philips Galle after Pieter Bruegel the Elder, The Alchemist"
+  source: "https://www.metmuseum.org/art/collection/search/366817"
+  alt: "A family crowds around a furnace and a table strewn with vessels. A woman holds up an empty purse."
+
+/assets/images/headers/amman-typefounder-1568.jpg:
+  year: "1568"
+  credit: "Jost Amman, The Typefounder"
+  source: "https://commons.wikimedia.org/wiki/File:Schriftgiesser.jpg"
+  alt: "A seated worker holds a small mold beside a furnace in a narrow room."
+
+/assets/images/headers/justice-virtues.jpg:
+  year: "1648–56"
+  credit: "Nicolaes de Bruyn, Justice"
+  source: "https://www.metmuseum.org/art/collection/search/423841"
+  alt: "Blindfolded Justice holds a pair of scales in one hand and a sword in the other."
+
+/assets/images/headers/aldine-colophon-1502.jpg:
+  year: "1502"
+  credit: "Printer’s mark of Aldus Manutius, Venice"
+  alt: "A dolphin winds around an anchor between the two halves of the printer’s name."
+
+/assets/images/headers/workshop2.jpg:
+  year: "c. 1600"
+  credit: "Jan Collaert I after Stradanus, The Invention of Book Printing"
+  source: "https://www.metmuseum.org/art/collection/search/659683"
+  alt: "In a busy print shop a man in spectacles reads over a printed sheet behind the typesetters, to the left of the press."
+
+/assets/images/headers/durer-jerome-study-1514.jpg:
+  year: "1514"
+  credit: "Albrecht Dürer, Saint Jerome in His Study"
+  source: "https://www.metmuseum.org/art/collection/search/336229"
+  alt: "Jerome writes at a desk in a sunlit room. A dog and a lion rest on the floor."
+
+/assets/images/headers/weigel-scribe-1698.jpg:
+  year: "1698"
+  credit: "Christoph Weigel, The Scribe"
+  source: "https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0008472_St%C3%A4ndebuch_%5E_Schreiber.jpg"
+  alt: "A writer sits slumped in a chair, head on one hand, a quill tucked behind his ear."
+
+/assets/images/headers/collaboration.jpg:
+  year: "1857"
+  credit: "Utagawa Kunisada, Artisans"
+  source: "https://www.metmuseum.org/art/collection/search/55723"
+  alt: "Women carve, print and handle sheets of paper in a woodblock printing workshop."
+
+/assets/images/headers/gallery.webp:
+  year: "1628"
+  credit: "Willem van Haecht, The Gallery of Cornelis van der Geest"
+  source: "https://rubenshuis.be/en/willem-van-haecht-gallery-cornelis-van-der-geest"
+  alt: "Paintings cover the walls. A small group of visitors gathers around one painting on the floor."
+  photo: "Photo by Katrien Van Acker, KIK-IRPA"
+
+/assets/images/projects/durer-erasmus-1526.jpg:
+  year: "1526"
+  credit: "Albrecht Dürer, Erasmus of Rotterdam"
+  source: "https://www.metmuseum.org/art/collection/search/336231"
+  alt: "Erasmus writes at a slanted desk beneath a large inscription in Latin and Greek."
+
+/assets/images/headers/wormiani.jpg:
+  year: "1655"
+  credit: "G. Wingendorp, Ole Worm’s collection in Copenhagen"
+  source: "https://commons.wikimedia.org/wiki/File:Musei_Wormiani_Historia.jpg"
+  alt: "Specimens cover the ceiling and walls above rows of labeled boxes."
+
+/assets/images/headers/bosse-taille-douce-1642.jpg:
+  year: "1642"
+  credit: "Abraham Bosse, The Intaglio Printers"
+  source: "https://www.metmuseum.org/art/collection/search/389892"
+  alt: "Three men work at a rolling press with a row of printed sheets hanging overhead."
+
+/assets/images/headers/scroll-journey.jpg:
+  year: "1698"
+  credit: "Wang Hui and workshop, The Kangxi Emperor’s Southern Inspection Tour, scroll 3"
+  source: "https://www.metmuseum.org/art/collection/search/49156"
+  alt: "A procession crosses a stone bridge and winds in and out of sight among the hills."
+
+/assets/images/headers/cabinet.jpg:
+  year: "1672"
+  credit: "Ferrante Imperato’s museum, engraving after the 1599 woodcut"
+  source: "https://commons.wikimedia.org/wiki/File:RitrattoMuseoFerranteImperato.jpg"
+  alt: "A guide uses a long pointer to draw visitors’ attention to specimens on the ceiling."
+
+/assets/images/headers/punch-card-warehouse.jpg:
+  year: "1959"
+  credit: "Punched cards in Alexandria, Virginia, U.S. National Archives"
+  source: "https://catalog.archives.gov/id/12169529"
+  alt: "Pallets of boxed punched cards fill a federal records warehouse."
+
+/assets/images/headers/EDSAC_(12).jpg:
+  year: "c. 1950"
+  credit: "Maurice Wilkes and Bill Renwick with EDSAC, University of Cambridge"
+  source: "https://www.cl.cam.ac.uk/relics/archive_photos.html"
+  alt: "Two men face one another in front of racks of electronics taller than either man."
+
+/assets/images/headers/eniac-programmers.jpg:
+  year: "c. 1947–55"
+  credit: "Glen Beck and Betty Snyder at ENIAC, U.S. Army photograph"
+  source: "https://commons.wikimedia.org/wiki/File:Eniac.jpg"
+  alt: "Snyder looks at a sheet of paper while Beck works at a panel across a room lined with wiring."
+
+/assets/images/headers/studio-in-august.jpg:
+  year: "2025–26"
+  credit: "Amaranth’s first year in Mesa Vista Hall, room 2068"
+  alt: "VR headsets sit on a worktable between the projection screen and a 3D printer."
+
+/3d-pedagogy/cylinder-seals/images/2026-rd-week.jpg:
+  year: "2026"
+  credit: "Amaranth at UNM Research and Discovery Week"
+  alt: "A presenter holds a replica behind Amaranth’s table of 3D prints and cylinder seals."
+
+/assets/images/headers/projects-header-wwi-monuments.png:
+  year: "1921"
+  credit: "William Goscombe John, Port Sunlight War Memorial"
+  source: "https://historicengland.org.uk/listing/the-list/list-entry/1343491/"
+  alt: "An AI composite of a lone soldier on a pedestal appears beside a photograph of a crowd of sculpted figures."
+
+/assets/images/headers/capitals.jpg:
+  year: "2026"
+  credit: "Amaranth illustration of a carved capital and a scan"
+  alt: "Blue light falls on a carved capital. Its curling leaves appear in several colors on a monitor."
+
+/3d-pedagogy/cylinder-seals/images/clay-puabi.png:
+  year: "c. 2500 BCE"
+  credit: "Impression of Queen Puabi’s cylinder seal, Ur"
+  source: "https://www.themorgan.org/exhibitions/online/she-who-wrote/cylinder-seal-queen-puabi"
+  alt: "Seated figures raise cups at a banquet in two horizontal bands beside a cuneiform inscription."
+
+/assets/images/headers/playdoh-seal.jpg:
+  year: "2026"
+  credit: "Amaranth, cylinder seal experiment"
+  alt: "A small white replica of a cylinder seal rests beside two rows of figures impressed in red Play-Doh."
+
+/assets/images/headers/com-statue-close.jpg:
+  year: "1986"
+  credit: "Angela Conner, Twelve Responses to Tragedy, London"
+  source: "https://www.londonremembers.com/memorials/communist-victims"
+  alt: "Several faces emerge from one rough surface."
+  photo: "Photo via London Remembers"
+
+/assets/images/headers/charnay-1.jpg:
+  year: "1883 or 1884"
+  credit: "William Henry Jackson, excavation at Teotihuacán"
+  source: "https://www.loc.gov/item/2014647500/"
+  alt: "The face of a monumental stone figure protrudes from a bank of soil and rubble."
+
+/assets/images/headers/extrusion-tub.jpg:
+  year: "2025"
+  credit: "Amaranth, filament collection"
+  alt: "Small coils of black, red and white plastic cover the bottom of a clear storage tub."
+
+/3d-pedagogy/objex/images/com-print-done-cropped.jpg:
+  year: "2025"
+  credit: "Amaranth print after Angela Conner, scan by Scan the World"
+  source: "https://www.myminifactory.com/object/3d-print-women-and-children-communism-memorial-london-3411"
+  alt: "Branching supports rise from the printer bed to the faces of a gray memorial replica."
+
+/assets/images/headers/jag-nose.jpg:
+  year: "2025"
+  credit: "Amaranth, scan of a museum shop jaguar"
+  alt: "Red ridges of plastic follow the contours of a jaguar’s nose."
+
+/assets/images/headers/notre-dame-sliced.jpg:
+  year: "2025"
+  credit: "Amaranth, preview of MiniWorld3D’s Notre Dame model"
+  source: "https://www.printables.com/model/274437-notre-dame-de-paris-france/files"
+  alt: "An orange model of the cathedral stands on a grid in OrcaSlicer, with blue structures around it."
+
+/3d-pedagogy/printing/images/notre-dame-sliced.jpg:
+  year: "2025"
+  credit: "Amaranth, preview of MiniWorld3D’s Notre Dame model"
+  source: "https://www.printables.com/model/274437-notre-dame-de-paris-france/files"
+  alt: "An orange model of the cathedral stands on a grid in OrcaSlicer, with blue structures around it."
+
+/assets/images/headers/skull-temp.jpg:
+  year: "2025"
+  credit: "Amaranth, prints for Emily Heimerman’s The Living and the Undead"
+  source: "https://www.thingiverse.com/thing:3499682"
+  alt: "A nozzle builds two copper-colored skulls side by side."
+
+/3d-pedagogy/printing/images/2d-3d-header.jpg:
+  year: "2026"
+  credit: "Amaranth guide illustration, drawing a gear"
+  alt: "A translucent gear rises from the flat outline of a cog on a tablet."
+
+/3d-pedagogy/printing/images/trabant.jpg:
+  year: "2026"
+  credit: "Amaranth guide illustration, Trabant in parts"
+  alt: "A model car is surrounded by wheels, doors and loose body panels."
+
+/3d-pedagogy/printing/images/getting-printable-file.jpg:
+  year: "2026"
+  credit: "Amaranth guide illustration, selecting a model"
+  alt: "A person at a computer examines a blue model on the screen beside a 3D printer."
+
+/assets/images/headers/Gemini_Generated_Image_8u1zjh8u1zjh8u1z.jpg:
+  year: "2026"
+  credit: "Mesa Verde, illustration generated with Gemini"
+  alt: "An imagined model shows orange buildings tucked into a cliff above a line of trees."
+
+/3d-pedagogy/printing/images/pva-dissolving.jpg:
+  year: "2026"
+  credit: "Amaranth guide illustration, soluble supports"
+  alt: "Wisps of white material surround a branching blue form and a spiral shell in a tank of water."
+
+/3d-pedagogy/printing/images/kobra3.jpg:
+  year: "2025–26"
+  credit: "Anycubic Kobra 3, Amaranth’s first year of printing"
+  alt: "A printer with an open frame and a bank of filament spools stands on a flat base."
+
+/assets/images/headers/cliff-dwellings.jpg:
+  year: "2026"
+  credit: "Amaranth illustration of a terrain model"
+  alt: "A series of narrow terraces follows the contours of a cliff around small clusters of buildings."
+
+/3d-pedagogy/wwi-monuments/images/wwi-crit-fab-header.png:
+  year: "2026"
+  credit: "Jonathan Seyfried, First World War memorials project"
+  alt: "A grid of photographs of memorials appears beside a single digital model of a soldier on a pedestal."

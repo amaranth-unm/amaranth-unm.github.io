@@ -1,15 +1,21 @@
 ---
 layout: base
 title: Model of Notre Dame Cathedral
+header-breadcrumb: "Notre Dame"
+description: "How much Gothic ornament survives the trip from a digital model to a small plastic Notre Dame? Print settings and results from Amaranth."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-09
+header-title: "Printing Details"
+header-id: printing-details
+header-note: "You can lose a good deal of Gothic architecture in a fraction of a millimeter."
 header-image: /assets/images/headers/notre-dame-sliced.jpg
+header-caption: "A model of Notre Dame in the slicer’s preview, before printing. We picked an intricate one to see how much ornament a small plastic cathedral can keep."
 redirect_from: /projects/objex/notredame
 ---
 
-# Printing Details
-We wondered how well the 3D printer could handle an especially intricate model. We chose a STL file that captured the architectural ornamentation of Notre Dame de Paris to find out. 
+How much of the ornament on Notre Dame de Paris would survive the trip from a digital model to a small plastic cathedral? We chose a particularly intricate model to find out.
+{: .lead}
 
 To increase our chances of success with this model, we chose to print in High Detail and reduced the print speed by 100 mm/s on most of the layer types. These settings allowed the printer to lay down the filament in a way that bridged overhangs and accomplished minute patterns. 
 
@@ -31,7 +37,7 @@ We downloaded it and printed it at an enlarged size and high detail. The filamen
   image-path="/assets/images/headers/notre-dame-sliced.jpg"
 %}
 <br style="clear: both">
-The result demonstrates the high level of complexity and detail capable with 3D printing.
+Compare the roof in the preview with the view from above. Which details can you still pick out in the translucent gray print?
 
 {% include figure.html
   class="left"

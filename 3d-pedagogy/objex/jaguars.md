@@ -1,14 +1,18 @@
 ---
 layout: base
 title: Jaguars
+description: "Three prints of the same jaguar at different quality settings show what the extra print time buys you in 3D printing."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-03
+header-title: "Detail Settings"
+header-id: detail-settings
+header-note: "Three jaguars. Can you tell which one took the longest to print?"
 header-image: /assets/images/headers/jag-nose.jpg
+header-caption: "A printed jaguar’s nose, close up. The ridges are individual layers of plastic, and a higher detail setting makes them thinner."
 redirect_from: /projects/objex/jaguars
 ---
 
-# Detail Settings
 One of the few choices you have to make about 3D printing is the print quality. The print times can vary widely between rough and high quality, so it's natural to wonder what the difference is going to be.
 
 With 3D printing, it's easy to go for the best but then think of the road not taken---to send through a print at high quality and wonder if it really would have looked all that much worse if we had saved time by printing it at a lower quality. 

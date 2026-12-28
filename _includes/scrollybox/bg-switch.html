@@ -1,5 +1,5 @@
 <div class="bg-switch" id="{{ include.switch-id }}"
-    style="background-image: url('{{site.baseurl}}{{include.image-path}}')">
+    style="background-image: url('{% include image-path.html image-path=include.image-path %}')">
 </div>
 
 <script>

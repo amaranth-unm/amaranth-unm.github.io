@@ -1,20 +1,29 @@
 ---
 layout: base
 title: 3D Capitals
+header-breadcrumb: "Capitals"
+header-parent: /3d-pedagogy/3d-projects/
+description: "Five 3D-printed medieval capitals let students turn the carvings over and compare Romanesque and Gothic architecture side by side."
 subtitle: 
 author: Jonathan Seyfried
 date: 2025-06-19
-header-image: /assets/images/headers/capitals.jpg
-header-tier: section
 header-title: "Medieval Capitals"
+header-links:
+  pedagogical-goals: "Romanesque or Gothic?"
+  sourcing-the-3d-files: "Find the models"
+  pedagogical-use-of-the-3d-capitals: "In the classroom"
+header-image: /assets/images/headers/capitals.jpg
+header-position: 5% 50%
+header-caption: "A carved capital next to a 3D scan of it. A scan or a print brings down to eye level a carving that usually sits at the top of a column."
 redirect_from: /projects/3d-pedagogy/capitals/
 ---
 
-# Tactile Architecture
-This use case explores the use of 3D printing to help create deeper understanding of medieval architectural styles.
+A photograph gives you a good look at one face of a carved capital, the top of a column. What happens to the carving as you go around the corner? We printed five medieval capitals so students could turn them over and compare them side by side.
+{: .lead #tactile-architecture}
 
 ## Project Summary
-Printing a series of objects increases the pedagogical value of 3D objects because students can directly compare their physicality. While 2D images might very well convey most of the information described below, the experience of connecting to multiple 3D objects will likely make a substantial difference in students' retention of that information. 
+
+We wanted to know whether handling a series of capitals might help students remember differences between Romanesque and Gothic architecture. The prints also give us a way to ask which details are easier to study in a photograph.
 
 We selected five 3D files of medieval capitals from a repository called [Scan the World](https://www.myminifactory.com/scantheworld/about) and printed them in a variety of filaments / colors. Although the detail of the scans sometimes limited the sharpness of the print quality, the capitals successfully convey key differences between Romanesque and Gothic architectural features. We created a large poster to demonstrate the potential for contextualizing 3D printed objects---come to the studio to check it out! We hope that this sparks ideas for the pedagogical potential of additional series of 3D objects to demonstrate themes from other historical contexts.
 

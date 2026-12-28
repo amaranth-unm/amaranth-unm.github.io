@@ -1,12 +1,19 @@
 ---
 title: Oral History Guide
+header-parent: /public-scholarship/oral-histories
 layout: base
 date: 2025-11-07
 description: "A practical guide to oral history at UNM: planning, relationships, interviewing, recording, AI transcription, and preservation—from Amaranth."
-header-image: /assets/images/headers/recording-audio-header.jpg
-header-tier: banner
-header-filter: photo
 header-title: "Planning and running an oral history project"
+header-links:
+  prepare-but-leave-room: "Plan the interview"
+  recording: "Record a conversation"
+  ai-transcription: "Transcribe with AI"
+  preservation-and-sharing: "Preserve the recording"
+header-image: /assets/images/headers/weigel-scribe-1698.jpg
+header-position: 65% 42%
+header-caption: "We can only guess why this scribe has stopped writing. In an oral history interview, you get to ask."
+social-image: /assets/images/headers/recording-audio-header.jpg
 redirect_from: /craft/oral-history-guide
 ---
 

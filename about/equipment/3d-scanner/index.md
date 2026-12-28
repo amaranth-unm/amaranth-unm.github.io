@@ -1,13 +1,15 @@
 ---
 layout: base
 title: 3D Scanner Guide
+description: "Tips and troubleshooting for the Revopoint POP3 3D scanner at the Amaranth studio at UNM, with a step-by-step video."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-06-22
 redirect_from: /equipment/3d-scanner/
+header-title: "3D Scanner: Revopoint POP3"
+header-id: 3d-scanner-revopoint-pop3
+header-parent: /about/space#whats-here
 ---
-
-## 3D Scanner: Revopoint POP3
 
 The following information guides users through some of the basic steps and troubleshooting for using the 3D scanner available in the Amaranth studio. For a full step-by-step explanation, watch the video at the bottom of this page.<br style="clear: both">
 

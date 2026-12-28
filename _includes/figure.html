@@ -20,7 +20,7 @@
 {% endif %}
 
 <figure class="{{ include.class }}" style="width: {{ include.width | default: '100%' }}">
-  <a class="image" href="{{ img_url }}"><img src="{{ img_url }}" alt="{{ include.caption }}" width="100%"></a>
+  <a class="image" href="{{ img_url }}"><img src="{{ img_url }}" alt="{{ include.alt | default: include.caption | escape_once }}" width="100%"></a>
 
 <figcaption class="{{ include.class }}">
   {{ full-caption }}

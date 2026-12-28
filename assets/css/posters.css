@@ -1,0 +1,214 @@
+/* Give posters the width of a wall while keeping the prose at reading width. */
+body > .container:has(.poster-essay) { max-width: 74rem; }
+.poster-essay, .poster-essay * { min-width: 0; }
+body > .container:has(.poster-essay) > :is(p, h2) {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+.poster-essay section { margin-block: 2.6rem 3.8rem; }
+.poster-essay h2 {
+  margin: 0;
+  font: 500 clamp(1.55rem, 3.15vw, 2.4rem)/1.1 'Space Grotesk', sans-serif;
+  letter-spacing: -.035em;
+  color: var(--paper);
+}
+.poster-essay h2::before {
+  display: block;
+  content: '';
+  width: 2.6rem;
+  height: 2px;
+  background: var(--amaranth);
+  margin-bottom: .68rem;
+}
+.poster-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-bottom: 1.35rem;
+}
+.poster-heading span {
+  font: .78rem/1.4 'Space Mono', monospace;
+  color: var(--text-secondary);
+}
+.poster-wall {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(.9rem, 1.8vw, 1.6rem);
+}
+
+.poster-wall--lettering { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.poster-wall--lectures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.poster-wall .poster-print {
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.poster-open {
+  position: relative;
+  display: block;
+  cursor: zoom-in;
+  outline-offset: .25rem;
+  box-shadow: 0 .6rem 1.1rem #08090a47;
+}
+.poster-open img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+.poster-open:is(:hover,:focus-visible) { outline: 2px solid var(--unm-high-noon); }
+
+.poster-print figcaption {
+  font: 400 .8rem/1.45 'Inter', sans-serif;
+  margin-top: .85rem;
+  color: var(--text-secondary);
+}
+.poster-print figcaption strong {
+  display: block;
+  color: var(--paper);
+  margin-bottom: .2rem;
+  font: 600 1.06rem/1.25 'Space Grotesk', sans-serif;
+}
+.poster-print figcaption p {
+  margin-block: .42rem;
+  font-size: .94rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+.poster-print figcaption a {
+  color: var(--ochre-light);
+  text-decoration-color: #d1b45e88;
+  text-underline-offset: .16em;
+}
+.poster-print figcaption a:hover { color: white; }
+
+.poster-study {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: clamp(2.3rem, 5.2vw, 5.2rem);
+  align-items: center;
+  margin-top: 1.7rem;
+}
+.poster-study + .poster-study,
+.poster-wall--lectures + .poster-study {
+  border-top: 1px solid #f1e9d838;
+  margin-top: 2.6rem;
+  padding-top: 2.6rem;
+}
+.poster-comparisons .poster-study:nth-of-type(even) { grid-template-columns: 1.8fr 1fr; }
+.poster-comparisons .poster-study:nth-of-type(even) .poster-wall {
+  grid-column: 1;
+  grid-row: 1;
+}
+.poster-study h3 {
+  font: 400 clamp(1.85rem, 3vw, 2.55rem)/1.06 'IM Fell French Canon', Georgia, serif;
+  color: var(--paper);
+  margin: 0 0 1rem;
+  letter-spacing: -.018em;
+  text-wrap: balance;
+}
+.poster-study p, .poster-essay section > p { font-size: 1.05rem; color: var(--text-secondary); }
+.poster-study p:last-child { margin-bottom: 0; }
+.poster-essay section > p { max-width: 65ch; margin: .9rem 0 1.6rem; }
+
+.poster-wall--audience { grid-template-columns: 1.75fr 1fr; }
+.poster-wall--journal { grid-template-columns: 1.07fr 1fr; }
+.poster-wall--photography { grid-template-columns: 1fr 1.03fr; }
+.poster-essay + h2 { padding-top: 1.8rem; border-top: 1px solid #f1e9d838; }
+
+/* The images remain ordinary links if the dialog is unavailable. */
+body:has(#poster-viewer[open]) { overflow: hidden; }
+#poster-viewer {
+  width: min(94vw, 76rem);
+  max-width: none;
+  max-height: 96dvh;
+  margin: auto;
+  padding: 1rem;
+  border: 1px solid #fff3;
+  background: #1d2024;
+  color: var(--paper);
+  overscroll-behavior: contain;
+}
+#poster-viewer::backdrop { background: #0c090af0; }
+
+.poster-controls {
+  position: sticky;
+  top: 0;
+  background: #1d2024;
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin-bottom: .8rem;
+}
+.poster-controls button {
+  color: inherit;
+  background: transparent;
+  border: 1px solid #ffffff4a;
+  padding: .35rem .75rem;
+  min-width: 2.6rem;
+  min-height: 2.6rem;
+}
+.poster-controls button:hover { background: #40434a; }
+.poster-controls [data-close] { margin-left: auto; }
+#poster-count { font: .8rem 'Space Mono', monospace; }
+.poster-view {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(14rem, 27%);
+  align-items: center;
+  gap: 2rem;
+}
+.poster-view img {
+  display: block;
+  width: 100%;
+  height: min(77dvh, 58rem);
+  object-fit: contain;
+  margin: 0;
+}
+#poster-viewer-title {
+  font: 400 clamp(1.5rem, 3vw, 2.35rem)/1.1 'IM Fell French Canon', Georgia, serif;
+  margin: 0 0 .65rem;
+  color: var(--paper);
+}
+.poster-description { font-size: 1rem; color: var(--text-secondary); }
+.poster-credit, .poster-original { font-size: .9rem; }
+.poster-original { display: inline-block; margin-top: 1rem; text-decoration: underline; }
+
+@media (max-width: 58rem) {
+  .poster-wall--lettering { grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 2rem; }
+  .poster-study, .poster-comparisons .poster-study:nth-of-type(even) {
+    grid-template-columns: minmax(0,1fr);
+    gap: 1.3rem;
+  }
+  .poster-comparisons .poster-study:nth-of-type(even) .poster-wall { grid-row: auto; }
+  .poster-study > div:first-child { max-width: 39rem; }
+}
+
+@media (max-width: 42rem) {
+  .poster-essay section { margin-block: 2rem 2.75rem; }
+  .poster-heading { margin-bottom: 1rem; }
+  .poster-wall { column-gap: .75rem; }
+  .poster-print figcaption { font-size: .77rem; margin-top: .65rem; }
+  .poster-print figcaption strong { font-size: 1rem; }
+  .poster-print figcaption p { font-size: .87rem; }
+  .poster-wall--lectures { grid-template-columns: 1fr; gap: 1.75rem; }
+  .poster-wall--lectures .poster-print {
+    display: grid;
+    grid-template-columns: 45% 1fr;
+    align-items: center;
+    gap: .9rem;
+  }
+  .poster-wall--lectures figcaption { margin: 0; }
+  .poster-study h3 { font-size: 1.8rem; }
+  .poster-study p, .poster-essay section > p { font-size: 1rem; }
+  #poster-viewer { padding: .65rem; }
+  .poster-view { grid-template-columns: 1fr; gap: 1rem; }
+  .poster-view img { height: auto; max-height: 63dvh; }
+  .poster-description { font-size: .9rem; }
+  .poster-original { margin-top: .35rem; }
+}

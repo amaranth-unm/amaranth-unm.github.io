@@ -1,74 +1,83 @@
 ---
 layout: base
-title: AI for Humanities Research
+seo-title: DH + AI | AI for Humanities Research at UNM | Amaranth
+title: DH + AI
 author: Fred Gibbs
 date: 2026-09-10
-description: "How AI can deepen humanities research at UNM, from exploring archival collections to making oral histories searchable. Amaranth works with faculty and students from first question through public output."
-header-image: /assets/images/headers/eniac-programmers.jpg
-header-title: AI for Humanities Research
-header-tier: section
-header-filter: photo
-header-caption: Glen Beck and Betty Snyder program the ENIAC at the Ballistic Research Laboratory
+description: "When is AI worth using in humanities research? Amaranth’s examples at UNM show what AI makes easier to try and how to check the evidence behind a result."
+header-title: "DH + AI"
+header-links:
+  research-workflows-we-support: "Tasks worth trying"
+  from-census-scan-to-comparison: "Reading a census table"
+  building-capability: "Checking the results"
+  getting-started: "Where to start"
+header-image: /assets/images/headers/punch-card-warehouse.jpg
+header-position: 55% 57%
+header-caption: "Boxes of punched cards fill a federal records warehouse in 1959. Data on this scale once took a building to store."
 redirect_from: /projects/ai-humanities
 ---
 
-AI has opened research territory that used to be out of reach for most humanists. We work with UNM faculty and students to explore it, from a first question to a finished project.
-{: .lead}
+How much time would you spend learning to make a map if you weren’t sure a map would tell you anything? An afternoon? A semester? One reason we’re interested in AI for digital humanities research is that you can often have a look before you decide.
+{: .lead .digital-humanities-lead}
 
-Work that once required a team of technical specialists is now within reach of a single researcher or a class. You can explore patterns across thousands of pages of archival material without writing code. An oral history project can have searchable draft transcripts of its whole collection in days rather than months. A student can build an interactive archive as a course project. That changes not just what's accessible, but which questions are worth asking in the first place.
+## What’s worth trying?
+{: #research-workflows-we-support}
 
-None of this happens on its own. AI output needs checking, workflows need designing, and you remain responsible for the question, the evidence, and the interpretation. We work with you to build AI-assisted workflows that keep you in the editorial seat.
+Say you’re reading a collection of letters and keep coming across the names of towns you’ve never heard of. You begin to wonder if they line up along an old trade route. It would be nice to see them on a map while you’re still thinking about the letters.
 
+With a few places you can locate and a passage from each letter, you can ask an AI tool to write the code for a map. Click a town, read the passage. Now separate the places the writers visited from the ones they’d only heard about. Is the route still there?
 
-## Research workflows we support
+The instructions for getting a point on a map tend to skip over the fairly consequential business of deciding what a point *is*. Making the first map gave you a reason to go back to the letters. For another version of the problem, see [what happened when we mapped a collection of photographs](/ai-workbench/research/geolocate-photos.html).
 
-**Exploring patterns across texts.** You have hundreds of newspaper articles, letters, government documents, or literary works. AI can help you identify recurring themes, trace how language shifts over time, compare rhetorical strategies, or surface connections you might not have found through close reading alone. You still decide what the patterns mean and which ones matter—but you can now see across a collection at a scale that changes what's possible to ask.
+## Did the AI read that number?
+{: #from-census-scan-to-comparison}
 
-**Transcribing and searching oral histories.** You have hours—maybe dozens of hours—of recorded interviews. AI can transcribe them quickly and let you search across the full collection: every mention of a place, a practice, a name, an emotion. The transcripts need human review (AI stumbles on names, accents, and specialized terms), but starting from a draft rather than silence saves enormous time and makes large collections usable in ways they weren't before.
+{% include figure.html
+  class="right"
+  width="44%"
+  image-path="/ai-workbench/assets/mapping-with-ai/data/census-1910-nm-cities-table.png"
+  alt="Census table for four New Mexico cities. The percentage increase for Albuquerque in 1910 is faint in the upper right."
+  caption="Population of New Mexico cities, 1860–1910. *Thirteenth Census of the United States*, vol. 3, p. 158."
+  source-url="https://usa.ipums.org/usa/resources/voliii/pubdocs/1910/Vol3/36894832v3ch2.pdf"
+%}
 
-**Analyzing images and visual collections.** You're working with photographs, artworks, maps, or material objects. AI can help you identify visual patterns, compare compositions, tag and categorize at scale, or generate descriptions that make visual collections searchable by text. Those descriptions need checking, especially where cultural context matters. For digital exhibits, AI can also help you create or manipulate images to support your argument or narrative.
+In a workshop at UNM we gave Claude Code this census table and asked for a spreadsheet. It came back with a figure of **76.7%** for Albuquerque’s population growth from 1900 to 1910.
 
-**Research assistance and literature mapping.** Starting a new project or entering an unfamiliar field? AI can help you map the intellectual landscape—identifying key debates, summarizing major positions, suggesting search terms, and pointing toward sources you might not have found on your own. Think of it as a well-read but unreliable research assistant: useful for orientation, always in need of verification. It will sometimes invent books and articles that don't exist, so check every citation.
+One of the digits was hard to read. The model told us it had worked out the percentage by dividing the increase of 4,782 people by the earlier population of 6,238. The arithmetic checks out.
 
-**Structuring messy data.** Archival material often arrives in inconsistent formats—variant spellings, mixed date formats, incomplete records. AI can help normalize and structure that data so you can actually analyze it, map it, or visualize it. The results need spot-checking, but this unglamorous work is often what makes a digital project possible.
+Does that settle it? If you’re studying how fast Albuquerque grew, you can use the two population counts to calculate the change yourself. If you’re studying printing errors in census reports, the model may just have corrected the very thing you’re looking for.
 
-**Thinking and writing tools.** You have a rough argument and want to pressure-test it. AI can help you identify gaps in your reasoning, suggest counterarguments, reframe your claims for different audiences, or help you restructure a draft. Use AI to think more rigorously about what you're trying to say.
+[See the scan, the recorded reply, and the checked data](/ai-workbench/research/census-dashboard.html).
 
-We document what we learn from projects like these in the [AI Sketchbook](/ai/sketchbook): what worked, what didn't, and where the edges are.
+## What would convince you?
+{: #building-capability .clear}
 
+Working with a whole collection raises a different problem. A rough transcription of an interview can be enormously useful for finding the few minutes you want to hear again. A search for a person’s name across fifty interviews might miss many of the places it was mentioned. People use nicknames. Transcription software has a way of turning an unfamiliar name into a familiar word.
 
-## How we work with you
+Before drawing conclusions about who remembered whom, listen to a few stretches of audio where the search turned up nothing. How often do you hear the name? Does it matter who’s speaking? The answer may change what you’re willing to say about the collection.
 
-We want to be part of the research conversation early, not brought in for technical cleanup at the end. Come with a half-formed question, a dataset you've never figured out how to approach, or a sense that your materials could do more than they currently do. We'll think with you about what's possible, design a workflow that fits your materials and questions, iterate together, and get the work into a form that can be shared and preserved.
+The same question comes up when a tool [suggests a bibliography](/ai-workbench/research/annotated-bib.html) or [criticizes a draft](/ai-workbench/research/specialist-reviewers.html). An objection can be worth pursuing even if the evidence offered for it falls apart.
 
-**We start where you are.** Many collaborations begin with something technical and low-stakes: building or updating a website, formatting documents, troubleshooting a project structure. Technical work with clear feedback loops—you can see whether the font changed, whether the site builds—is a good way to get comfortable working with AI before the intellectual stakes are higher. Once that comfort is established, the step into research workflows feels much smaller.
+<div class="meaning-note" markdown="1">
+<span class="meaning-note__label">Would you do it again?</span>
 
-**Class projects.** With some guidance, students can use AI to build things that used to require significant coding skills: searchable archives, interactive timelines, annotated maps, text analysis projects, even small web applications that present research to real audiences. We work with instructors to design [class projects](/public-scholarship/class-projects) where students direct the work, evaluate what AI produces, and take responsibility for the argument.
+For one small table it might be quicker to type the numbers yourself. For a hundred tables, try a clear scan and a messy one. Count the time you spend checking and correcting them. Keep both scans, your instructions, and the results so a colleague can see what you did.
 
-**Interdisciplinary and community collaborations.** The questions humanists ask rarely stay within departmental lines, and neither do we. If you're working with colleagues from another field, or with a community partner whose history and materials deserve scholarly attention, we want to hear about it. Oral history collections in community hands can become searchable archives, and materials sitting in folders can be analyzed, published, and shared.
+[How we check AI-assisted research in Workbench](/ai-workbench/methods/)
+</div>
 
-**Sensitive materials.** Community oral histories, Indigenous collections, unpublished archives, and other sensitive materials shouldn't go into whatever AI tool happens to be convenient. Talk with us before uploading anything. We'll help you think through who has a stake in the material, what permissions matter, and which tools fit, including the [local AI workstation](/about/future-directions) we're building.
+## Bring us a question you’ve put off
+{: #how-we-work-with-you}
 
+If the technical work has been getting in the way, [come talk with us](/collaborate). We can try a small experiment together, work with a class, or visit your department. Sometimes the most useful outcome is finding out early that a different [digital humanities method](/digital-humanities/#selected-work) would serve you better.
 
-## Building capability
+A small experiment also makes a good start on a grant proposal. [See how a pilot can turn into a work plan](/digital-humanities/grants/).
 
-The goal of working with AI is to expand what you can do and ask—and to build the judgment to know when AI is helping and when it's misleading you.
+If you’re working with interviews, student work, or unpublished material, we can start with a public example while we talk through permissions, [AI ethics](/ai/ethics), and whether [running a model locally](/ai/local-ai) makes sense.
 
-Faculty who work through AI-assisted research projects develop the kind of critical fluency that shapes how they design courses and advise students. Students leave with skills and confidence that transfer well beyond a single assignment. And, in addition to the final product, the documented workflow can itself count as a research output.
+## Where to start
+{: #getting-started}
 
-That judgment matters because AI has real limits. It can be confidently wrong, it sometimes invents sources, it reflects the gaps and biases in its training data, and it flattens nuance. Humanists are well equipped to catch these problems, and the field needs them to.
+[Join a workshop](/ai-workbench/workshops/), [follow a tutorial on your own](/ai-workbench/tutorials/), or [email us about a project](mailto:amaranth@unm.edu?subject=DH%20and%20AI).
 
-<p class="section-link-bar"><a href="/ai/humanities-for-ai">Why AI work needs humanists →</a></p>
-
-
-## Getting started
-
-You don't need a technical background. You don't need a fully formed project. You don't even need to know which AI system to use. A question like "Could AI help me with this?" is enough, and we'll work through the rest together.
-
-**Drop by studio hours.** Bring your laptop, or use ours. Bring a question, a dataset, a hunch. We'll explore it together.
-
-{% include studio-hours.html %}
-
-**Book a consultation.** If you'd rather talk through your project before diving in, [book a consultation](/collaborate) and we can figure out whether AI fits, how it fits, and what the project might become.
-
-**Email us.** [amaranth@unm.edu](mailto:amaranth@unm.edu). Even a one-line question is a great place to start.
+For the longer view, read [A Short History of Digital Humanities](/digital-humanities/history/). For the other half of the question, see [what the humanities bring to AI](/ai/humanities-for-ai).

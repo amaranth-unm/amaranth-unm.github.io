@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://amaranth.unm.edu/sitemap.xml
+Sitemap: https://amaranth.unm.edu/ai-workbench/sitemap.xml
+Sitemap: https://amaranth.unm.edu/ai-sketchbook/sitemap.xml

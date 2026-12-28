@@ -1,19 +1,24 @@
 ---
 layout: base
 title: Poster Design Guide
+header-parent: /public-scholarship/posters
 date: 2025-02-01
 description: "Core design principles for academic humanities posters: visual hierarchy, alignment, repetition, and how to embrace the iterative process."
-header-image: /assets/images/headers/archive/common-room-posters.jpg
-header-tier: section
-header-filter: photo
 header-title: "Design your poster"
+header-links:
+  visual-hierarchy: "Direct the eye"
+  alignment--proximity: "Group related ideas"
+  repetition: "Repeat a visual cue"
+  embrace-the-process: "Sketch a first draft"
+header-image: /assets/images/headers/amman-typefounder-1568.jpg
+header-position: 50% 48%
+header-caption: "A typefounder casts metal letters. Type is the main material of a poster, and its size and weight tell viewers what to read first."
+social-image: /assets/images/headers/archive/common-room-posters.jpg
 redirect_from: /craft/poster-design
 ---
 
-## Design is a decision, not decoration
-
-You don't need a design background to make a good poster. But a handful of core principles, borrowed from design thinking and adapted for humanities work, can turn a cluttered draft into something that actually communicates.
-
+Stand a few feet away from your draft. What do you see first? Ask someone who hasn’t spent the last week working on it the same question. Any discrepancy between the two answers is a very good place to start revising.
+{: .lead #design-is-a-decision-not-decoration}
 
 ## Visual hierarchy
 
@@ -42,6 +47,6 @@ The best way to start is not in PowerPoint or Canva---where it's too easy to get
 
 Once you have a layout you like, start to build it digitally. Iterate. Again. And again. Just try to clean up one little detail each time you look at it. If you can't get something to feel right, it's probably not that you're missing a minor adjustment, but need to step back and rethink. Sketch again!
 
-Canva, Google Slides, and PowerPoint all work for poster layout. When you're ready to print, our [poster printing guide](/about/equipment/poster-printer) walks through the process with the studio's HP DesignJet printer.
+Canva, Google Slides, and PowerPoint all work for poster layout. When you're ready to print, our [poster printing guide](/about/equipment/poster-printer/) walks through the process with the studio's HP DesignJet printer.
 
 Aim for intentionality and connection, not perfection: a poster that communicates your ideas visually, and teaches you something about your own argument in the process.

@@ -2,11 +2,13 @@
 layout: base
 title: AI Sketchbook
 description: "UNM students and instructors trade ideas about AI in course planning, assignments, and classroom conversations."
-header-image: /assets/images/headers/punch-card-warehouse.jpg
-header-title: AI Sketchbook
-header-tier: section
-header-filter: photo
-redirect_from: /projects/ai-sketchbook
+header-title: "AI Sketchbook"
+header-note: "What did you have to change the second time you taught it?"
+header-image: /assets/images/headers/weigel-scribe-1698.jpg
+header-position: 65% 55%
+header-caption: "A scribe pauses over his work, head on his hand and quill behind his ear. The Sketchbook is for what instructors work out before students ever see an assignment."
+social-image: /assets/images/headers/punch-card-warehouse.jpg
+seo-title: Share a Teaching Experiment at UNM | Amaranth
 ---
 
 The AI Sketchbook is where people at UNM trade ideas about AI and teaching. Come looking for something to try in class, or bring a question from the work you do before students ever see an assignment.

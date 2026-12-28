@@ -3,17 +3,18 @@ layout: base
 title: Gallery
 date: 2026-01-30
 description: "Examples of student and faculty websites built with Amaranth and Xanthan at UNM. Collaborative class projects, portfolios, ScrollStories, and research sites."
-header-image: /assets/images/headers/gallery.webp
-header-tier: section
-header-filter: photo
-header-position: center 60%
 header-title: "Website Gallery"
+header-note: "Which of these ideas would you borrow for your own site?"
+header-image: /assets/images/headers/gallery.webp
+header-position: 53% 88%
+header-caption: "A collector’s gallery, hung floor to ceiling, with visitors gathered around one painting. This page is the same idea with websites."
 redirect_from: /websites/gallery
 ---
 
 ## What gets built here
 
-All the websites below were built by UNM students and faculty using Amaranth and [Xanthan templates](https://xanthan-web.github.io). They show the range of work that can live well on the open web. [Get in touch](/collaborate) if you have a project taking shape.
+UNM students and faculty made these sites with Amaranth and [Xanthan](https://xanthan-web.github.io). If you see a page that does something you’d like to try, [send us the link](/collaborate). We can show you how it works.
+{: .lead}
 
 ## Class Projects
 {: .gallery-heading}

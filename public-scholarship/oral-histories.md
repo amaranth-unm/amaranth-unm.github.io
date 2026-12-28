@@ -3,28 +3,26 @@ title: Oral Histories
 layout: base
 date: 2025-11-07
 description: "How oral history changes the questions you ask—and what you find. Amaranth supports brainstorming, recording, transcription, and sharing at UNM."
-header-image: /assets/images/headers/oral-history.jpg
-header-tier: section
-header-filter: woodcut
-header-position: center 20%
 header-title: "What the archive can't hold"
+header-note: "A transcript can make a long hesitation vanish."
+header-image: /assets/images/headers/weigel-scribe-1698.jpg
+header-position: 65% 55%
+header-caption: "A scribe has stopped writing and rests his head on his hand. The page won’t show how long he paused. A recording would."
 redirect_from: /craft/oral-histories
 ---
 
-Most research starts with what has already been written down. Oral history starts somewhere else: with living people, spoken memory, and the knowledge that never made it into the archive because it didn't need to—it was passed on in conversation, in practice, in the places people moved through.
+You’ve put a good deal of thought into which questions to ask in an interview. Then, ten minutes in, the person you’re interviewing mentions in passing something you’d have spent the whole hour on if you’d known to ask about it. Now what?
 {: .lead}
 
 ## The interview teaches you what to ask
 
-You arrive with questions you think are the right ones. A good narrator dismantles them. The best oral history interviews don't confirm what you already knew—they surface the gaps in your framework. A narrator who pauses before answering, who circles back to a detail you thought was minor, who laughs at a question you meant seriously: these moments are data. They tell you where your model of the world is wrong.
-
-That's what makes oral history valuable not just as documentation, but as *method*. The process of listening carefully to someone else's account of an experience changes how you think about the experience itself.
+One of the pleasures of doing oral history is finding out which parts of your carefully prepared list of questions you can dispense with. Let the narrator finish. Ask about the detail that caught your attention. Give them room to tell you why it matters to them, if it does.
 
 ## What text can't carry
 
-A transcript is a record of words. A recording carries something else: the shift in someone's voice when a subject becomes difficult, the laughter that undercuts a formal answer, the pause that tells you the question touched something real. These are part of the meaning—and they're lost the moment you reduce the interview to prose.
+A transcript makes it possible to search for every mention of a place. Listen to the recording and you may notice that the narrator laughed each time they mentioned it. Where would you put that in the transcript? And what would you be willing to say about why they laughed?
 
-This isn't an argument against transcription. Transcripts are essential for searching and citation. It's an argument for keeping the recording alongside the transcript—and for treating the recording as a primary source in its own right.
+Keep the recording alongside the transcript when you have permission to do so. It gives the next listener a chance to hear something you missed.
 
 ## Your recordings become an archive
 
@@ -34,7 +32,7 @@ Thinking about preservation early makes the work more valuable. We can help you 
 
 ## How Amaranth can help
 
-We're not a recording service—we're a collaborator. Bring us a project at any stage:
+We can work with you at any stage of a project.
 
 - **Early**: you have a subject but aren't sure what you're asking—we can help you think through the design and the questions
 - **Middle**: you have recordings and need to transcribe, organize, or present them

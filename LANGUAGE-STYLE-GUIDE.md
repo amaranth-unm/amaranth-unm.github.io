@@ -14,6 +14,12 @@ The short version is:
 
 The site should present Amaranth as a collaborative studio: a place where people learn by making public, durable, thoughtful work with technology.
 
+Amaranth is also a place anyone at UNM can get hands-on help with AI. On AI pages, say so in the first sentence:
+
+> Amaranth offers hands-on help with AI to anyone at UNM.
+
+Keep "digital humanities studio" as the identity. Don't let it read as a requirement. A reader from another department should be able to tell in one screen that the workshops and tutorials are for them too.
+
 ## Core Message
 
 Amaranth helps students, faculty, and community collaborators:
@@ -23,6 +29,22 @@ Amaranth helps students, faculty, and community collaborators:
 - Use open, sustainable infrastructure
 - Develop digital and AI fluency without giving up humanistic judgment
 - Make work that reaches audiences beyond a class, conference, or private folder
+
+Amaranth also helps:
+
+- Students, staff, and faculty in any department try AI on research, writing, and other work, and check the results
+- Humanities scholars find out quickly whether a digital method suits their sources
+- Faculty and community partners turn a pilot into a grant proposal
+
+## Who Does What on Campus
+
+Support for teaching with AI (course policies, syllabus statements, teaching consultations) belongs mainly to the Center for Teaching & Learning and UNM AI Resources. Link to them for it. Amaranth's lane is AI for research and other work. The AI Sketchbook is a place to trade assignments. Don't present it as the campus home for teaching support.
+
+## Lead With the Offer
+
+Questions and small scenarios are the studio's voice, and they work well once a reader knows where they are. On pages people arrive at looking for help (the homepage, AI @ Amaranth, Collaborate, Grants & Partnerships, the Workbench home and workshop calendar), put one plain sentence first: what we offer, who it's for, and how to ask. Then the question.
+
+Don't claim what we can't show. Leave out superlatives such as "the most AI help on campus." Give the count instead: how many workshops, tutorials, or examples, and when.
 
 ## Voice
 
@@ -148,6 +170,10 @@ Emphasize ownership, open infrastructure, sustainability, and confidence-buildin
 
 Invite early, unfinished ideas. Make it clear that Amaranth works alongside people rather than taking projects away from them.
 
+### Grants & Partnerships Page
+
+Build the case on "pilot first, then proposal." Say what the studio can contribute to a proposal and what a pilot can and can't show. Name a funder or a past award only when it is accurate and current.
+
 ## Terms and Capitalization
 
 - Use "Amaranth" after the first mention when possible.
@@ -165,7 +191,9 @@ Good calls to action should feel inviting and low-pressure:
 
 - "Drop by studio hours"
 - "Bring a question"
-- "Book a consultation"
+- "Bring us a task"
+- "Email us to arrange a time" (there is no booking page at the moment, so don't promise one)
+- "Try a pilot with us before you write the proposal"
 - "Come talk through an idea"
 - "Start with a rough version"
 - "Explore the guide"

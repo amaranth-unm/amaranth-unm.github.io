@@ -1,0 +1,10 @@
+{% comment %}
+  Closing note for ScrollStory pages: says what kind of page this was and points
+  to the ScrollStories page. The base layout adds it to every page that has
+  `scrollstory: true` in its front matter, so pages don't include it themselves.
+  No parameters.
+{% endcomment %}
+<aside class="scrollstory-note" aria-label="About this page">
+  <p class="scrollstory-note__label">ScrollStory</p>
+  <p>This page is a ScrollStory. The pictures stay put or change as you scroll, so each one arrives when the text gets to it. Have a few sources of your own that deserve a longer look? <a href="{{ '/public-scholarship/scrollstories/' | relative_url }}">See how ScrollStories work</a>.</p>
+</aside>

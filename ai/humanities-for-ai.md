@@ -1,20 +1,20 @@
 ---
 layout: base
+seo-title: Make Haste Slowly | Why the Humanities Matter for AI | Amaranth
 title: Make Haste Slowly
 author: Fred Gibbs
 date: 2026-09-10
-description: "The first humanists ran toward the new technology of their age. Turning our backs on AI would abandon that tradition, and our students with it."
+description: "What does an index of Renaissance proverbs have to do with AI? A case for giving humanists a say in how we design, use, and teach with new tools."
+header-title: "Make Haste Slowly"
+header-note: "A sixteenth-century printer had a few ideas about the perils of working faster."
 header-image: /assets/images/headers/aldine-colophon-1502.jpg
-header-title: Make Haste Slowly
-header-tier: section
-header-filter: botanical
-header-zoom: "auto 82%"
-header-position: "90% 35%"
-header-caption: "Festina lente: Aldus's anchor-and-dolphin mark, from his 1502 edition of Dante"
+header-position: 50% 50%
+header-caption: "A dolphin for speed, wound around an anchor for restraint. Aldus Manutius used the emblem with the motto “festina lente,” make haste slowly."
+header-fit: contain
 redirect_from: /projects/humanities-for-ai
 ---
 
-The humanities have never been about avoiding the technologies that shape how people read, write, and think. They have been about understanding those technologies better than anyone else and bending them toward human ends.
+What might humanists contribute to the development of artificial intelligence? I’d suggest a look at the bottom of the title page of a book of proverbs printed in Venice in 1508. It’s very easy to get distracted by the dolphin. [Look just below it.](#two-indexes)
 {: .lead}
 
 {% include figure.html class="right" width="40%" image-path="/assets/images/projects/durer-erasmus-1526.jpg" caption="Albrecht Dürer's 1526 engraving of Erasmus. The Greek line promises that his writings will show a better likeness than the picture." source-url="https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Erasmus_of_Rotterdam,_1526,_NGA_6672.jpg" %}
@@ -22,31 +22,38 @@ The humanities have never been about avoiding the technologies that shape how pe
 From January to September of 1508, Erasmus lived and worked in the Venice household of the printer Aldus Manutius. He had come with a collection of classical proverbs he wanted to expand, and the shop gave him what no single library could: a circle of Greek scholars, their manuscripts, and a press that could carry the result across Europe. That September, Erasmus published a new *Adages* with more than three thousand entries, up from about eight hundred in the first edition. It became one of the most widely read books of the century.[^geanakoplos]
 {: .dropcap}
 
-Aldus was a humanist before he was a printer. He spent years as a tutor to young princes before opening his shop in 1495, and he treated the press as an instrument of learning. He published Greek texts that had barely circulated in the West, and in 1501, with a Virgil set in a new italic type, he began producing small editions of the classics that a student could carry in a pocket rather than consult at a lectern. On the title page of the *Adages*, the note Erasmus wrote to readers addresses them as *studiosi*, those who study, and begins: *Quia nihil aliud cupio quam prodesse vobis*—because I want nothing more than to be useful to you.[^titlepage]
+Aldus was a humanist before he was a printer. He spent years as a tutor to young princes before opening his shop in 1495, and he treated the press as an instrument of learning. He published Greek texts that had barely circulated in the West, and in 1501, with a Virgil set in a new italic type, he began producing small editions of the classics that a student could carry in a pocket rather than consult at a lectern. On the title page of the *Adages*, the note Aldus wrote to readers addresses them as *studiosi*, those who study, and begins: *Quia nihil aliud cupio quam prodesse vobis*—because I want nothing more than to be useful to you.[^titlepage]
 
-{% include figure.html class="left" width="36%" image-path="/assets/images/projects/aldine-adagia-1508.jpg" caption="Title page of the 1508 *Adages*, with Aldus's note to readers and his anchor-and-dolphin mark." source-url="https://commons.wikimedia.org/wiki/File:Erasmus_Adagia,_Aldine_1508_(Basel_Univ_Lib).jpg" %}
+<div id="two-indexes">
+{% include figure.html class="left" width="36%" image-path="/assets/images/projects/aldine-adagia-1508.jpg" alt="The 1508 title page, with three lines about the double index directly below the anchor and dolphin." caption="Title page of the 1508 *Adages*, with Aldus's note to readers and his anchor-and-dolphin mark." source-url="https://commons.wikimedia.org/wiki/File:Erasmus_Adagia,_Aldine_1508_(Basel_Univ_Lib).jpg" %}
 
-The print shop was not a place humanists visited in order to complain about it. It was where many of them worked. As the historian Anthony Grafton has shown, early modern printing houses were full of scholars reading proof, checking copy against manuscripts, and catching the errors that a new machine could multiply by the thousand.[^grafton] In the engraving below, from a series celebrating the new inventions of the age, one of them stands a few steps from the press, spectacles on, checking a freshly printed sheet.
+</div>
+
+In three rather inconspicuous lines below the dolphin, Aldus advertises a *duplex index*. Two indexes. One arranges the sayings alphabetically, the other by subject. If you can remember how a proverb begins, the first is enormously helpful. If you’re reasonably sure the ancients had something to say about your present predicament but have no idea what it was, you’d like the second.
+
+Somebody, incidentally, had to decide what each of those three thousand proverbs was *about*. We tend to reserve the term interpretation for what scholars do once they’ve found what they’re looking for. A considerable amount of it has already gone into making the looking possible.
+
+As Anthony Grafton has shown, early modern printing houses were full of scholars reading proof, checking copy against manuscripts, and catching the errors that a press could multiply by the thousand.[^grafton] In the engraving below, one of them stands a few steps from the press, spectacles on, checking a freshly printed sheet.
 
 Aldus's own printer's mark, the dolphin wrapped around an anchor at the top of this page, was an emblem of a motto attributed to the emperor Augustus: *Festina lente*, make haste slowly. In the new *Adages*, Erasmus wrote a long essay on the phrase and used it to praise his printer.[^erasmus]
 
 <div class="note-box" markdown="1">
 <span class="note-box__label">Festina lente</span>
 
-The motto yokes two opposites, and Aldus's mark draws them: the dolphin, swiftest of creatures, wrapped around the anchor that holds a ship in place. Speed and steadiness at once. It is not a bad description of what good work with AI requires.
+The dolphin suggests speed, the anchor steadiness. If you’ve ever tried to finish an index while a book was in production, you can probably appreciate the appeal of both.
 </div>
 
 {% include figure.html class="center" width="100%" image-path="/assets/images/headers/workshop2.jpg" caption="*Impressio Librorum* (Printing Books), from Jan van der Straet's series *Nova Reperta* (New Inventions), designed in the late 1580s." %}
 
-Five centuries later, the humanities face a new machine for producing text, and many of us have chosen to stand outside the shop. We ban it from our syllabi. We run student essays through detection software that researchers have found consistently misclassifies writing by non-native English speakers as machine-generated.[^liang] We reassure one another that AI can't really read, or write, or think. The scholar Leif Weatherby calls that last reflex "remainder humanism": the habit of saying that "machines can do x, but we can do it better or more truly." It turns every encounter into a John Henry contest, and it keeps us from engaging seriously with the technology itself.[^weatherby]
+There are all kinds of perfectly good reasons for keeping AI out of a course. You might want students to work out for themselves how to describe an argument, for instance. It’s a little peculiar, though, if the one occasion on which we invite AI into that course is to help us decide whether a student cheated. Researchers have shown how readily detectors can misclassify the work of students writing in a second language.[^liang]
 
-We understand the impulse. But turning our backs on AI is the least humanistic response available to us.
+It’s also tempting to make a list of things we can still do better. Leif Weatherby calls this “remainder humanism,” the habit of saying that “machines can do x, but we can do it better or more truly.”[^weatherby] I’m quite happy to concede the indexing speed competition. I’d like a say in what goes in the index.
 
 
 * * *
 {: .section-break}
 
-Humanists are, in fact, unusually well prepared for this moment. Large language models are made of language: of human writing in all its genres, registers, biases, and borrowed voices. Weatherby argues that these systems are best understood not as artificial minds but as machines that produce culture, which puts them squarely in the territory of people who study how culture works. The central issues of AI use—authorship and credit, evidence and truth, bias and representation, consent and privacy—are home ground for the humanities. So are the questions that matter most when a student or a scholar sits down with one of these tools. Who is speaking? On what authority? What has been left out? Is this source real? What does this text want from me?
+Weatherby asks us to think about language models as machines that produce culture. Try getting one to describe a debate in a field you know well. Who, according to this account, is entitled to an opinion? Who seems to be speaking for an entire discipline? How did a point you thought was still very much up for discussion get settled so amicably?
 {: .dropcap}
 
 {% include figure.html class="left" width="32%" image-path="/assets/images/headers/mechanical-turk.webp" caption="The eighteenth-century chess automaton known as the Turk, with its hidden human player, as imagined by Joseph Friedrich von Racknitz in 1789." source-url="https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg" %}
@@ -60,16 +67,18 @@ Those are also questions about the people inside the machine. In August 2026, Am
 
 {% include figure.html class="right" width="34%" image-path="/assets/images/projects/aldine-virgil-1501.jpg" caption="Aldus's pocket Virgil of 1501, the first book printed in italic type. The borders were painted by hand after printing." source-url="https://commons.wikimedia.org/wiki/File:Page_from_the_edition_of_Virgil_printed_by_Aldus_Manutius_in_1501.jpg" %}
 
-None of this means dismissing the technology's promise, which is real, especially in education. In a randomized trial at Harvard, students in an introductory physics course who worked with an AI tutor learned more, in less time, than students in an active-learning classroom.[^kestin] The tutor worked because teachers designed it around how people learn: it offered hints one step at a time instead of handing over answers. A field experiment with nearly a thousand high-school math students showed the other side. Students given unrestricted access to GPT-4 did better on practice problems, but once the tool was taken away they performed worse than students who had never used it. A version designed to coach rather than answer largely avoided the damage.[^bastani] The lesson of both studies is the same: what makes AI good or bad for learning is how its taught.
+What do we mean, for instance, when we say students learned more with AI? In a randomized trial at Harvard, introductory physics students using an AI tutor learned more in less time than students in an active-learning classroom.[^kestin] The tutor offered hints a step at a time. In another study, high school math students with unrestricted access to GPT-4 did better on practice problems. Once they lost access, they did worse than students who’d practiced without it. A version designed to coach students largely avoided that effect.[^bastani]
 
-Our students are already using these tools, whether we allow it or not. The question is whether anyone will teach them to use them well. In a 2025 survey of 319 knowledge workers, the more people trusted AI, the less critical thinking they reported doing; the more confident they were in their own expertise, the more critically they engaged with its output.[^lee] That is an argument for exactly the kind of education the humanities provide: not training in how to operate a tool, but the formation of judgment strong enough to question one.
+There’s a fairly consequential distinction between getting better at the practice problems and getting better at doing the problems on your own. You’d want to know which of the two you were measuring before announcing how well the semester went.
 
-That starts with learning the tools ourselves, and many humanists have been poorly served by first impressions. A colleague types a one-line question into a chatbot, gets back something fluent and generic, and concludes that the technology is shallow. But a question with no context gets the answer you'd get from a well-read stranger at a party. We would never hand a new research assistant a single sentence and expect a useful memo; we'd explain the project, the sources, the audience, and what we already know. We spend whole seminars teaching students that a good research question does half the work of research. The problem usually isn't the machine. It's the brief, and writing a good brief is a skill humanists already have.
+A 2025 survey of 319 knowledge workers found that the more people trusted AI, the less critical thinking they reported doing. The more confident they were in their own expertise, the more critically they engaged with the output.[^lee] Which raises a rather inconvenient pedagogical question. How does a student who’s taking the course to acquire some of that expertise know when to be suspicious?
+
+One thing we can do is let students in on what makes *us* suspicious. Put a paragraph from a chatbot on the screen and stop where you’d normally stop reading to go look something up. Explain why you stopped there. It might be a date. It might be a perfectly ordinary adjective like *widespread*, which has just committed somebody to a whole lot of counting.
 
 <div class="note-box note-box--rose" markdown="1">
 <span class="note-box__label">Learning AI yourself</span>
 
-- Brief it the way you'd brief a new research assistant: the project, the sources, the audience, and what you already know.
+- Tell the tool what you’re working on, which sources to use, and who will read the result.
 - Try it on material you know cold, so you can see exactly where it's right, wrong, or merely plausible.
 - Treat the first answer as a draft to argue with and ask follow-up questions.
 - Check every citation. The machine will sometimes invent them.
@@ -78,48 +87,47 @@ That starts with learning the tools ourselves, and many humanists have been poor
 <div class="note-box note-box--purple" markdown="1">
 <span class="note-box__label">Teaching it to students</span>
 
-- Assign the prompt along with the product: have students submit their prompts and explain their choices.
+- Ask students to show you a prompt they revised and explain why.
 - Ask students to compare their own reading of a source with an AI's reading, and account for the differences.
-- Make verification part of the grade: sources checked, errors caught, claims corrected.
+- Give credit for explaining how they checked a claim, even when it held up.
 - Teach students when to close the window and think alone.
 </div>
 
-Teaching AI well also means teaching students when to say no. Our graduates will be asked, by employers and clients and sometimes by their own institutions, to do things with AI that shouldn't be done: to invent a quotation, to feed a community's oral histories into a commercial tool without asking the community, to pass off generated text as reporting. In May 2025, the *Chicago Sun-Times* and the *Philadelphia Inquirer* ran a summer reading list that recommended new novels by Isabel Allende and Min Jin Lee. Neither book exists, and neither did several others on the list. A freelancer had used AI to put the section together, and it ran without review from the *Sun-Times*'s editors.[^suntimes] Any English major could have caught it. The failure wasn't a lack of technology. It was that no one in the chain had the habit, or the standing, to stop and ask whether the books were real.
+There’s also the question of who gets to stop the presses. In May 2025 the *Chicago Sun-Times* and the *Philadelphia Inquirer* ran a summer reading list that recommended new novels by Isabel Allende and Min Jin Lee. Neither book exists. A freelancer had used AI to put the section together, and it ran without review from the *Sun-Times*’s editors.[^suntimes] It’s easy enough to say someone should have checked. Whose job was it? Had anybody allowed time for it?
 
-The same judgment is what lets AI amplify creativity instead of flattening it. In a 2024 experiment, writers given story ideas by a language model produced stories that readers rated as more creative and better written, especially when the writers were less creative to begin with. The AI-assisted stories also resembled one another more.[^doshi] That is the promise and the problem in a single result. AI can get a beginner past the blank page.
+Here’s a result I find much more unsettling. In a 2024 experiment, readers rated stories by writers who’d received ideas from a language model as more creative and better written. The stories also resembled one another more.[^doshi] If you were grading the papers one at a time you might be delighted.
 
-> It takes something else—taste, voice, a sense of what hasn't been said—to make the result worth reading. That something else is what we teach.
+> At what point in the stack would you start to wonder why you were reading the same rather good paper again?
 {: .pull-quote}
 
-In our own studio, AI has lowered the technical barriers that used to keep student projects small: students who have never written code can now build searchable archives, interactive maps, and public websites for their research. They need guidance about what's worth building, and the judgment to notice when the tool is leading them astray.
+At Amaranth we can now help a student who’s never written code make a searchable archive. I’m delighted about this. I’m also interested in what happens when we ask two students to make different indexes to the same collection and see what each of them can find.
 
 * * *
 {: .section-break}
 
-All of this would be easier if the value of the humanities were obvious. It isn't, least of all to the people who most need to see it. Over the past decade, the study of English and history in American colleges has fallen by a third, as Nathan Heller documented in *The New Yorker*.[^heller] AI has handed skeptics a new argument: if a machine can produce a competent essay, why pay anyone to teach students to write one? That argument rests on two mistakes at once. It overestimates what AI can do, and it misunderstands what humanists do.
+Nathan Heller documented a striking decline in the study of English and history in American colleges.[^heller] A machine that can turn out a passable essay gives us a particularly good occasion to explain why we’d go to so much trouble to teach someone to write one.
 {: .dropcap}
 
-> We have never been in the business of producing competent essays. We are in the business of producing people who can tell a real source from a fake one, hear what a text is doing beneath what it says, and make an argument they can defend.
+> How often have you found out what you thought about something in the course of trying to write about it?
 {: .pull-quote}
 
-AI makes those capacities more valuable, not less, but no one will take that on faith. If humanists refuse to engage with AI, we confirm the caricature that we are custodians of a past the machines have made obsolete. If we engage—if we teach students to learn with these tools and to push back against their misuse, if we show what careful AI-assisted scholarship looks like, if we're in the room when our universities decide how to use them—we make the case in the only way that works. We have to fight for this, and the fight is the work itself.
-
-Some of that work has begun. The Modern Language Association and the Conference on College Composition and Communication formed a joint task force that has called for "critical AI literacy" across writing, literature, and language programs.[^mla] The rest of us should follow.
+If the answer is “fairly often,” we ought to be quite specific about which parts of the writing we’re encouraging students to dispense with. The Modern Language Association and the Conference on College Composition and Communication have called for “critical AI literacy” across writing, literature, and language programs.[^mla] Here are a few things I’d like that to mean in practice.
 
 <div class="studio-bridge" markdown="1">
 <span class="note-box__label">What we're asking</span>
 
-**Of humanists:** learn these tools well enough to teach them, and to criticize them from knowledge rather than rumor. Try them on the materials you know best, and write down what happens.
+**In our own research**, document an experiment well enough for someone else to criticize it. What went into the collection? What couldn’t you search? What difference did it make?
 
-**Of departments:** teach students to learn with AI, and to refuse it when refusing is the right call. Build that into the curriculum rather than leaving it to individual syllabi. And count the work: a documented AI-assisted workflow that others can inspect and adapt is a scholarly contribution.
+**In departments**, compare notes on which parts of an assignment you’d be willing to turn over to a machine. Give colleagues credit for publishing the work it took to find out.
 
-**Of universities:** put humanists in the room when AI initiatives are designed, not after the contracts are signed.
+**At universities**, involve humanists in decisions about what tools to build or buy while it’s still possible to change the specifications, including the decision to buy anything at all.
+
 </div>
 
 * * *
 {: .section-break}
 
-Aldus's motto still works. Make haste, because our students are already using these tools and the decisions about how our institutions will use them are being made now. But make haste slowly, with the patience of people who check the source, read the proof, and ask what a text is for. The first humanists moved into the print shop and made the new machine serve learning. It's our turn.
+I keep coming back to those three lines under the dolphin. We know who collected the proverbs and who printed the book. Who decided which of them I’d find if I went looking for advice about friendship? I’d like to be able to ask the same question of the next search tool our university buys. Preferably while we’re still shopping. *Festina lente.*
 {: .dropcap}
 
 <p class="section-link-bar"><a href="/ai/humanities-research">Work with us on AI research →</a></p>

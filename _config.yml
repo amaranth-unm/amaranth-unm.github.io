@@ -1,10 +1,20 @@
 title: Amaranth
-description: "Amaranth is the Digital Humanities and Public Scholarship Studio at the University of New Mexico, supporting students and faculty with websites, digital storytelling, 3D printing, and open-source tools."
+description: "Amaranth is the Digital Humanities and Public Scholarship Studio at the University of New Mexico, where students and faculty explore AI in teaching and research, digital storytelling, websites and 3D printing."
 url: https://amaranth.unm.edu
 repository: amaranth-unm/amaranth-unm.github.io
-baseurl: 
+baseurl: ""
 safe: true
 plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
 analytics_id: G-RR5V3Q24RH
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - HEADERS.md
+  - LANGUAGE-STYLE-GUIDE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - about/name-origins/images/IMAGE-SOURCES.md

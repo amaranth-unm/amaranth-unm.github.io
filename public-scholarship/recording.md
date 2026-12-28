@@ -3,19 +3,25 @@ title: Recording Audio
 layout: base
 date: 2025-11-07
 description: "Quick tips for recording audio on your phone, with a USB mic, or in Audacity. Practical guidance for oral histories, podcasts, and audio projects at UNM."
-header-image: /assets/images/headers/recording-audio-header.jpg
-header-tier: banner
-header-filter: photo
 header-title: "Quick Tips for Recording Audio"
+header-links:
+  your-phone-is-enough-to-start: "Use a phone"
+  recording-with-audacity: "Set up Audacity"
+  record-your-audio: "Make a recording"
+  next-steps: "After recording"
+header-image: /assets/images/projects/durer-erasmus-1526.jpg
+header-position: 60% 12%
+header-caption: "Dürer sketched Erasmus in person but made this engraving about six years later, working from what he already had on paper. With a recording, too, you can only edit what you captured."
+social-image: /assets/images/headers/recording-audio-header.jpg
 redirect_from: /craft/recording
 ---
 
+Try recording a minute of your own voice in the room where you plan to do the interview. Listen back with headphones. It’s remarkable how much more interested your microphone can be in the air conditioner than you are.
+{: .lead}
+
 ## Your phone is enough to start
-The easiest way to record audio is to use an app on an iPhone or Android phone, although this option results in lower audio quality.
 
-It's usually not worth trying to edit a sound file on your phone. It's much faster and easier to instead upload the sound file to a cloud storage location so that you can later download it onto a computer for editing. 
-
-Here are some quick steps for each:
+Try moving the phone closer to the speaker or farther from the source of the noise, then listen again. Before recording an interview, agree on how you’ll transfer, store, and share the file. For editing, it helps to have a copy on your computer.
 
 ### iPhone
 - Use the built-in Voice Memos app

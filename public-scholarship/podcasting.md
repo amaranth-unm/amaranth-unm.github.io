@@ -3,11 +3,11 @@ title: Podcasting
 layout: base
 date: 2025-11-07
 description: "Podcasting as research practice and public scholarship at UNM. Amaranth supports concept development, recording, editing, and sharing your work with wider audiences."
-header-image: /assets/images/headers/bells.jpg
-header-tier: section
-header-filter: photo
-header-position: center center
 header-title: "Think out loud"
+header-note: "When was the last time you heard a scholar change their mind?"
+header-image: /assets/images/projects/durer-erasmus-1526.jpg
+header-position: 33% 10%
+header-caption: "The Greek inscription beside Erasmus says his writings show him better than this portrait can. A podcast adds the voice."
 redirect_from: /craft/podcasting
 ---
 

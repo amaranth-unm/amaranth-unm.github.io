@@ -1,15 +1,28 @@
 # Amaranth Project Guidelines
 
 ## What is Amaranth?
-Amaranth is UNM's Digital Humanities Studio emphasizing public humanities scholarship, student/faculty research support, and community engagement. The website serves as both a resource hub and promotional site for the studio's services.
+Amaranth is UNM's digital humanities studio. It supports student and faculty research, public humanities scholarship, and community engagement, and it offers hands-on AI help (workshops, tutorials, and one-on-one sessions) to every department at UNM. The website is both a resource hub and the studio's public face.
 
 **Primary maintainers:** Fred Gibbs (director) + graduate student studio manager
 
+**What the site should accomplish:**
+- Anyone at UNM looking for help with AI should recognize Amaranth as a place to get it, whatever their department. Open the AI pages with a plain statement of what is offered, to whom, and how to ask. Keep the humanist argument, but put it after that.
+- Teaching support for AI (course policies, syllabus statements) belongs mainly to the Center for Teaching & Learning. Point there for it. Amaranth's lane is AI for research and other work, plus the AI Sketchbook as a place to trade assignments.
+- Humanities scholars should come away curious about what digital methods, now quicker to try with AI, could do with their own sources.
+- Faculty and community partners should see Amaranth as a collaborator on grant proposals: pilot first, then proposal (`/digital-humanities/grants/`).
+
 **Target audiences:**
+- UNM students, staff, and faculty in any department who want to try AI on research or other work
+- Humanities faculty and graduate students considering a digital or AI-assisted project, including a grant-funded one
 - Faculty creating websites for research projects or groups
 - Students building personal portfolios
 - Instructors running multi-semester class projects
-- Anyone interested in digital humanities collaboration
+- Community partners and anyone interested in digital humanities collaboration
+
+**Companion sites** (separate repos, published under amaranth.unm.edu):
+- AI Workbench (`/ai-workbench/`, repo `ai-workbench`): AI workshops, tutorials, research examples, and methods. The workshop series was called Reliable AI until December 2026.
+- AI Sketchbook (`/ai-sketchbook/`, repo `ai-sketchbook`): teaching activities and assignments.
+- `/reliable-ai/` (repo `reliable-ai`) only redirects old addresses to AI Workbench.
 
 ## Tech Stack
 - **Static site generator:** Jekyll (GitHub Pages compatible)
@@ -45,6 +58,7 @@ Then visit http://localhost:4000
 │   ├── optimize-images.sh   # shared with Xanthan — don't edit
 │   └── update-image-refs.sh # shared with Xanthan — don't edit
 ├── about/               # "About" menu: studio pages, equipment/, name-origins/
+├── digital-humanities/  # "Digital Humanities" menu: overview, history/, grants/
 ├── ai/                  # "AI" menu
 ├── public-scholarship/  # "Public Scholarship" menu: websites, posters, audio guides
 ├── 3d-pedagogy/         # "3D Pedagogy" menu: index is Tactile Learning; printing/, objex/
@@ -99,7 +113,7 @@ title: Page Title
 layout: base
 date: YYYY-MM-DD
 header-image: /assets/images/headers/image-name.jpg
-header-height: 60vh  # optional, defaults vary
+# HEADERS.md lists the header fields; a ScrollStory page also sets `scrollstory: true`
 ---
 ```
 
@@ -142,7 +156,7 @@ copy newer versions from xanthan-web. What's specific to Amaranth is the sizes:
 | team | 1200px | Portraits |
 
 ## Navigation
-Navigation is defined in `_data/top-nav.yml`. Each top-level menu has one folder, and a page lives in the folder of the menu it appears under, so the URL matches the menu (About > Future Directions is `about/future-directions.md` at `/about/future-directions`). Pages that aren't in a menu go in the folder of the section they belong to.
+Navigation is defined in `_data/top-nav.yml`. Each top-level menu has one folder, and a page lives in the folder of the menu it appears under, so the URL matches the menu (About > The Studio is `about/space.md` at `/about/space`). Pages that aren't in a menu go in the folder of the section they belong to.
 
 When adding new pages:
 1. Create the markdown file in the folder for its menu
@@ -151,7 +165,7 @@ When adding new pages:
 
 When moving or renaming a page, keep its old URL working: `git mv` the page together with its `images/` folder, update links to it, and add the old URL to its front matter as `redirect_from: /old/path` (the `jekyll-redirect-from` plugin builds the redirect).
 
-Don't create top-level folders that share a name with another amaranth-unm repo published under amaranth.unm.edu, such as `ai-sketchbook/`, `reliable-ai/`, or `campus-history/`. Those URLs belong to the separate sites.
+Don't create top-level folders that share a name with another amaranth-unm repo published under amaranth.unm.edu, such as `ai-workbench/`, `ai-sketchbook/`, `reliable-ai/`, or `campus-history/`. Those URLs belong to the separate sites.
 
 ## Common Tasks
 

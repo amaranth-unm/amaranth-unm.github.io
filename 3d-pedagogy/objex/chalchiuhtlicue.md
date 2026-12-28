@@ -1,14 +1,18 @@
 ---
 layout: base
 title: Chalchiuhtlicue
+description: "What happens to a monumental statue when it fits in your palm? Printing a 3D scan of the Teotihuacán statue of Chalchiuhtlicue at Amaranth."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-03
+header-id: chalchiuhtlicue
+header-note: "Does a statue still feel monumental when it fits in your palm?"
 header-image: /assets/images/headers/charnay-1.jpg
+header-position: 50% 58%
+header-caption: "The statue of Chalchiuhtlicue at Teotihuacán in the 1880s, still partly buried in rubble. Our print of it fits in the palm of a hand."
 redirect_from: /projects/objex/chalchiuhtlicue
 ---
 
-# Chalchiuhtlicue
 We wondered about how 3D printing an object might affect our sense of its materiality. In particular, the size of the 3D model might reveal or obscure something about the original artifact. As we browsed available 3D model files, one of them stood out as an excellent illustration of this dynamic: a model made from a 3D scan of the statue of Chalchiuhtlicue from the Teotihuacán civilization.
 
 On the [Scan the World repository](https://www.myminifactory.com/object/3d-print-monumental-statue-of-chalchiuhtlicue-56241), we found a printable 3D model, in STL format, for this statue. The 3D model adds one more chapter to this object's long history, from Teotihuacán's flourishing in the early centuries of the first millennium to its current placement at the center of a large gallery at the [National Anthropology Museum](https://mna.inah.gob.mx/colecciones_detalle.php?id=1412) in Mexico City.

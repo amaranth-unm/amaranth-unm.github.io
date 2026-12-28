@@ -1,25 +1,28 @@
 ---
 layout: base
 title: Cylinder Seals
+header-parent: /3d-pedagogy/3d-projects/
+description: "Roll a 3D-printed Mesopotamian cylinder seal across Play-Doh to see how an engraved cylinder leaves a repeating impression."
 subtitle: 
 author: Jonathan Seyfried
 date: 2026-12-08
-header-image: images/clay-puabi.png
-header-tier: section
 header-title: "Tactile Pedagogy with Ancient Mesopotamian Cylinder Seals"
+header-note: "A signature you have to roll out to read."
+header-image: images/clay-puabi.png
+header-caption: "A banquet in two rows, with Puabi’s name in cuneiform alongside. The scene only appears once the seal has been rolled out."
 
 redirect_from: /projects/3d-pedagogy/cylinder-seals/
 ---
 
-Feel the roll!
-{: .lead} 
+Flatten a piece of Play-Doh, press one of our printed cylinder seals into it, and roll. How far do you have to go before you see the same person twice?
+{: .lead}
 
-This is one of the most popular activities for visitors to the Amaranth Studio. Manipulating Play-Doh takes us back to childhood, and our elementary-aged visitors have also loved this activity. Maybe there's also a bit of stress relief in flattening the Play-Doh as you prepare to re-enact the way elite Ancient Mesopotamians authorized their documents made on clay tablets. When you press and roll the cylinder seal into Play-Doh, you carry out the same motions of a queen from over 4,000 years ago. 
+This is one of our most popular activities with visitors to the studio, including elementary school students. There may also be a bit of stress relief in flattening the Play-Doh. In the process you get a feel for how someone in ancient Mesopotamia could use an engraved cylinder to authorize a document on clay.
 
-# Centering the Tactile Experience
-We found the 3D model for this project on a popular repository, Thingiverse, so we are not the only ones to print out a replica of Queen Puabi's cylinder seal. However, this project brings us closer to an articulation of the pedagogical value of the tactile experience. When someone maniuplates a replica of a Mesopotamian cylinder seal they develop an understanding of the relationship between the object's cylindrical shape, its engraved surface, the bodily movements necessary to operate it, and the resulting impression on clay. Some of this knowledge is difficult to acquire through visual observation alone. Even for those who consider the Play-Doh nothing more than a gimmick, simply taking the time to have a physical experience allows for increased attention to the delivery informational content. 
+## Centering the Tactile Experience
+We found a model of Queen Puabi’s seal on Thingiverse. With the replica in hand you can try varying the pressure, starting in a different place, or rolling the seal in the other direction. Put two impressions next to one another. How would you tell they came from the same seal?
 
-# History Communication
+## History Communication
 
 {% include figure.html
   class="right"

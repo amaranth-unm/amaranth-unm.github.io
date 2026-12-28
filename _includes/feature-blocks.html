@@ -1,7 +1,7 @@
 {% comment %}
   Shared full-bleed showcase rows. Reads include.cards; falls back to
   page.features for the homepage's own sections. Each entry takes:
-    title, image (or thumbnail), text (or description), an optional
+    title, an optional id, image (or thumbnail), image-alt, text (or description), an optional
     features: list of technical/innovation notes (rendered smaller, below
     the main text), link + link-text for the main button, and an optional
     more: list of {title, url}.
@@ -25,11 +25,12 @@
     {% assign items = include.cards | default: page.features %}
 
     {% for feature in items %}
-    {% assign block_image = feature.image | default: feature.thumbnail %}
+    {% assign block_path = feature.image | default: feature.thumbnail %}
+    {% capture block_image %}{% include image-path.html image-path=block_path %}{% endcapture %}
     {% assign block_text = feature.text | default: feature.description %}
     {% assign is_external = false %}
     {% if feature.link contains 'http' %}{% assign is_external = true %}{% endif %}
-    <div class="feature-block{% if include.screenshot %} feature-block-screenshot{% endif %}">
+    <div class="feature-block{% if include.screenshot %} feature-block-screenshot{% endif %}"{% if feature.id %} id="{{ feature.id | escape }}"{% endif %}>
       {% if include.screenshot %}
       {% comment %} Split/join drops the protocol and any trailing slash {% endcomment %}
       {% assign address = feature.link | remove: 'https://' | remove: 'http://' | split: '/' | join: '/' %}
@@ -43,7 +44,7 @@
       {% else %}
       <div class="feature-block-image{% if feature.filter %} filter-{{ feature.filter }}{% endif %}"
         style="background-image: url('{{ block_image }}'); background-position: {{ feature.position | default: 'center' }}; background-size: {{ feature.zoom | default: 'cover' }};"
-        role="img" aria-label="{{ feature.title }}">
+        role="img" aria-label="{{ feature.image-alt | default: feature.title | escape }}">
       </div>
       {% endif %}
       <div class="feature-block-text">

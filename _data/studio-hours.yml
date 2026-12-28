@@ -3,7 +3,7 @@
 # For a term with regular hours, list entries under `hours`.
 # For a term without regular hours, use `message` instead.
 
-current_term: "202680"
+current_term: "202710"
 
 terms:
   "202660":
@@ -21,3 +21,9 @@ terms:
         time: "2:00–3:00"
       - day: "Thursdays"
         time: "2:00–3:00"
+
+  # Replace `message` with an `hours` list once the spring schedule is set.
+  "202710":
+    label: "Spring 2027"
+    message: "Spring hours aren't set yet. Email us to arrange a time."
+    email: "amaranth@unm.edu"

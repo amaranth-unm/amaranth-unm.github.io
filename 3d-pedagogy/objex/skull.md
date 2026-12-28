@@ -1,14 +1,19 @@
 ---
 layout: base
 title: Bronze Skull
+description: "Two bronze-filament skulls 3D printed at Amaranth for a UNM history class on mortality."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-03
+header-title: "Brad and Chad"
+header-id: brad-and-chad
+header-note: "Two plastic skulls for a class on mortality."
 header-image: /assets/images/headers/skull-temp.jpg
+header-position: 30% 53%
+header-caption: "Two skulls partway through a print. The modeler adjusted the anatomy so they could be printed without supports."
 redirect_from: /projects/objex/skull
 ---
 
-# Brad and Chad
 When faculty and instructors approach us with a concept for bringing digital methods into the classroom, we like thinking through the physical form with them. This time, the result was especially satisfying. We printed two skulls to help students get a visceral experience with a philosophical concept. We did not anticipate how much the bronze filament would add.
 
 In Fall 2025, UNM Department of History PhD Candidate [Emily Heimerman](https://history.unm.edu/people/graduate-students/index.html) is teaching a course titled 'The Living and the Undead.' The course description reads as follows:

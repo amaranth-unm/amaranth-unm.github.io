@@ -1,14 +1,19 @@
 ---
 layout: base
 title: Memorial to the Victims of Communism
+header-breadcrumb: "Communism memorial"
+description: "A 3D print of the Memorial to the Victims of Communism shows how much of a scanned object’s apparent texture is really color."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-03
+header-title: "Printing Texture"
+header-id: printing-texture
+header-note: "How much of what looks like texture is actually color?"
 header-image: /assets/images/headers/com-statue-close.jpg
+header-caption: "The original memorial, close up. Its rough surface is the kind of texture 3D scans usually lose, which is why we wanted to print this one."
 redirect_from: /projects/objex/anticommunist
 ---
 
-# Printing Texture
 Across our 3D printing work, we've sometimes felt disappointed by the lack of surface texture that gets picked up by 3D scanners. 
 
 The human eye ascertains depth through color shading but a computer can't do that very easily. To capture texture, the 3D scanning process must include creating data on depth, using technology such as LiDAR or infrared, which can be tricky to do well. This is the reason that so many 3D scanned models lack texture. 

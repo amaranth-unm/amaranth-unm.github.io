@@ -3,24 +3,24 @@ title: Editing with Audacity
 layout: base
 date: 2025-11-07
 description: "A beginner's guide to editing audio in Audacity. Trim pauses, remove glitches, add music, and export your finished podcast or oral history recording."
-header-image: /assets/images/headers/sound-editing-header.jpg
-header-tier: banner
-header-filter: photo
 header-title: "Editing with Audacity"
+header-note: "A pause can be the most interesting part of an interview."
+header-image: /assets/images/headers/amman-typefounder-1568.jpg
+header-position: 50% 48%
+header-caption: "A typefounder makes type one letter at a time. Audio editing works at the same scale: a breath, a pause, a single word."
+social-image: /assets/images/headers/sound-editing-header.jpg
 redirect_from: /craft/audacity
 ---
 
 
+For your first edit, make a copy of the recording and try removing a few seconds from the beginning. Play it back. Now undo the edit and listen again. It’s much easier to experiment once you know you can get back to the original.
+{: .lead}
+
 ## Cut what doesn't belong
 
-All new software takes a little time to get comfortable with. After a little practice, you'll find editing a breeze.
+The [recording guide](recording) shows what you’ll see the first time you open Audacity. If you recorded elsewhere, download a copy of the audio file to your computer and drag it into the Audacity window.
 
-If you haven't already used to Audacity to record your story, you'll need to click through some early dialog boxes when you first start it (see the last section of the [recording page](recording) for more detail).
-
-If you didn't record directly into Audacity, you'll first need to load your recording. It's safest to download your audio file---.mp3 is easiest work with---from your cloud storage to whatever computer you're using. Just drag and drop your .mp3 file to the Audacity window or icon in your tool bar.
-
-The main task at hand is to edit out pauses, ums, and other sound glitches. When you're playing your recording, you can see on the waveform (the visualization of your audio) where the glitch was. 
-
+As you listen, watch the line move across the waveform (the picture of your recording). When you hear a false start you’d like to remove, pause and look at the corresponding stretch of the waveform. Listen to the words on either side of your edit. Sometimes a pause you barely noticed becomes quite conspicuous once it’s gone.
 
 <br style="clear: both">
 {% include figure.html
@@ -41,7 +41,7 @@ Click in the middle of an audio clip and then use Control+i to divide that clip 
 
 To remove pauses, drag the cursor over a portion of an audio clip to select it for deletion and then hit the Delete key
 
-If for some reason there is a gap after deleting the clip, go to Audacity -> Preferences -> Track Behaviors and make sure "Editing a clip can move other clips" is checked. Then everything will work.
+If for some reason there is a gap after deleting the clip, go to Audacity -> Preferences -> Track Behaviors and make sure "Editing a clip can move other clips" is checked. Play the edited section again to check the timing.
 
 
 

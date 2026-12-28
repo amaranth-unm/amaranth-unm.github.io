@@ -3,20 +3,22 @@ layout: base
 title: Collaborate
 author: Fred Gibbs
 date: 2024-10-28
-description: "Work with Amaranth on digital humanities projects at UNM. Drop by studio hours, book a consultation, or email us about class projects, grant work, AI research, and public scholarship."
+description: "Work with Amaranth on digital humanities and AI projects at UNM. Drop by studio hours or email us about class projects, grant proposals, AI research, and public scholarship."
+header-title: "Vague notions encouraged"
+header-links:
+  curious-about-ai: "Try AI on a source"
+  community-engaged-projects: "Community projects"
+  grants-and-public-research: "Grant proposals"
 header-image: /assets/images/headers/collaboration.jpg
-header-title: Vague notions encouraged
-header-tier: section
-header-filter: photo
-header-caption: Artisans, from the series "An Up-to-Date Parody of the Four Classes", Utagawa Kunisada (Japanese, 1786–1864)
-header-image-link: https://www.metmuseum.org/art/collection/search/55723
+header-position: 52% 57%
+header-caption: "Making a woodblock print took a room full of people. One brushes the paper, another carves a block and a third sharpens the tools. Kunisada pictures all of them as women."
+header-color: true
 ---
 
-The best collaborations start before you have it figured out. Please come with a tingling of an idea, a half-formed question, a sense of an aesthetic, or a project you're not sure is even possible. We want to help brainstorm possibilities!
+“I have about 300 photographs and I’m getting tired of looking at them one at a time” would be a perfectly good email to send us. So would “Could you come talk to our department about digital humanities?” We’re at [amaranth@unm.edu](mailto:amaranth@unm.edu).
 {: .lead}
 
-
-Whether you're a teacher looking for a digital home for a class project, a student bringing an assignment to life, a researcher wondering what AI could do for your source materials, or a community partner whose project deserves more than a PDF, we'd love to chat! Interdisciplinary teams and community collaborators are especially welcome.
+You’re welcome to come on your own, with a student, or with the people you’re working with. If you’re thinking about a course, bring along an assignment you like (or one you’re thoroughly sick of). We’ll figure out what might be worth trying and work through a bit of it together.
 
 {% include studio-hours.html %}
 
@@ -24,15 +26,16 @@ Whether you're a teacher looking for a digital home for a class project, a stude
 
 
 ## Curious about AI?
-We're especially eager to help faculty and students explore how AI can make technical beginnings less intimidating. You don't need a technical background or a fully formed idea, just a question or a hunch. Maybe you have a collection of texts you'd like to search in new ways, or you're wondering whether AI could help students engage differently with primary sources.
+It’s hard to say how useful AI will be for transcribing your letters without seeing the handwriting. It’s quite a bit harder without knowing what you want to do with the transcription. [DH + AI](/ai/humanities-research) explains why the distinction matters.
 
-If you're wondering what AI can actually do for humanities research, our [AI for Humanities Research](/ai/humanities-research) page walks through real use cases: exploring patterns across archival collections, making oral histories searchable, and helping students build projects that would have required a development team a few years ago. Humanists are essential to this conversation. The skills humanists constantly refine, including evaluating sources, recognizing bias, and asking whose voices are missing, are exactly what separates productive AI use from dangerous AI use.
+We can try a few pages together and see how much time the checking takes. If the material is sensitive, leave it where it is. We can start with a public example.
 
+This goes for any department at UNM. The task might be a literature review, a spreadsheet, or a draft. [AI @ Amaranth](/ai/) lists the workshops and tutorials.
 
 ## Community-engaged projects
-Some of the most interesting work we do connects university research to communities whose histories, materials, and stories deserve scholarly attention and public visibility. We've helped community partners make oral history collections searchable, built public archives from materials that were sitting in boxes, and worked with faculty on projects that reach well beyond the academy.
+Who gets to describe a photograph? Who can correct the description? Who can ask to have the photograph taken down? These are good questions to talk through before anybody starts scanning.
 
-Community-engaged projects often look different from traditional research collaborations: they take longer to scope, they require sustained relationships, and the questions of who the work is for matter as much as the methods. We welcome that complexity. If you're thinking about a project that involves community partners, come talk to us early, no matter whether you're on faculty, a student, or part of a community organization. These conversations are better before the scope is set.
+We’ve worked on searchable oral histories and public archives. If you’re part of a community organization, a class, or a research team, we’d love to hear what you and the people you work with would like to do with your materials, including what you’d like to keep private.
 
 <!--
 ## Book time in the Studio
@@ -40,14 +43,12 @@ If you're more of a scheduler, use our [bookings page](https://outlook.office.co
 -->
 
 ## Grants and public research
-Many grants from the NEH, Mellon, NSF, and others now expect or encourage public engagement: a way for research to reach audiences beyond the academy. We can help you design that work so it is more than an afterthought.
+“We’ll make a website” takes up very little room in a grant proposal. It can take up quite a bit of the grant.
 
-We are most useful when we join early: before the platform is chosen, before the budget is fixed, and before the public component has been reduced to "we'll make a website."
+We can help you work out what a reader could actually do on the site, who would prepare and describe the material, and how much time to budget for that work. A few [ScrollStories](/public-scholarship/scrollstories/) might do nicely. A searchable archive might make more sense. It helps to think through an example while you can still change the budget.
 
-If you're writing a grant proposal, we can work with you to plan a realistic digital component: a project website, a collection of ScrollStory essays, an interactive archive, or an oral history series. We can also help describe the infrastructure and labor clearly, so the public work sounds like part of the research rather than decoration around it.
+Writing a proposal? We can try a pilot on a sample of your sources first, so the work plan has real numbers in it. [Grants & Partnerships](/digital-humanities/grants/) explains what we can contribute.
 
-If you already have funding, we can help shape the public side of the project: design, infrastructure, workflow, documentation, and revision. Everything we build is open-source, sustainable, and yours to keep.
-
-This kind of collaboration works best when it starts early. If you're even thinking about a grant that might have a digital or public dimension, reach out. The earlier we can talk about possibilities, the stronger the proposal.
+Already funded? [Write to us](mailto:amaranth@unm.edu?subject=Public%20research%20project) about the part you’d like to work on together. We can help you choose open-source tools, document how the project works, and plan for who will look after it once the grant ends.
 
 {% include listserv.html %}

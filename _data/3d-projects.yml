@@ -5,6 +5,7 @@
 
 
 - title: WWI Monuments
+  id: war-memorials
   thumbnail: images/wwi-composite.jpg
   display-order: 1
   position: top
@@ -13,12 +14,13 @@
     - The project examined representations of gender in WWI monuments.
     - In addition to the two composites, replicas of actual WWI monuments were printed in the Studio.
     - A 3D print of the sculpture 'Grieving Parents' by Käthe Kollwitz was also printed to provide a contrast.
-  link: https://amaranth.unm.edu/3d-pedagogy/wwi-monuments
+  link: /3d-pedagogy/wwi-monuments/
   link-text: "Learn More →"
   featured: true
 
 
 - title: Ancient Mesopotamian Cylinder Seals
+  id: cylinder-seals
   thumbnail: images/cylinder-seal.jpg
   position: top
   display-order: 2
@@ -27,12 +29,13 @@
     - When rolled across clay, the seal leaves an impression of the queen's iconography and signature in cuneiform script.
     - The physical action of moving the seal across the clay surface provides insight into how the seal was used in practice.
     - We also adapted a python script to generate a 3D printable cylinder seal from a 2D image of our own. 
-  link: https://amaranth.unm.edu/3d-pedagogy/cylinder-seals
+  link: /3d-pedagogy/cylinder-seals/
   link-text: "Learn More →"
   featured: true
 
 
 - title: Medieval Capitals
+  id: carved-capitals
   thumbnail: images/capitals-together-small.jpg
   display-order: 3
   description: A set of 3D printed capitals from the medieval period, demonstrating the transition from Romanesque to Gothic styles.
@@ -40,12 +43,13 @@
     - The capitals are printed in a scale that allows for examination of their carvings.
     - By comparing the capitals side by side, students can observe stylistic differences and similarities.
     - 3D printable files were already available for each capital.
-  link: https://amaranth.unm.edu/3d-pedagogy/capitals
+  link: /3d-pedagogy/capitals/
   link-text: "Learn More →"
   featured: true
 
 
 - title: Terrain
+  id: terrain
   thumbnail: images/acrylic-terrain.jpg
   display-order: 4
   description: A set of 3D printed terrain models, showcasing various geographical features.
@@ -53,6 +57,6 @@
     - The terrain models are printed in a scale that allows for detailed examination.
     - By comparing different terrain types, students can observe geological differences and similarities.
     - 3D printable files were generated from various web-based mapping tools.
-  link: https://amaranth.unm.edu/3d-pedagogy/terrain
+  link: /3d-pedagogy/terrain/
   link-text: "Learn More →"
   featured: true

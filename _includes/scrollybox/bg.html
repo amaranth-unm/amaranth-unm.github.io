@@ -1,9 +1,9 @@
 {::nomarkdown}
 </div>
 
-<div class="bg-image" style="background-image: url('{{ site.baseurl}}{{ include.image-path }}'); height: {{ include.height }}vh">
-  <h1 id="page-title">{{ include.title}}</h1>
-  <h2 id="page-subtitle">{{ include.text }}</h2>
+<div class="bg-image" style="background-image: url('{% include image-path.html image-path=include.image-path %}'); height: {{ include.height }}vh">
+  {% if include.title %}<h2 class="scrolly-title">{{ include.title }}</h2>{% endif %}
+  {% if include.text %}<h3 class="scrolly-subtitle">{{ include.text }}</h3>{% endif %}
 
   {% if include.box-content %}
 

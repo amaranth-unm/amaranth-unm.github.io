@@ -1,12 +1,19 @@
 ---
 title: Podcast Guide
+header-parent: /public-scholarship/podcasting
 layout: base
 date: 2025-11-07
 description: "A practical guide to starting a podcast: concept, structure, recording, editing with Audacity, and publishing. From Amaranth at UNM."
-header-image: /assets/images/headers/sound-editing-header.jpg
-header-tier: banner
-header-filter: photo
 header-title: "Making your podcast"
+header-links:
+  structure-your-episode: "Plan an episode"
+  writing-for-the-ear: "Write for the ear"
+  recording: "Record your voice"
+  editing: "Edit the audio"
+header-image: /assets/images/headers/durer-jerome-study-1514.jpg
+header-position: 50% 87%
+header-caption: "A lion and a dog doze on the floor of Jerome’s study. A quiet room is the first thing a recording needs."
+social-image: /assets/images/headers/sound-editing-header.jpg
 redirect_from: /craft/podcast-guide
 ---
 

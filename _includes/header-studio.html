@@ -1,89 +1,142 @@
-<!--
-  Unified header system — three tiers, four filter modes.
-  Activated automatically whenever a page has header-image in front matter.
+{%- comment -%}
+  Use the same page header throughout the studio. The home page keeps its
+  botanical illustration. A page with `scrollstory: true` opens on a title page:
+  the picture fills the window and the title sits over it.
+  See HEADERS.md for image and credit fields.
+{%- endcomment -%}
+{%- assign heading = page.header-title | default: page.title -%}
+{%- if page.header-image -%}
+  {%- capture image_url -%}{% include image-path.html image-path=page.header-image %}{%- endcapture -%}
+{%- endif -%}
 
-  Parameters:
-    tier:        hero | section | banner (default: hero)
-                 Heights set in CSS: hero 100vh, section 45vh, banner 22vh
-
-    filter:      botanical | sketch | woodcut | etching | photo (default: photo)
-                 botanical = line-art engravings on white bg (invert + red tint + screen blend)
-                             requires: dark lines on white or near-white background
-                 sketch    = thin/faint line drawings on white bg — like botanical but adds
-                             contrast() pre-boost to darken faint lines before inverting, so
-                             they emerge as vivid red rather than dim. Use when botanical
-                             produces lines that are barely visible.
-                 woodcut   = historical images with natural color preserved
-                             slight darken only, no color transformation; use for color
-                             manuscripts, illuminations, woodcuts with their own color
-                 etching   = color photos → high-contrast silhouette + red tint
-                             NOTE: produces bold shapes, not fine lines — different aesthetic
-                             from botanical/woodcut; for photos needing line-art look, pre-
-                             process the image and use botanical instead
-                 photo     = color photos kept photographic (darkened, slight desaturate)
-
-    image-path:  background image path
-    bg-position: CSS background-position (default: center right)
-                 e.g. "left center", "80% 50%", "center top"
-    bg-opacity:  override CSS opacity (0–1). Defaults: hero 0.28, section 0.18, banner 0.10
-    zoom:        zoom level as a percentage (default: cover). e.g. "150%" zooms in
-                 showing less of the image but larger; "200%" shows half the image
-                 at 2x size. Combine with bg-position to frame the subject.
-    title:       page title (shown in all tiers)
-    eyebrow:     small caps line above title (hero only)
-    divider:     text between decorative lines (hero only)
-    subtitle:    paragraph below title (hero only)
-    height:      override CSS default height (e.g. "60vh")
--->
-
-{% assign tier = include.tier | default: 'hero' %}
-{% assign filter = include.filter | default: 'photo' %}
-
-{% capture img_url %}
-{% if include.image-path %}{% include image-path.html image-path=include.image-path %}{% endif %}
-{% endcapture %}
-{% assign img_url = img_url | strip %}
-
-<div class="header-studio header-studio--{{ tier }}"{% if include.height %} style="height: {{ include.height }};"{% endif %}>
-  {% if img_url != '' %}
-  <div class="header-studio-bg header-studio-bg--{{ filter }}" style="background-image: url('{{ img_url }}'); background-position: {{ include.bg-position | default: 'center right' }};{% if include.bg-opacity %} opacity: {{ include.bg-opacity }};{% endif %}{% if include.zoom %} background-size: {{ include.zoom }};{% endif %}"></div>
-  {% if filter == 'botanical' %}
-  <div class="header-studio-bg header-studio-bg--botanical-accent" style="background-image: url('{{ img_url }}'); background-position: {{ include.bg-position | default: 'center right' }};{% if include.zoom %} background-size: {{ include.zoom }};{% endif %}"></div>
-  {% endif %}
-  {% endif %}
-  <div class="header-studio-grid"></div>
-  <div class="header-studio-bar"></div>
-  {% if include.caption %}
-  <div class="header-studio-caption">
-    {{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if include.image-link %}<a href="{{ include.image-link }}" target="_blank" rel="noopener" aria-label="Image source">↗</a>{% endif %}
+{% if page.url == '/' %}
+  <div class="header-studio header-studio--hero">
+    <div class="header-studio-bg header-studio-bg--botanical" style="background-image: url('{{ image_url }}')"></div>
+    <div class="header-studio-bg header-studio-bg--botanical-plant" style="background-image: url('{{ '/assets/images/headers/palmer-sandia-tinted-plant.webp' | relative_url }}')"></div>
+    <div class="header-studio-content">
+      <h1>{{ heading | escape }}</h1>
+      <div class="header-studio-eyebrow">{{ page.header-eyebrow | escape }}</div>
+    </div>
   </div>
-  {% endif %}
-  <div class="header-studio-content">
-    {% if tier == 'hero' %}
-      {% if include.title %}
-      <h1>{{ include.title }}</h1>
-      {% endif %}
-      {% if include.eyebrow %}
-      <div class="header-studio-eyebrow">{{ include.eyebrow }}</div>
-      {% endif %}
-      {% if include.divider %}
-      <div class="header-studio-divider">
-        <div class="header-studio-divider-line"></div>
-        <span>{{ include.divider }}</span>
-        <div class="header-studio-divider-line"></div>
-      </div>
-      {% endif %}
-      {% if include.subtitle %}
-      <p>{{ include.subtitle }}</p>
-      {% endif %}
-    {% elsif tier == 'section' %}
-      {% if include.title %}
-      <h1>{{ include.title }}</h1>
-      {% endif %}
-    {% elsif tier == 'banner' %}
-      {% if include.title %}
-      <h1>{{ include.title }}</h1>
-      {% endif %}
+{% else %}
+  {%- comment -%}
+    The line above the title is a breadcrumb trail: menu / parent / this page,
+    with the short names the menus use (_data/top-nav.yml). See HEADERS.md.
+  {%- endcomment -%}
+  {%- assign here = page.url | remove: '.html' -%}
+  {%- assign segments = here | split: '/' -%}
+  {%- assign area = segments[1] -%}
+  {%- capture nl -%}{% include nav-lookup.html url=page.url %}{%- endcapture -%}
+  {%- assign nl = nl | strip | split: '|' -%}
+  {%- assign menu_title = nl[0] | default: '' -%}
+  {%- assign menu_label = nl[1] | default: '' -%}
+  {%- assign menu_url = nl[2] | default: '' -%}
+  {%- assign nav_text = nl[3] | default: '' -%}
+  {%- assign menu_landing = nl[4] | default: '' -%}
+  {%- if area == '3d-pedagogy' or page.header-color -%}
+    {%- assign artwork = 'color' -%}
+  {%- elsif menu_title == 'Digital Humanities' -%}
+    {%- assign artwork = 'mono' -%}
+  {%- else -%}
+    {%- assign artwork = 'print' -%}
+  {%- endif -%}
+  {%- capture crumbs -%}
+    {%- if menu_landing != '' -%}
+      <li aria-current="page">{{ menu_title | escape }}</li>
+    {%- else -%}
+      {%- if menu_title != '' -%}
+        <li><a href="{{ menu_url | relative_url }}"{% if menu_label != '' %} aria-label="{{ menu_label | escape }} ({{ menu_title | escape }})"{% endif %}>{{ menu_label | default: menu_title | escape }}</a></li>
+      {%- endif -%}
+      {%- if page.header-parent -%}
+        {%- assign parent_path = page.header-parent | split: '#' | first -%}
+        {%- capture parent_text -%}{% include nav-lookup.html url=parent_path field='text' %}{%- endcapture -%}
+        {%- assign parent_text = parent_text | strip -%}
+        {%- if parent_text == '' -%}
+          {%- assign parent_norm = parent_path | remove: '.html' | append: '/' | replace: '//', '/' -%}
+          {%- for q in site.pages -%}
+            {%- assign q_norm = q.url | remove: '.html' | append: '/' | replace: '//', '/' -%}
+            {%- if q_norm == parent_norm -%}
+              {%- assign parent_text = q.header-breadcrumb | default: q.title -%}
+              {%- break -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+        {%- if parent_text != '' -%}
+          <li><a href="{{ page.header-parent | relative_url }}">{{ parent_text | escape }}</a></li>
+        {%- endif -%}
+      {%- else -%}
+        {%- assign crumb_last = segments.size | minus: 2 -%}
+        {%- if crumb_last >= 2 -%}
+          {%- assign crumb_path = '/' | append: segments[1] | append: '/' -%}
+          {%- for i in (2..crumb_last) -%}
+            {%- assign crumb_path = crumb_path | append: segments[i] | append: '/' -%}
+            {%- assign up = site.pages | where: 'url', crumb_path | first -%}
+            {%- if up -%}
+              {%- capture up_text -%}{% include nav-lookup.html url=crumb_path field='text' %}{%- endcapture -%}
+              {%- assign up_text = up_text | strip -%}
+              {%- if up_text == '' -%}{%- assign up_text = up.header-breadcrumb | default: up.title -%}{%- endif -%}
+              <li><a href="{{ crumb_path | relative_url }}">{{ up_text | escape }}</a></li>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- assign crumb_short = page.header-breadcrumb | default: nav_text | default: page.title | default: '' -%}
+      {%- assign crumb_short_cmp = crumb_short | downcase | strip -%}
+      {%- assign heading_cmp = heading | downcase | strip -%}
+      {%- if crumb_short_cmp != '' and crumb_short_cmp != heading_cmp -%}
+        <li aria-current="page">{{ crumb_short | escape }}</li>
+      {%- endif -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  {%- assign crumbs = crumbs | strip -%}
+  {%- if crumbs == '' -%}
+    {%- capture crumbs -%}<li><a href="{{ '/' | relative_url }}">Amaranth</a></li>{%- endcapture -%}
+  {%- endif -%}
+  <header class="page-header{% unless page.header-image %} page-header--compact{% endunless %}{% if page.scrollstory and page.header-image %} page-header--story{% endif %}">
+    {% if page.scrollstory and page.header-image %}
+      <a class="page-header__kind" href="{{ '/public-scholarship/scrollstories/' | relative_url }}">ScrollStory</a>
     {% endif %}
-  </div>
-</div>
+    <div class="page-header__copy">
+      <nav class="page-header__section" aria-label="Breadcrumb"><ol>{{ crumbs }}</ol></nav>
+      <h1{% if page.header-id %} id="{{ page.header-id | escape }}"{% endif %}{% if heading.size > 36 %} class="page-header__long"{% endif %}>{{ heading | escape }}</h1>
+      {% if page.header-links %}
+        <nav class="page-header__links" aria-label="On this page">
+          {% for link in page.header-links %}
+            <a href="#{{ link[0] | escape }}"><span aria-hidden="true">↓</span><span>{{ link[1] | escape }}</span></a>
+          {% endfor %}
+        </nav>
+      {% elsif page.header-note %}
+        <p class="page-header__note">{{ page.header-note | escape }}</p>
+      {% endif %}
+    </div>
+    {% if page.header-image %}
+      {%- assign art_path = image_url | remove_first: site.baseurl -%}
+      {%- assign work = site.data.header-art[art_path] -%}
+      <figure class="page-header__art page-header__art--{{ artwork }}">
+        <a class="page-header__frame" href="{{ image_url | escape }}">
+          <span class="visually-hidden">View the full image. </span>
+          <img src="{{ image_url | escape }}" alt="{{ page.header-alt | default: work.alt | default: '' | escape }}"
+            {% if page.header-position %}style="object-position: {{ page.header-position | escape }}"{% endif %}
+            {% if page.header-fit == 'contain' %}class="page-header__whole"{% endif %} fetchpriority="high">
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/>
+          </svg>
+        </a>
+        {% if work or page.header-caption %}
+          <figcaption class="page-header__credit">
+            {% if work %}
+              <span class="page-header__attribution">
+                <span class="page-header__year">{{ work.year | escape }}</span>
+                <span>
+                  {%- if work.source -%}<a href="{{ work.source | escape }}">{{ work.credit | escape }}</a>{%- else -%}{{ work.credit | escape }}{%- endif -%}
+                  {%- if work.photo %} · {{ work.photo | escape }}{% endif %}
+                </span>
+              </span>
+            {% endif %}
+            {% if page.header-caption %}<span class="page-header__reading">{{ page.header-caption | escape }}</span>{% endif %}
+          </figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
+  </header>
+{% endif %}

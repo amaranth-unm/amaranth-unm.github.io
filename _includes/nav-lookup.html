@@ -1,0 +1,65 @@
+{%- comment -%}
+  Find where a page sits in the menus (_data/top-nav.yml).
+
+  include.url    the page's URL
+  include.field  'text' for the page's short name in its menu, 'menu' for the
+                 menu's full title; leave out for everything, as
+                 menu title|menu label|menu's first page|short name|landing
+                 ("landing" is filled in when the page is the menu's first page).
+
+  A page that is not in a menu belongs to the menu whose first page shares its
+  top folder, so /about/events belongs to About. Capture the output: includes
+  cannot return a value. Names here start with nl_ because include variables
+  are shared with the page.
+{%- endcomment -%}
+{%- assign nl_want = include.url | split: '#' | first | remove: '.html' | append: '/' | replace: '//', '/' -%}
+{%- assign nl_parts = nl_want | split: '/' -%}
+{%- assign nl_area = nl_parts[1] -%}
+{%- assign nl_menu = '' -%}
+{%- assign nl_label = '' -%}
+{%- assign nl_first = '' -%}
+{%- assign nl_text = '' -%}
+{%- assign nl_landing = '' -%}
+{%- assign nl_done = false -%}
+{%- for nl_m in site.data.top-nav -%}
+  {%- unless nl_m.items -%}{%- continue -%}{%- endunless -%}
+  {%- assign nl_m_first = '' -%}
+  {%- for nl_it in nl_m.items -%}
+    {%- unless nl_it.url -%}{%- continue -%}{%- endunless -%}
+    {%- assign nl_it_url = nl_it.url | append: '/' | replace: '//', '/' -%}
+    {%- if nl_m_first == '' -%}{%- assign nl_m_first = nl_it.url -%}{%- endif -%}
+    {%- if nl_it_url == nl_want -%}
+      {%- assign nl_menu = nl_m.title -%}
+      {%- assign nl_label = nl_m.label | default: '' -%}
+      {%- assign nl_first = nl_m_first -%}
+      {%- assign nl_text = nl_it.label | default: nl_it.title -%}
+      {%- if nl_it.url == nl_m_first -%}{%- assign nl_landing = 'landing' -%}{%- endif -%}
+      {%- assign nl_done = true -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if nl_done -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- unless nl_done -%}
+  {%- for nl_m in site.data.top-nav -%}
+    {%- unless nl_m.items -%}{%- continue -%}{%- endunless -%}
+    {%- assign nl_m_first = '' -%}
+    {%- for nl_it in nl_m.items -%}
+      {%- if nl_it.url -%}{%- assign nl_m_first = nl_it.url -%}{%- break -%}{%- endif -%}
+    {%- endfor -%}
+    {%- assign nl_first_parts = nl_m_first | split: '/' -%}
+    {%- if nl_first_parts[1] == nl_area -%}
+      {%- assign nl_menu = nl_m.title -%}
+      {%- assign nl_label = nl_m.label | default: '' -%}
+      {%- assign nl_first = nl_m_first -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endunless -%}
+{%- if include.field == 'text' -%}
+  {{- nl_text -}}
+{%- elsif include.field == 'menu' -%}
+  {{- nl_menu -}}
+{%- else -%}
+  {{- nl_menu }}|{{ nl_label }}|{{ nl_first }}|{{ nl_text }}|{{ nl_landing -}}
+{%- endif -%}

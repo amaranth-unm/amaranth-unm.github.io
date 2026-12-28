@@ -1,13 +1,16 @@
 ---
 layout: base
 title: YETI Mics
+description: "Record a podcast or an interview with the Amaranth studio’s two Blue Yeti microphones at UNM."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-08-03
 redirect_from: /equipment/yeti-mics/
+header-title: "Podcasting Mics"
+header-id: podcasting-mics
+header-parent: /about/space#whats-here
 ---
 
-## Podcasting Mics
 {% include figure.html
   class="right"
   width="15%"

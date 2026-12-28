@@ -1,0 +1,23 @@
+{% assign section = include.section %}
+<li class="nav-item dropdown">
+  <button type="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"{% if section.label %} aria-label="{{ section.label | escape }} ({{ section.title | escape }})"{% endif %}>
+    {{- section.label | default: section.title | escape -}}
+  </button>
+  <ul class="dropdown-menu">
+    {% for entry in section.items %}
+      {% unless entry.hidden %}
+        {% if entry.divider %}
+          <li class="nav-ornament" aria-hidden="true">❦</li>
+        {% else %}
+          <li>
+            <a class="dropdown-item{% if entry.disabled %} disabled{% endif %}" href="{{ entry.url | relative_url }}"{% if entry.disabled %} aria-disabled="true"{% endif %}>
+              <span class="nav-destination">{{ entry.label | default: entry.title | escape }}{% if entry.context %} <small>({{ entry.context | escape }})</small>{% endif %}</span>
+              {% if entry.question %}<span class="nav-question">{{ entry.question | escape }}</span>{% endif %}
+              <span class="nav-hand" aria-hidden="true">☜︎</span>
+            </a>
+          </li>
+        {% endif %}
+      {% endunless %}
+    {% endfor %}
+  </ul>
+</li>

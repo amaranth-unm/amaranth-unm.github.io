@@ -1,0 +1,20 @@
+<div class="poster-wall poster-wall--{{ include.group }}">
+  {% for poster in site.data.posters[include.group] %}
+    {% assign poster_src = poster.image | relative_url %}
+    <figure class="poster-print">
+      <a class="poster-open" href="{{ poster_src }}" aria-label="Enlarge {{ poster.title | escape }}">
+        <img src="{{ poster_src }}" width="{{ poster.width }}" height="{{ poster.height }}"
+          alt="{{ poster.alt | escape }}"{% unless include.group == 'lettering' %} loading="lazy"{% endunless %}>
+      </a>
+      <figcaption>
+        <strong>{{ poster.title | escape }}</strong>
+        {% if poster.note %}<p>{{ poster.note | escape }}</p>{% endif %}
+        {% if poster.source %}
+          <a href="{{ poster.source | relative_url | escape }}">{{ poster.credit | escape }}</a>
+        {% else %}
+          <span>{{ poster.credit | escape }}</span>
+        {% endif %}
+      </figcaption>
+    </figure>
+  {% endfor %}
+</div>
