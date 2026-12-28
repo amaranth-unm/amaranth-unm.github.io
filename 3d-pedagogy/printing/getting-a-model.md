@@ -1,14 +1,24 @@
 ---
 layout: base
 title: Getting a 3D Printable Model
+header-breadcrumb: "Getting a model"
+description: "Where to download free 3D-printable models, including Printables, Thingiverse, and Scan the World, and which file formats to choose."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-09-15
+header-title: "How to Get a 3D Printable Model"
+header-id: how-to-get-a-3d-printable-model
+header-links:
+  online-repositories-for-3d-models: "Find a model"
+  recommendations-for-file-format: "Choose a file type"
+  create-a-folder-for-3d-print-files: "Organize the files"
+  ready-to-slice: "Prepare to slice"
 header-image: images/getting-printable-file.jpg
+header-position: 19% 50%
+header-caption: "Looking over a model’s page before downloading it. A free model from an online repository is the easiest way to start printing."
 redirect_from: /craft/3d-printing/getting-a-model
 ---
 
-# How to Get a 3D Printable Model
 For those new to 3D printing, downloading a free 3D model offers the best way to get practice with the process. 
 
 ## Online Repositories for 3D Models

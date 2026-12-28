@@ -1,14 +1,20 @@
 ---
 layout: base
 title: 2D Images to 3D Models
+description: "Turn a 2D image into a 3D-printable model with Meshy, an AI web app we recommend for beginners."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-09-15
+header-id: 2d-images-to-3d-models
+header-links:
+  example-1-amaranth-flower: "An amaranth flower"
+  example-2-middleton-cross: "The Middleton Cross"
 header-image: images/2d-3d-header.jpg
+header-position: 66% 55%
+header-caption: "The flat outline of a gear becomes a solid one. The image supplies the shape and you choose the thickness."
 redirect_from: /craft/3d-printing/2d-to-3d
 ---
 
-# 2D Images to 3D Models
 When viewing a 2D image, the human eye discerns depth through color shading and texture. For a computer to do this requires a very large amount of processing power. Those with extensive training in desktop applications such as Blender know how to transfer 2D image data into 3D printable files. For beginners, we recommend a webapp that uses AI to accomplish that task.
 
 ## Meshy.ai

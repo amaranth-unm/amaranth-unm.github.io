@@ -1,13 +1,18 @@
 ---
 layout: base
 title: Slicing Software
+description: "Prepare a 3D model for the Anycubic Kobra 3 in the Orca slicer and check the layer-by-layer preview before you print."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-09-15
+header-note: "The best time to spot a missing roof is before you print the building."
 header-image: images/notre-dame-sliced.jpg
-header-height: 30vh
+header-caption: "A cathedral model in the slicer’s preview. The preview shows how the printer will build the object, layer by layer, before you use any plastic."
 redirect_from: /craft/3d-printing/slicing
 ---
+
+A slicer shows you how the printer will build your object one layer at a time. Have a look at the preview before you print. It’s a good place to discover that the tiny detail you were particularly interested in has disappeared.
+{: .lead}
 
 ## Preparing the Print File
 - Open the [Orca app](https://www.orcaslicer.com/download/) and ensure that the Anycubic Kobra 3 printer is selected. The printer settings should look like the below screenshot.

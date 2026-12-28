@@ -1,12 +1,22 @@
 ---
 layout: base
 title: Using the 3D Printer
+description: "Step-by-step instructions for starting a print on the Anycubic Kobra 3 at the Amaranth studio once your file is sliced."
 subtitle:
 author: Jonathan Seyfried
 date: 2025-09-15
+header-links:
+  printing-process: "Start a print"
+  troubleshooting-common-issues: "Troubleshooting"
+  tutorial-videos-on-orca-slicer-and-the-anycubic-kobra-3-printer: "Video guides"
 header-image: images/kobra3.jpg
+header-position: 72% 96%
+header-caption: "The studio’s printer and its bank of filament spools. The square build plate sets the largest piece it can print."
 redirect_from: /craft/3d-printing/using-the-printer
 ---
+
+Start here once you have a file prepared for the studio printer. If you have a model but haven’t turned it into printing instructions yet, the [slicing guide](/3d-pedagogy/printing/slicing) walks you through that part.
+{: .lead}
 
 ## Printing Process
 
@@ -14,15 +24,22 @@ redirect_from: /craft/3d-printing/using-the-printer
 2. After clicking 'Print,' select the file you want to print from the menu on the touchpad.
 3. Confirm or select the filament for your model and then click 'Print.'
 4. View the preview of the model on the touchpad and click 'Print.'
-5. Monitor the first two layers to ensure that the filament extrudes smoothly and that model sticks to the plate successfully.
+5. Monitor the first two layers to ensure that the filament extrudes smoothly and that the model sticks to the plate successfully.
 6. Cancel the print if:
     - The filament fails to load
     - The filament begins to bubble over the nozzle
     - The filament fails to adhere to the build plate
-7. After the first two layers have successfullly printed, you can leave and return to pick up the completed print.
+7. After the first two layers have successfully printed, you can leave and return to pick up the completed print.
 8. Use a plastic scraper to dislodge the model from the build plate.
 9. Clean off the build plate and turn off the printer and spools.
 10. Detach support material using pliers or by hand.
+
+{% include figure.html
+  class="center"
+  width="100%"
+  caption="The poster beside the printer shows the same sequence."
+  image-path="images/poster-using-3d-printer.jpeg"
+%}
 
 ## Troubleshooting Common Issues
 
