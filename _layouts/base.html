@@ -17,7 +17,7 @@
 
     <div class="container">
       {{ content }}
-      {% if page.scrollstory %}{% include scrollybox/closing-note.html %}{% endif %}
+      {% if page.scrollstory and page.url != '/public-scholarship/scrollstories/' %}{% include scrollybox/closing-note.html %}{% endif %}
     </div> <!-- /main -->
 
     {% include bottom-js.html %}

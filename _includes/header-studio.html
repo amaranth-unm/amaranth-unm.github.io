@@ -94,7 +94,7 @@
   {%- endif -%}
   <header class="page-header{% unless page.header-image %} page-header--compact{% endunless %}{% if page.scrollstory and page.header-image %} page-header--story{% endif %}">
     {% if page.scrollstory and page.header-image %}
-      <a class="page-header__kind" href="{{ '/public-scholarship/scrollstories/' | relative_url }}">ScrollStory</a>
+      {% if page.url == '/public-scholarship/scrollstories/' %}<span class="page-header__kind">ScrollStory</span>{% else %}<a class="page-header__kind" href="{{ '/public-scholarship/scrollstories/' | relative_url }}">ScrollStory</a>{% endif %}
     {% endif %}
     <div class="page-header__copy">
       <nav class="page-header__section" aria-label="Breadcrumb"><ol>{{ crumbs }}</ol></nav>

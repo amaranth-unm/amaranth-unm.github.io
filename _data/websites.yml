@@ -142,7 +142,7 @@
 
 - title: Why Amaranth?
   thumbnail: /about/name-origins/images/amaranth.jpg
-  display-order: 3
+  display-order: 4
   features:
     - Internal demo of the scrollstory format
     - Rich use of botanical and historical imagery
@@ -150,10 +150,10 @@
   category: scrollstory
 
 - title: Mesa Vista Hall
-  thumbnail: /public-scholarship/scrollstories/mesa-vista-hall/images/mvh-construction.jpg
-  display-order: 4
+  thumbnail: /assets/images/projects/mesa-vista-hall.jpg
+  display-order: 3
   features:
-    - Demo scrollstory using archival UNM photographs
-    - Good preview of the format before committing to a full project
-  link: /public-scholarship/scrollstories/mesa-vista-hall/
+    - A UNM dormitory’s history told with papers from the University Archives
+    - Part of Campus Histories, a collection built by UNM students
+  link: https://amaranth.unm.edu/campus-history/essays/mesa-vista-hall/
   category: scrollstory
