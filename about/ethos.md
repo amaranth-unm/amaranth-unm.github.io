@@ -1,43 +1,60 @@
 ---
 layout: base
-title: The Studio
+title: About Amaranth
 author: Fred Gibbs
 date: 2025-01-01
-description: "Amaranth is UNM's Digital Humanities and Public Scholarship Studio, a collaborative space where humanists learn to build, communicate, and publish work with care."
-header-image: /assets/images/headers/workshop2.jpg
-header-title: Let's experiment together
-header-tier: section
-header-filter: woodcut
-header-caption: Early printing studio
-header-zoom: 110%
-header-position: center 40%
-redirect_from: /studio/ethos
+description: "Amaranth is the University of New Mexico’s digital humanities studio. Our mission, our vision, what we do, and where we’re headed next."
+header-title: "About Amaranth"
+header-links:
+  what-we-do: "What we do"
+  our-vision: "Our vision"
+  whats-next: "What’s next"
+  team: "Who we are"
+header-image: /assets/images/headers/oil-painting.jpg
+header-position: 50% 73%
+header-caption: "Painting was collaborative work. While the master paints the large canvas, an assistant prepares a palette, two men grind the colors and apprentices practice their drawing."
+redirect_from:
+  - /studio/ethos
+  - /about/future-directions
+  - /studio/future-directions
+  - /about/overview
+  - /projects/overview
+  - /about/why-amaranth
+  - /studio/why-amaranth
 ---
 
-Amaranth is a collaborative studio that brings the humanities and technology together. It's a place where you come to learn, experiment, fail, and make things, even when they aren't what you initially had in mind. We work alongside you as we explore AI research workflows, design decisions, and technical challenges. When you leave, your comfort should be a little higher and your reach a little further than when you arrived.
+Amaranth is the University of New Mexico’s digital humanities studio. Our mission is to help people across the university make things with digital tools and think critically about them, in their courses, their research, and the work they share with the public.
 {: .lead}
 
- 
-## Human-centered technology
-Amaranth's work starts with people, sources, communities, and questions, not tools. That matters most with AI. We are interested in AI when it helps [humanists](/ai/humanities-for-ai) see across larger collections, structure messy materials, compare images, or make public projects possible sooner. We are not interested in AI as a substitute for interpretation, accountability, or care.
+## What we do
 
-Human-centered AI means keeping the researcher close to the evidence: prompts that can be inspected, outputs that can be checked, sources that remain traceable, and communities that are treated as partners rather than data. Instead of trying to automate humanities work, we experiment with ways to make more of that work visible, discussable, and responsible.
+**Course projects.** We help instructors plan digital assignments and help students finish them. In our first year we worked with 180 students in 14 courses, and nine class websites went online.
 
+**AI literacy.** We run [AI workshops](/ai/) for every department at UNM and help people try AI on their own work. Using it well includes knowing how to check what it gives you, and when to do without it.
 
-## Our interests and focus
-- Developing AI-assisted research workflows that expand what humanists can study and ask without sacrificing rigor and nuance
-- Interdisciplinary collaborations across the humanities and social sciences
-- Community-engaged projects that connect scholarly work to broader audiences and partners
-- Building student capability and confidence through real projects with real stakes
+**Research.** We work alongside faculty and graduate students who want to see what digital methods could add to a project. A small pilot can become a [grant proposal](/digital-humanities/grants/).
 
+**Public scholarship.** We help people publish [websites, exhibits, podcasts, and posters](/public-scholarship/) that readers outside the university will want to spend time with, and [3D replicas](/3d-pedagogy/) they can pick up.
 
-## Amaranth at UNM
-Amaranth's mission is deliberately aligned with UNM's priorities and 2040 vision: experiential learning through projects students actually care about, university research connected to community partners, digital literacy across tools and workflows, and humanities voices in the AI conversations already happening across campus. 
+## Our vision
 
+We want UNM to be a place where humanists help decide what AI is good for, and where new kinds of digital research in the humanities reach scholars and the public alike.
+{: .statement}
 
-## What's with the name?
-The name comes from the Greek *amarantos*: unfading. There's a deliberate irony in naming a digital humanities studio after a symbol of permanence, given how quickly technology becomes obsolete. We embrace the contradiction—and the richer story of a plant that has meant sacred grain, colonial threat, superfood, and superweed, depending on who's growing it and why. [Read the full story →](/about/name-origins)
+The humanities have a great deal of experience with questions that new technology keeps raising. Whose voices are missing? What does a source leave out? Who gets to decide? We’d like the people who ask those questions to be building the tools, too.
 
+That takes collaboration across departments and with partners beyond the university, and it contributes to UNM’s 2040 goals for research and experiential learning.
+
+## What’s next
+{: #whats-next}
+
+**Historical maps with AI.** We’re exploring how AI can help line up old maps with modern ones, so that a class could take on a mapping project without giving up half the semester.
+
+**Data the public can explore.** We’re working on charts and maps for our class websites that let readers follow questions of their own and get back to the sources.
+
+**More partners.** We worked with eight campus partners in our first year. We’d like to work with more faculty, schools, museums, and archives, and to [pursue funding together](/digital-humanities/grants/).
+
+<p class="section-link-bar"><a href="/collaborate">Work with us →</a></p>
 
 ## Team
 
@@ -61,3 +78,11 @@ The name comes from the Greek *amarantos*: unfading. There's a deliberate irony 
   </div>
 </div>
 {% endfor %}
+
+## More about the studio
+
+- [The studio](/about/space) has our hours, our equipment, and how to find us in Mesa Vista Hall.
+- [Why the name?](/about/name-origins/) follows amaranth from Greek myth to sacred grain to a particularly tenacious weed.
+- [Year 1 review](/about/annual-report-25-26/) looks back at what we made.
+- [Events](/about/events) lists workshops and gatherings we’ve hosted. For AI workshops, see the [AI Workbench calendar](/ai-workbench/workshops/).
+- [Header images](/about/header-images) gathers the prints and photographs that open each page, with what they show and where they came from.
