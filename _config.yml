@@ -17,4 +17,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - scripts
+  # Jekyll skips these by default, but a list here replaces its defaults.
+  # GitHub installs gems in vendor/, and the build fails without this line.
+  - vendor
+  - node_modules
   - about/name-origins/images/IMAGE-SOURCES.md
