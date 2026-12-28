@@ -1,0 +1,28 @@
+{% comment %}
+  A picture that stays put while its text box scrolls past. No script needed.
+
+  image-path    the picture, relative to the page or from the site root
+  alt           what the picture shows, for readers who can't see it
+  caption       the text in the box; *italics* and other inline Markdown work
+  label         optional line above the caption, such as a place and date
+  source-url, source-label   optional link under the caption
+  document      set to true to show the whole picture on the left, held in
+                place while the box scrolls up beside it: for a page, map or
+                manuscript. Leave it out and the picture fills the window with
+                the box passing over it.
+
+  On phones the picture sits above its text and nothing is pinned.
+{% endcomment %}
+{% capture plate_url %}{% include image-path.html image-path=include.image-path %}{% endcapture %}
+<div class="scrollstory-plate{% if include.document %} scrollstory-plate--document{% endif %}">
+  <figure>
+    <img src="{{ plate_url | strip }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async">
+    <figcaption class="bg-text-box">
+      {% if include.label %}<strong>{{ include.label | escape }}</strong>{% endif %}
+      <p>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      {% if include.source-url %}
+      <a href="{{ include.source-url | escape }}">{{ include.source-label | escape }}</a>
+      {% endif %}
+    </figcaption>
+  </figure>
+</div>

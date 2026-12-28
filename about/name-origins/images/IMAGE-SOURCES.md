@@ -1,5 +1,26 @@
 # Images Needed for "Why Amaranth?" Scrollstory
 
+## Where the images in use came from
+
+Checked December 27, 2026. The page's own Image Credits section has the links.
+
+| File | Source | How it was checked |
+|---|---|---|
+| parkinson-amaranthus-1629.jpg | Getty Research Institute copy, Internet Archive | downloaded from there |
+| Gomphrena_globosa_2.jpg | Wikimedia Commons, Vinayaraj, CC BY-SA 3.0 | same file name and picture |
+| blake-paradise-lost.jpg | Wikimedia Commons, MFA Boston 90.99, public domain | same picture |
+| florentine-codex-harvest.jpg | Library of Congress, Florentine Codex, Book 4, fol. 72v, image 146, public domain | downloaded from there, cropped |
+| florentine-codex-toxcatl.jpg | Library of Congress, Florentine Codex, Book 12, fol. 30v, image 64, public domain | downloaded from there, cropped to the page |
+| amaranth-field-temoac.jpg | Wikimedia Commons, Turismo.temoac, CC BY-SA 4.0 | downloaded from there |
+| amaranth-varieties-collage.jpg | USDA, Lance Cheung, public domain | original in git history is identical |
+| alegrias.jpg | Wikimedia Commons, AlejandroLinaresGarcia, CC BY-SA 3.0 | same picture |
+| hopi-red-dye-amaranth.jpg | Wikimedia Commons, Krzysztof Ziarnek (Kenraiz), CC BY-SA 4.0 | downloaded from there, cropped |
+| kiwicha-amaranth-seeds.jpg | Wikimedia Commons, Crops for the Future, CC BY-SA 3.0 | downloaded from there |
+| popped-amaranth.jpg | Wikimedia Commons, John Lambert Pearson, CC BY 2.0 | downloaded from there |
+| palmer-amaranth-bosque.jpg | Wikimedia Commons, Matt Lavin, CC BY-SA 2.0 | downloaded from there |
+
+## The original wish list
+
 This document lists the images needed for the scrollstory, with suggested sources. Many of these are available under Creative Commons licenses or are in the public domain.
 
 ## Header Image
@@ -16,8 +37,11 @@ This document lists the images needed for the scrollstory, with suggested source
 
 ### Seventeenth-Century Amaranth (scrollybox background)
 - **parkinson-amaranthus-1629.jpg** - Page 373 plate from John Parkinson's *Paradisi in Sole Paradisus Terrestris* (1629), showing "Flower gentle" / amaranthus varieties
-  - Source: Internet Archive scan used by Project Gutenberg eBook #69425
-  - Public domain in the United States
+  - Source: a hand-colored copy of the 1629 first edition at the Getty Research Institute, digitized at the Internet Archive (`gri_33125012606931`, scan 388)
+  - File: the full-size page image (1926 × 3000 px), cropped to the page (1705 × 2850 px)
+  - Not the 1904 Methuen reprint (`paradisiinsolepa00parkrich`), which the site used at first and which Project Gutenberg eBook #69425 transcribes
+  - The Wellcome Library's copy of the 1629 edition (`b30328056`, scan 391) has the same page uncolored, at 3058 × 4775 px
+  - Public domain
 
 ### Milton / Paradise Lost
 - **blake-paradise-lost.jpg** - William Blake's illustrations for Paradise Lost (1808)
@@ -28,14 +52,6 @@ This document lists the images needed for the scrollstory, with suggested source
 ### Aztec History
 - **amaranth-seeds-bowl.jpg** - Amaranth seeds in a traditional bowl or vessel
   - Stock photos or Wikimedia Commons
-
-- **codex-mendoza-tribute.jpg** (scrollybox background) - Page from Codex Mendoza showing tribute items
-  - Public domain, Bodleian Library
-  - Shows amaranth as one of the tribute goods
-
-- **burning-codices.jpg** (scrollybox switch) - Diego Rivera mural or other image of Spanish destruction of indigenous culture
-  - Rivera's murals at National Palace, Mexico City (some reproductions available)
-  - Alternative: image of book burning or colonial violence
 
 ### Modern Revival
 - **amaranth-products-modern.jpg** - Modern amaranth products (flour, cereal, etc.)
