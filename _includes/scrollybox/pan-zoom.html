@@ -14,6 +14,10 @@
             right quarter. Leave some room around the detail.
     text    what the box says; *italics*, links and paragraphs work
     label   optional line above the text
+    highlight   optional. Grays out the rest of the picture at this stop. Set
+            it to true to light the whole area, or give a smaller spot as four
+            percentages, like area. Separate two or more spots with commas.
+            Leave it off when the whole view matters.
     side    set to left to put the box on the left, for a detail near the right
             edge of the picture. Boxes sit on the right otherwise.
     image   optional second picture to fade to at this stop. It should be the
@@ -33,7 +37,7 @@
   <div class="pan-zoom__steps">
     {% for step in include.steps %}
     {% capture step_url %}{% if step.image %}{% include image-path.html image-path=step.image %}{% endif %}{% endcapture %}
-    <div class="pan-zoom__step" data-area="{{ step.area | default: '0 0 100 100' | escape }}" data-image="{{ step_url | strip }}"{% if step.side == 'left' %} data-side="left"{% endif %}>
+    <div class="pan-zoom__step" data-area="{{ step.area | default: '0 0 100 100' | escape }}" data-image="{{ step_url | strip }}"{% if step.side == 'left' %} data-side="left"{% endif %}{% if step.highlight %} data-highlight="{% if step.highlight == true %}{{ step.area }}{% else %}{{ step.highlight | escape }}{% endif %}"{% endif %}>
       <div class="bg-text-box">
         {% if step.label %}<p class="pan-zoom__label">{{ step.label | escape }}</p>{% endif %}
         {{ step.text | markdownify | strip }}

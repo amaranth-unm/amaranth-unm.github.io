@@ -4,6 +4,10 @@
   if (window.panZoomReady) return; // the include may appear twice on a page
   window.panZoomReady = true;
 
+  // Shares of the scroll from one box to the next: how long the view holds
+  // still at each end, and how much of that hold the gray takes to fade.
+  const HOLD = .3, FADE = .06;
+
   const lessMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
   // A smooth path between two views, pulling back when they are far apart.
@@ -31,10 +35,16 @@
       box: el.querySelector('.bg-text-box'),
       area: el.dataset.area.trim().split(/\s+/).map(Number),
       left: el.dataset.side === 'left',
+      lit: (el.dataset.highlight || '').split(',').filter(spot => spot.trim())
+        .map(spot => spot.trim().split(/\s+/).map(Number)),
       src: el.dataset.image
     }));
     if (!pen || !steps.length) return;
 
+    // A see-through gray sheet with soft-edged holes, laid over the picture.
+    const sheet = document.createElement('canvas');
+    const cut = sheet.getContext('2d');
+    let sheetFor = '';
     const pictures = { '': first };
     let queued = false;
     const queue = () => {
@@ -73,10 +83,11 @@
       let i = 0;
       while (i < steps.length - 1 && centers[i + 1] <= middle) i++;
       const from = steps[i], to = steps[Math.min(i + 1, steps.length - 1)];
-      let t = 0;
+      let t = 0, along = 0;
       if (to !== from) {
         t = (middle - centers[i]) / (centers[i + 1] - centers[i]);
-        t = Math.min(1, Math.max(0, (t - .22) / .56));
+        along = Math.min(1, Math.max(0, t));
+        t = Math.min(1, Math.max(0, (t - HOLD) / (1 - 2 * HOLD)));
         t = lessMotion.matches ? Math.round(t) : t * t * (3 - 2 * t);
       }
 
@@ -113,6 +124,47 @@
         pen.drawImage(ready(to.src), ...place);
         pen.globalAlpha = 1;
       }
+
+      // Gray out the rest once the view has arrived; clear it before moving on.
+      const near = along < .5 ? from : to;
+      const fade = Math.min(1, Math.max(0, (HOLD - Math.min(along, 1 - along)) / FADE));
+      if (near.lit.length && fade > 0) highlight(near.lit, place, fade, dots);
+    }
+
+    function highlight(spots, [x, y, w, h], fade, dots) {
+      const wanted = JSON.stringify([spots, x, y, w, canvas.width, canvas.height]);
+      if (wanted !== sheetFor) cutSheet(spots, [x, y, w, h], dots);
+      sheetFor = wanted;
+
+      pen.save();
+      pen.beginPath();
+      pen.rect(x, y, w, h);
+      pen.clip();
+      pen.setTransform(1, 0, 0, 1, 0, 0);
+      pen.globalAlpha = fade;
+      pen.globalCompositeOperation = 'saturation'; // take the color out...
+      pen.drawImage(sheet, 0, 0);
+      pen.globalAlpha = fade * .42; // ...then dim a little
+      pen.globalCompositeOperation = 'source-over';
+      pen.drawImage(sheet, 0, 0);
+      pen.restore();
+    }
+
+    function cutSheet(spots, [x, y, w, h], dots) {
+      sheet.width = canvas.width; // setting the size also clears it
+      sheet.height = canvas.height;
+      cut.fillStyle = '#18191b';
+      cut.fillRect(0, 0, sheet.width, sheet.height);
+      cut.globalCompositeOperation = 'destination-out';
+      // Draw each spot off the sheet and let only its blurred shadow land on it.
+      const aside = sheet.width * 3;
+      cut.shadowColor = '#000';
+      cut.shadowBlur = Math.min(sheet.width, sheet.height) * .06;
+      cut.shadowOffsetX = aside;
+      cut.fillStyle = '#000';
+      spots.forEach(([left, top, width, height]) => cut.fillRect(
+        (x + left / 100 * w) * dots - aside, (y + top / 100 * h) * dots, width / 100 * w * dots, height / 100 * h * dots
+      ));
     }
 
     tour.classList.add('pan-zoom--moving');

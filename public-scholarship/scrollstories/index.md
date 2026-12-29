@@ -21,6 +21,7 @@ tour:
     label: "The shelves"
     text: "The cases are labeled by subject. Theology gets six and law gets five. History has to make do with four, which is still more than mathematics."
   - area: "9 55 33 22"
+    highlight: "9 57 32 9"
     label: "The desk"
     text: |
       Look just below the books. Those loops are chains. Each one ran to a ring on an iron rod, and the rod was locked.
@@ -28,16 +29,19 @@ tour:
       It made a book very hard to steal and quite easy to read. You stood at the desk and tipped the volume toward you.
   - area: "80 46 20 53"
     side: left
+    highlight: "89 47 11 52"
     label: "The cabinet"
     text: "Joseph Scaliger left the university his manuscripts and his books in Hebrew, Arabic, and other languages of the East. They got a cabinet of their own, with his name on it and his globes on top. In the early years it mostly stayed shut."
   - area: "50 71 39 27"
     side: left
+    highlight: "51 72 38 25"
     label: "The visitors"
     text: |
       Who’s missing? Students, at least officially. They’d been shut out in 1605 and weren’t allowed back until 1630.
 
       Before that, they had borrowed their professors’ keys and had copies made. Books went missing. The university changed the locks.
   - area: "12 82 42 18"
+    highlight: "12.5 90 10 8.5, 44.5 92.5 7.5 7.5"
     label: "Also present"
     text: "Two dogs. We don’t know who gave them a key."
   - area: "16 57 24 16"

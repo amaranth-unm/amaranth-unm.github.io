@@ -317,6 +317,7 @@ BACKGROUNDS — Parallax & Scrolling Layouts
 
   .pan-zoom--moving .pan-zoom__steps { grid-area: 1 / 1; position: relative; pointer-events: none; }
   .pan-zoom--moving .pan-zoom__step { display: grid; align-items: center; min-height: 125svh; }
+  .pan-zoom--moving .pan-zoom__step[data-highlight] { min-height: 155svh; } /* more time to look */
 
   .pan-zoom--moving .bg-text-box {
     pointer-events: auto;
@@ -337,6 +338,7 @@ BACKGROUNDS — Parallax & Scrolling Layouts
     }
     .pan-zoom--moving .pan-zoom__steps { grid-area: auto; }
     .pan-zoom--moving .pan-zoom__step { min-height: 85svh; }
+    .pan-zoom--moving .pan-zoom__step[data-highlight] { min-height: 105svh; }
     .pan-zoom--moving .pan-zoom__step .bg-text-box { justify-self: center; margin: 0; padding: 1.1rem 1.2rem; }
     .pan-zoom--moving .bg-text-box p { margin-bottom: .6em; line-height: 1.5; }
   }
