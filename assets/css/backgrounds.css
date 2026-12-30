@@ -269,80 +269,22 @@ BACKGROUNDS — Parallax & Scrolling Layouts
 }
 
 
-/* One picture whose view moves as the text scrolls (scrollybox/pan-zoom.html).
-   Until its script runs, the picture comes first and the text follows. */
+/* Pan-and-zoom tours are Xanthan's (pan-zoom.css, loaded before this file).
+   These are only Amaranth's colors, and how a tour fits this site's pages. */
 .pan-zoom {
+  --pan-zoom-top: var(--navbar-height);
+  --bg-page-header: #18191b;
+  --border-on-dark: #f1e9d84d;
+  --text-kicker: var(--madder);
+  --font-heading: 'Space Grotesk', sans-serif;
+  --spacing-sm: 1rem;
   clear: both;
   width: 100vw;
   margin: clamp(2rem, 5vw, 4rem) calc(50% - 50vw);
-  background: #18191b;
 }
-
-.pan-zoom__stage img { display: block; width: 100%; height: auto; margin: 0; }
-.pan-zoom__stage canvas { display: none; }
-
-.pan-zoom .bg-text-box {
-  width: min(40rem, 90%);
-  margin: 1rem auto;
-  padding: 1.5rem 1.75rem;
-  background: #f1e9d8f7;
-  letter-spacing: normal;
-}
-
-.pan-zoom .bg-text-box p { margin: 0 0 .75em; line-height: 1.6; }
-.pan-zoom .bg-text-box p:last-child { margin-bottom: 0; }
-
-.pan-zoom .bg-text-box .pan-zoom__label {
-  margin-bottom: .4em;
-  font: 700 .85rem/1.4 'Space Grotesk', sans-serif;
-  letter-spacing: .04em;
-  color: var(--madder);
-}
-
-@media screen {
-  .pan-zoom--moving { display: grid; grid-template-columns: minmax(0, 1fr); }
-
-  .pan-zoom--moving .pan-zoom__stage {
-    grid-area: 1 / 1;
-    align-self: start;
-    position: sticky;
-    top: var(--navbar-height);
-    height: calc(100svh - var(--navbar-height));
-    overflow: hidden;
-  }
-
-  /* The picture stays in the page for screen readers; the canvas shows it. */
-  .pan-zoom--moving .pan-zoom__stage img { position: absolute; inset: 0; height: 100%; object-fit: contain; opacity: 0; }
-  .pan-zoom--moving .pan-zoom__stage canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
-
-  .pan-zoom--moving .pan-zoom__steps { grid-area: 1 / 1; position: relative; pointer-events: none; }
-  .pan-zoom--moving .pan-zoom__step { display: grid; align-items: center; min-height: 125svh; }
-  .pan-zoom--moving .pan-zoom__step[data-highlight] { min-height: 155svh; } /* more time to look */
-
-  .pan-zoom--moving .bg-text-box {
-    pointer-events: auto;
-    justify-self: end;
-    width: min(25rem, 34%);
-    margin: 0 4vw 0 0;
-  }
-
-  .pan-zoom--moving [data-side="left"] .bg-text-box { justify-self: start; margin-left: 4vw; }
-
-  @media (max-width: 768px) {
-    .pan-zoom--moving .pan-zoom__stage {
-      z-index: 2;
-      height: 44svh;
-      background: #18191b;
-      border-bottom: 1px solid #f1e9d84d;
-      box-shadow: 0 calc(-1 * var(--navbar-height)) #18191b; /* hides boxes passing under the menu bar */
-    }
-    .pan-zoom--moving .pan-zoom__steps { grid-area: auto; }
-    .pan-zoom--moving .pan-zoom__step { min-height: 85svh; }
-    .pan-zoom--moving .pan-zoom__step[data-highlight] { min-height: 105svh; }
-    .pan-zoom--moving .pan-zoom__step .bg-text-box { justify-self: center; margin: 0; padding: 1.1rem 1.2rem; }
-    .pan-zoom--moving .bg-text-box p { margin-bottom: .6em; line-height: 1.5; }
-  }
-}
+.pan-zoom .bg-text-box { padding: 1.5rem 1.75rem; background: #f1e9d8f7; letter-spacing: normal; }
+@media (min-width: 769px) { .pan-zoom .bg-text-box p { line-height: 1.6; } }
+.pan-zoom .bg-text-box .pan-zoom__label { letter-spacing: .04em; }
 
 /*****************************************************
 MOBILE — Scrollybox responsive overrides
@@ -365,7 +307,3 @@ MOBILE — Scrollybox responsive overrides
   }
 
 }
-
-/* Later than the rule above, which spaces boxes for full-screen backgrounds. */
-.pan-zoom .bg-text-box { margin-bottom: 1rem; }
-.pan-zoom--moving .bg-text-box { margin-bottom: 0; }

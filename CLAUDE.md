@@ -105,6 +105,16 @@ header-image: /assets/images/headers/image-name.jpg
 ---
 ```
 
+## Components shared with Xanthan
+Xanthan is the source for shared functionality. Amaranth uses these files and doesn't change them:
+
+- `_includes/scrollybox/pan-zoom.html`
+- `_includes/helpers/image-path.html`
+- `assets/js/pan-zoom.js`
+- `assets/css/pan-zoom.css`
+
+Fix or extend them in [xanthan-web](https://github.com/xanthan-web/xanthan-web.github.io), then copy all four over the ones here. Amaranth's colors and spacing for a tour are in `assets/css/backgrounds.css`. To plan a tour, or revise a published one, use Xanthan's [Area Finder](https://xanthan-web.github.io/docs/scrollstories/area-finder).
+
 ## Image Management
 
 ### Adding New Images

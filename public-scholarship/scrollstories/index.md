@@ -64,7 +64,7 @@ Keep scrolling. The picture will do most of the moving.
 
 {% include scrollybox/pan-zoom.html
   image-path="images/leiden-library.webp"
-  alt="An engraving of the Leiden University library. Two banks of tall bookcases, labeled by subject, face a central aisle. Books hang on chains above the reading desks. Men in cloaks and hats read, talk, and greet each other, and two dogs cross the floor. A closed cabinet with globes on top stands at the right."
+  alt-text="An engraving of the Leiden University library. Two banks of tall bookcases, labeled by subject, face a central aisle. Books hang on chains above the reading desks. Men in cloaks and hats read, talk, and greet each other, and two dogs cross the floor. A closed cabinet with globes on top stands at the right."
   steps=page.tour
 %}
 
