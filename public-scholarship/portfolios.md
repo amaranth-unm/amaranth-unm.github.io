@@ -42,7 +42,7 @@ Check out the [Xanthan portfolio demo site](https://xanthan-web.github.io/portfo
 
 Follow the [Xanthan getting started guide](https://xanthan-web.github.io/docs/getting-started) to make your own copy. We’re happy to [work through the setup with you](/collaborate).
 
-<p style="text-align: right"><a href="https://xanthan-web.github.io/docs/getting-started" class="btn-cta" target="_blank">Create your Portfolio! →</a></p>
+<p class="text-end"><a href="https://xanthan-web.github.io/docs/getting-started" class="btn-cta" target="_blank">Create your Portfolio! →</a></p>
 
 
 ## A few examples

@@ -13,6 +13,7 @@ header-image: /3d-pedagogy/cylinder-seals/images/2026-rd-week.jpg
 header-position: 83% 29%
 header-caption: "The studio’s table at Research and Discovery Week, with 3D-printed cylinder seals and Play-Doh for rolling out impressions."
 header-color: true
+css: annual-report.css
 redirect_from:
   - /studio/annual-report-25-26/
   - /about/arg

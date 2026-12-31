@@ -39,7 +39,7 @@ There is a big world of 3D printing out there. Although a very wide range of mat
 %}
 
 Before starting a print, the printer runs a test of filament extrusion: the pushing through of the melted-hot filament by the nozzle. This clears out any buildup from the last print and ensures that when the printing begins the filament extrusion proceeds smoothly. The test extrusion generates a bit of extra filament and our printer has a spring-loaded mechanism to shoot off that material. 
-<br style="clear: both">
+<br class="clear">
 
 ## Why are we keeping all that filament? 
 
@@ -51,7 +51,7 @@ Before starting a print, the printer runs a test of filament extrusion: the push
 %}
 
 We are keeping the filament from extrusion tests and support material because PLA we will send it off to a company that recycles it. 
-<br style="clear: both">
+<br class="clear">
 ## Want to know more details about PLA?
 
 Watch this video for a full explanation of polylactic acid, PLA.

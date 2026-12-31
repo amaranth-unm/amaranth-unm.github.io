@@ -57,8 +57,8 @@ By 1966, scholars using computers to study language, literature, and history had
 
 The **Text Encoding Initiative** began in 1987 to address that problem. Agreeing on a way to represent a text meant agreeing on what counted as part of the text. Say a writer crossed out a name and substituted another. Which name should a search find? The guidelines gave editors a way to record both names and what happened to each.[^tei]
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">A small editorial decision</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">A small editorial decision</span>
 
 Imagine looking for everyone a novelist considered making the murderer. You’d be particularly interested in the names she crossed out.
 </div>
@@ -120,8 +120,8 @@ It’s easy to make fun of word clouds. But consider what we were asking of some
 
 In a 2015 survey of historians, nearly 60 percent cited the time it took to learn new software and technologies as the main obstacle. Some also wondered how much credit they’d get for the work.[^townsend] And who would keep the map working once the grant ran out? *The Valley of the Shadow* had graduate research assistants, technical staff, and a university library that later rebuilt its search system.[^upkeep]
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">Who got to use the maps?</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">Who got to use the maps?</span>
 
 It would be curious to judge the success of [*Mapping Inequality*](https://dsl.richmond.edu/panorama/redlining/) by how many people learned mapping software. Since 2016 the project has let people look up their own neighborhoods on the maps federal officials used to grade mortgage risk in the 1930s. By 2023 the University of Richmond [reported some 2.5 million users](https://news.richmond.edu/releases/article/-/23887/university-of-richmond-mapping-inequality-project-releases-new-redlining-maps-and-other-features.html). A journalist writing about redlining could show readers exactly where the lines ran.
 </div>
@@ -170,8 +170,8 @@ In [one of our AI Workbench projects](/ai-workbench/research/atr-paleography.htm
 
 Setting up the process to send each page to two models and combine their transcriptions took about two hours. A run took about 12 hours and cost about $75. The resulting text was useful for finding passages to read closely. Even after several revisions, the models still had trouble with dates.
 
-<div class="meaning-note" id="what-should-travel-with-the-source" markdown="1">
-<span class="meaning-note__label">What would count as evidence?</span>
+<div class="note-box" id="what-should-travel-with-the-source" markdown="1">
+<span class="note-box__label">What would count as evidence?</span>
 
 If I find a place name, I can turn to the folio and check it. If I find it ten times as often in one register as in another, I’d want to know how well the models read each scribe’s hand. A perfectly convincing pattern might tell me more about the handwriting than about the place.
 </div>

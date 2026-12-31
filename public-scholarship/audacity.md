@@ -22,7 +22,7 @@ The [recording guide](recording) shows what you’ll see the first time you open
 
 As you listen, watch the line move across the waveform (the picture of your recording). When you hear a false start you’d like to remove, pause and look at the corresponding stretch of the waveform. Listen to the words on either side of your edit. Sometimes a pause you barely noticed becomes quite conspicuous once it’s gone.
 
-<br style="clear: both">
+<br class="clear">
 {% include figure.html
   class="right"
   width="50%"
@@ -31,7 +31,7 @@ As you listen, watch the line move across the waveform (the picture of your reco
 %}
 Click in the middle of an audio clip and then use Control+i to divide that clip into two parts
 
-<br style="clear: both">
+<br class="clear">
 {% include figure.html
   class="right"
   width="50%"
@@ -46,7 +46,7 @@ If for some reason there is a gap after deleting the clip, go to Audacity -> Pre
 
 
 
-<br style="clear: both">
+<br class="clear">
 
 ### Adding other tracks (music, effect, etc)
 
@@ -63,7 +63,7 @@ If for some reason there is a gap after deleting the clip, go to Audacity -> Pre
 - The new audio file will display as a second audio track below what you already recorded.
 
 
-<br style="clear: both">
+<br class="clear">
 
 ## Export Audio as MP3 from Audacity
 
@@ -84,7 +84,7 @@ Now you have a file you can upload to your repository or whatever.
 
 
 
-<br style="clear: both">
+<br class="clear">
 
 ### General Tutorial
 

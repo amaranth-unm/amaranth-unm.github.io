@@ -69,7 +69,7 @@ The Mac workstations and the PC laptop in the Amaranth studio all have Audacity 
   image-path="images/audacity-screenshot.jpg"
 %}
 
-<br style="clear: both">
+<br class="clear">
 
 
 
@@ -102,7 +102,7 @@ When prompted to allow use of the microphone, click Allow. Click past the checks
   image-path="images/audacity-update-skip.jpg"
 %}
 
-<br style="clear: both">
+<br class="clear">
 
 ### Close warnings and welcomes
 If you get a Plugin error, you can click Continue. Lastly, you will get a Welcome dialog box offering videos on what's new in the latest version. It is ok to close this box or click Ok.
@@ -121,7 +121,7 @@ If you get a Plugin error, you can click Continue. Lastly, you will get a Welcom
   image-path="images/audacity-welcome.jpg"
 %}
 
-<br style="clear: both">
+<br class="clear">
 
 ## Record your audio
 Recording is as easy as clicking the record button, but check a few things are set up correctly first before you record the real thing. 
@@ -135,7 +135,7 @@ Recording is as easy as clicking the record button, but check a few things are s
 Check that the YETI mic as the recording input device is correctly connected by clicking on the Audio Setup button in the top row of controls
 
 
-<br style="clear: both">
+<br class="clear">
 {% include figure.html
   class="right"
   width="40%"
@@ -145,7 +145,7 @@ Check that the YETI mic as the recording input device is correctly connected by 
 
 Check the sound meter to see if thee microphone input is too high. You want the dB input to get up to around -12, and you want it always to be green. Yellow or red tells you the input is too loud.
 
-<br style="clear: both">
+<br class="clear">
 
 
 

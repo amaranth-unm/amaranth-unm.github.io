@@ -40,4 +40,4 @@ We can work with you at any stage of a project.
 
 We have equipment, quiet recording space, and experience with the full workflow from first conversation to finished archive.
 
-<p style="text-align: right"><a href="/public-scholarship/oral-history-guide" class="btn-cta">How to do it →</a></p>
+<p class="text-end"><a href="/public-scholarship/oral-history-guide" class="btn-cta">How to do it →</a></p>

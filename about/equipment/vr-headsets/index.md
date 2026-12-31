@@ -25,7 +25,7 @@ The Amaranth studio has two Meta Quest 3 headsets and one HTC Vive Focus headset
   caption="HTC Vive Pro Headset"
   image-path="images/htc-vive-focus.jpg"
 %}
-<br style="clear: both">
+<br class="clear">
 
 ## Historical Content in VR
 

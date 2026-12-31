@@ -29,8 +29,8 @@ Cut a few globe amaranth flowers and let them dry. Months later they’re still 
 
 The word comes from the Greek *amarantos* (ἀμάραντος), meaning "unfading" or "one that does not wither." That association with endurance made amaranth useful for thinking about immortality, memory, and grief. The Greeks hung amaranth wreaths in temples, used it to decorate images of the gods, and placed it on tombs as a symbol of eternal remembrance. One ancient writer, Philostratus, has the Thessalians bring unfading garlands to the tomb of Achilles, so the wreaths would still be fresh however long the winds delayed the ship.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What amaranth means here</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What amaranth means here</span>
 
 A flower that does not fade becomes a way to think about what cultures hope will last: memory, honor, grief, beauty, and the desire to remain connected to what time takes away.
 </div>
@@ -66,13 +66,13 @@ Milton imagines amaranth as originally growing in the Garden of Eden, near the T
 
 That is the useful part of the Milton thread for us: not immortality as a promise, but endurance as an aspiration. Digital humanities projects do not escape time. But they can be built with enough care, openness, and community investment to remain accessible and meaningful longer than the platforms around them.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What amaranth means here</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What amaranth means here</span>
 
 Milton turns the unfading flower into an image of care after loss: something removed from Eden, preserved elsewhere, and made meaningful through memory.
 </div>
 
-<br style="clear:both">
+<br class="clear">
 
 ## Sacred Grain of the Americas
 
@@ -89,8 +89,8 @@ The Aztecs didn't just eat amaranth. They considered it sacred. During religious
 > The meaning of amaranth was never contained in the plant alone. It lived in the rituals, stories, prohibitions, markets, and memories built around it.
 {: .pull-quote}
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What amaranth means here</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What amaranth means here</span>
 
 A crop becomes more than nutrition when it carries ritual, identity, and shared practice. The humanities help us see food as culture, not just calories.
 </div>
@@ -126,8 +126,8 @@ The field behind this text is in Temoac, Morelos, a part of Mexico where amarant
 
 A dramatic ban makes a better story than a slow decline, but the slow decline may be more familiar. Things get lost when the people who know them are gone, when the land is put to other uses, and when nobody writes down what’s still there. They last when someone keeps planting a little, without waiting to be told it’s important.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What amaranth means here</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What amaranth means here</span>
 
 A ban on a ritual isn’t a ban on a plant, but it can change what the plant means. Preservation is never only technical; it is cultural, political, and often a matter of small, repeated acts.
 </div>
@@ -147,8 +147,8 @@ Today, amaranth is cultivated commercially on several continents. You can find i
 
 The grain that a government survey couldn’t find in the 1890s is now marketed as a "superfood." What was once overlooked is now fashionable.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What amaranth means here</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What amaranth means here</span>
 
 Revival is not the same as repair. When old practices become new commodities, humanists ask what has been recovered, what has been renamed, and who benefits from the return.
 </div>
@@ -168,8 +168,8 @@ A single Palmer amaranth plant can produce 400,000 seeds. It grows up to three i
 
 The real crisis began in the mid-2000s, when Palmer amaranth in a Georgia cotton field turned out to be resistant to glyphosate, the active ingredient in Roundup and the world's most widely used herbicide. The resistance spread rapidly. Scientists discovered that resistant plants had amplified the gene for EPSPS, the enzyme that glyphosate targets, sometimes carrying more than a hundred times the usual number of copies. The plants simply overwhelm the herbicide with sheer genetic abundance.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What amaranth means here</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What amaranth means here</span>
 
 Survival can look like resilience in one context and resistance in another. Meaning depends on where you stand, what you value, and what you are trying to protect.
 </div>

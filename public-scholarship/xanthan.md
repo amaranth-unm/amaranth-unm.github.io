@@ -50,4 +50,4 @@ Every semester we add a handful of new projects to our portfolio. Here are a few
 
 The documentation starts with setting up a site and takes you through building a scrolling narrative and changing the design. If you’d like company for the first few steps, [come by the studio](/about/space).
 
-<p style="text-align: right"><a href="https://xanthan-web.github.io" class="btn-cta" target="_blank">Make a website with Xanthan →</a></p>
+<p class="text-end"><a href="https://xanthan-web.github.io" class="btn-cta" target="_blank">Make a website with Xanthan →</a></p>

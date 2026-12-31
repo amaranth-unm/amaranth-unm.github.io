@@ -30,7 +30,7 @@ When holding our palm-sized model of this giant statue, consider the ways that p
 
 The Teotihuacán civilization flourished from 100 CE to ca. 700 CE. During these centuries, a thriving metropolis and hinterland provided the resources needed to construct a vast temple complex within the city. At some point during the civilization's height, artists carved this giant statue. The statue depicts the goddess of water and fertility, Chalchiuhtlicue. The statue stands at more than twenty feet tall with each side five and a half feet wide. 
 
-<br style="clear: both">
+<br class="clear">
 
 ### The Excavation, ca.1883-1884
 

@@ -12,11 +12,11 @@ Loaded after xanthan.css and before amaranth-unm.css, where the palette is.
   /* Surfaces */
   --bg-page: var(--charcoal);
   --bg-card: var(--surface);
-  --bg-accent: #22252a;
+  --bg-accent: var(--charcoal-dark);
   --bg-code: var(--surface);
   --bg-code-block: #1c1d21;
-  --bg-section-alt: #22252a;
-  --bg-section-alt-flat: #22252a;
+  --bg-section-alt: var(--charcoal-dark);
+  --bg-section-alt-flat: var(--charcoal-dark);
   --bg-feature-band: #1c1d21;
   --bg-page-header: #18191b;
   --bg-scrim: #18191b;

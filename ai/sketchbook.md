@@ -18,7 +18,7 @@ The AI Sketchbook is where people at UNM trade ideas about AI and teaching. Come
 
 How would you get three historians at a café to disagree about something that matters? In [Historians’ Café](/ai-sketchbook/teaching/historians-cafe.html), students choose the question and the historians, then read the conversation AI writes. Find a spot where one historian ought to challenge another's evidence and you have something worth discussing in class. What would an argument like that sound like in your field?
 
-<p style="text-align: right"><a href="/ai-sketchbook/" class="btn-cta">Visit the AI Sketchbook →</a></p>
+<p class="text-end"><a href="/ai-sketchbook/" class="btn-cta">Visit the AI Sketchbook →</a></p>
 
 ## Tell us what happened
 

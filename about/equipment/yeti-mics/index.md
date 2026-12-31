@@ -23,4 +23,4 @@ Amaranth owns two YETI Blue microphones for high quality audio recording. We hav
 ## Supporting Podcasts
 We offer support for students and instructors interested in recording and posting podcasts. Come talk to us about the possibilities!
 
-<br style="clear: both">
+<br class="clear">

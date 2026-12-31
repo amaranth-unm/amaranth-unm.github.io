@@ -122,6 +122,7 @@ The script lists every file it copies and leaves everything else alone. Look thr
 | `assets/css/amaranth-unm.css` | The palette, text, header, menus, footer, and everything particular to Amaranth |
 | `assets/css/scrollstories.css` | Plates, and the paper text boxes that pass over pictures |
 | `assets/css/xanthan-amaranth.css` | Amaranth's colors and fonts for Xanthan's components |
+| `assets/css/posters.css`, `annual-report.css` | Styles for one page, loaded by `css:` in its front matter |
 
 Pan-and-zoom's stylesheet is the one exception. It loads outside the layer, because it adjusts the text boxes.
 

@@ -25,7 +25,7 @@ Meshy.ai works best with images like line drawings. At this time, complex photog
 ## Example 1: Amaranth Flower
 As an item to demonstrate the positive potential for using Meshy.ai we chose to generate a 3D Amaranth flower. We input the image on the left into Meshy.ai and got a satisfactory output. Meshy.ai provides you with four drafts and you choose the one you like best to download.
 
-<br style="clear: both">
+<br class="clear">
 {% include figure.html
   class="left"
   width="35%"
@@ -39,11 +39,11 @@ As an item to demonstrate the positive potential for using Meshy.ai we chose to 
   caption="Drafts from Meshy.ai"
   image-path="images/meshy-screenshot-1.jpg"
 %}
-<br style="clear: both">
+<br class="clear">
 
 ## Example 2: Middleton Cross
 This example shows the limitations of Meshy.ai because it generated a strange interpretation of the markings on the cross, especially with the face of the human figure. Also, Meshy.ai decided to regenerate the part of the cross that no longer exists. Meshy.ai does allow for refining and giving instructions for new iterations of the generation, but you will not have full control over what the AI decides to create.
-<br style="clear: both">
+<br class="clear">
 {% include figure.html
   class="left"
   width="35%"
@@ -57,4 +57,4 @@ This example shows the limitations of Meshy.ai because it generated a strange in
   caption="Meshy rendering of Middleton Cross"
   image-path="images/meshy-middleton.jpg"
 %}
-<br style="clear: both">
+<br class="clear">

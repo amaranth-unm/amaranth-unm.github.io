@@ -75,7 +75,7 @@ A 2025 survey of 319 knowledge workers found that the more people trusted AI, th
 
 One thing we can do is let students in on what makes *us* suspicious. Put a paragraph from a chatbot on the screen and stop where you’d normally stop reading to go look something up. Explain why you stopped there. It might be a date. It might be a perfectly ordinary adjective like *widespread*, which has just committed somebody to a whole lot of counting.
 
-<div class="note-box note-box--rose" markdown="1">
+<div class="note-box note-box--learning" markdown="1">
 <span class="note-box__label">Learning AI yourself</span>
 
 - Tell the tool what you’re working on, which sources to use, and who will read the result.
@@ -84,7 +84,7 @@ One thing we can do is let students in on what makes *us* suspicious. Put a para
 - Check every citation. The machine will sometimes invent them.
 </div>
 
-<div class="note-box note-box--purple" markdown="1">
+<div class="note-box note-box--teaching" markdown="1">
 <span class="note-box__label">Teaching it to students</span>
 
 - Ask students to show you a prompt they revised and explain why.

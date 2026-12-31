@@ -54,7 +54,7 @@ Why not always opt for the most fine print setting? You make a tradeoff in print
   image-path="images/jag-draft-2.jpg"
 %}
 
-<br style="clear: both">
+<br class="clear">
 Notice the thick layers on the Draft print, more visible in the zoomed-in image below.
 
 {% include figure.html

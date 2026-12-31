@@ -27,8 +27,8 @@ Bring thirty letters, a box of photographs, or one season of field notes. We’l
 
 A pilot is also a cheap way to discover that the method is wrong for the question. Better to learn that from thirty letters than in the second year of a grant.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">What would a reviewer ask?</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">What would a reviewer ask?</span>
 
 Say the pilot finds a place name forty times in one register and four times in another. Before that goes in the proposal, we’d want to know how well the model read each scribe’s hand. A section on how you’ll check the results can do more for a proposal than another paragraph about what the tool can do.
 </div>

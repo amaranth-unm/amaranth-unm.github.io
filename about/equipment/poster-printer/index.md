@@ -36,7 +36,7 @@ Notice the problems with the usual default settings in the print dialog box
 - The print preview should not show extra space around the edges
 - The Paper Size should not be US Letter
 
-<br style="clear: both">
+<br class="clear">
 This next image shows the correct settings for printing a 36x24 poster
 {% include figure.html
   class="right"
@@ -49,7 +49,7 @@ This next image shows the correct settings for printing a 36x24 poster
 
 - After selecting that new Paper Size, your preview should appear with a horizontal orientation and have no white space around the margins
 
-<br style="clear: both">
+<br class="clear">
 
 
 **For PCs, follow these instructions:**
@@ -63,7 +63,7 @@ Notice the problems with the usual default settings in the print dialog box
 - The print preview should not show extra space around the edges
 - The dimensions above the print preview should not be 11 x 8.5 inches
 
-<br style="clear: both">
+<br class="clear">
 {% include figure.html
   class="right"
   width="50%"
@@ -73,7 +73,7 @@ Notice the problems with the usual default settings in the print dialog box
 Click on Page Setup at the bottom left corner of the print dialog box
 Choose Arch D for the Paper Size and Roll 1 for Source
 
-<br style="clear: both">
+<br class="clear">
 This next image shows the correct settings for printing a 36x24 poster
 {% include figure.html
   class="right"

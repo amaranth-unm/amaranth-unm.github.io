@@ -1,3 +1,4 @@
+{% comment %} Styles: assets/css/annual-report.css. The page needs `css: annual-report.css` in its front matter. {% endcomment %}
 <div class="amaranth-dashboard">
     {% for section in site.data.dashboard.sections %}
     <div class="dashboard-section">
@@ -12,79 +13,3 @@
     </div>
     {% endfor %}
   </div>
-  
-  <style>
-    .amaranth-dashboard {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      margin: 2rem 0;
-    }
-
-    .dashboard-section {
-      background-color: #3a3d40;
-      border: 1px solid #795b3380;
-      border-top: 3px solid var(--amaranth);
-      border-radius: 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 1.75rem 1rem 1.5rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .dashboard-section:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-      border-top-color: var(--ochre);
-    }
-
-    .dashboard-icon {
-      font-size: 1.6rem;
-      margin-bottom: 0.6rem;
-      opacity: 0.85;
-    }
-
-    .dashboard-value {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 2.75rem;
-      font-weight: 700;
-      line-height: 1;
-      margin-bottom: 0.35rem;
-      color: var(--ochre-light);
-    }
-
-    .dashboard-label {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-secondary);
-      margin-bottom: 0.5rem;
-    }
-
-    .dashboard-description {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      line-height: 1.35;
-    }
-
-    @media (max-width: 600px) {
-      .amaranth-dashboard {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.75rem;
-      }
-
-      .dashboard-section {
-        padding: 1.25rem 0.75rem 1rem;
-      }
-
-      .dashboard-value {
-        font-size: 2.25rem;
-      }
-    }
-  </style>

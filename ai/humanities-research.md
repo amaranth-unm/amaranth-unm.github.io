@@ -58,8 +58,8 @@ Before drawing conclusions about who remembered whom, listen to a few stretches 
 
 The same question comes up when a tool [suggests a bibliography](/ai-workbench/research/annotated-bib.html) or [criticizes a draft](/ai-workbench/research/specialist-reviewers.html). An objection can be worth pursuing even if the evidence offered for it falls apart.
 
-<div class="meaning-note" markdown="1">
-<span class="meaning-note__label">Would you do it again?</span>
+<div class="note-box" markdown="1">
+<span class="note-box__label">Would you do it again?</span>
 
 For one small table it might be quicker to type the numbers yourself. For a hundred tables, try a clear scan and a messy one. Count the time you spend checking and correcting them. Keep both scans, your instructions, and the results so a colleague can see what you did.
 

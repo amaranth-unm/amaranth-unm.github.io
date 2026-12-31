@@ -25,7 +25,7 @@ For full instructions and documentation visit the [support page](https://onlinem
 - Open the application Insta360 Studio.
 - The video below provides you with an excellent tutorial for editing a 360 video.
 <iframe width="1000" height="526" src="https://youtube.com/embed/U24jDyYnU3A" title="Insta360 Studio Beginners Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<br style="clear: both">
+<br class="clear">
 
 ## Creating a 360 Photo
 
@@ -41,4 +41,4 @@ For full instructions and documentation visit the [support page](https://onlinem
 - Upload the JPG to Marzipano and add info hotspots. This is a user-friendly process on the Marzipano web-app interface.
 - The only export format allowed from Marzipano is a zipped folder. The folder will likely contain over 100 files, which can cause complications when trying to upload to spaces such as GitHub. We have a workaround for this if you need help.
 
-<br style="clear: both">
+<br class="clear">

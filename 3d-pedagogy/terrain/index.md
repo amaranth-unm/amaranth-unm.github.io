@@ -43,7 +43,7 @@ The below image shows two prints of the same model file, one printed with three 
   caption="Printed 3D model of the Sandias and Rio Grande Valley"
   image-path="images/two-sandia-prints.jpg"
 %}
-<br style="clear: both">
+<br class="clear">
 
 ### Zooming Out and Printing in Four Colors
 The following images in the carousel show screenshots of Touch Terrain and the printing of a model of terrain further zoomed out but with New Mexico in the center. This model demonstrates the result of using all four colors to indicate water and topography. The vertical distortion for this model is x50. 
@@ -83,7 +83,7 @@ On Orca Slicer, use the Paint button to change the filament color by layer heigh
 
 For additional explanation of multi-color printing on the Anycubic Kobra 3 printer, watch the video below.
 
-<br style="clear: both">
+<br class="clear">
 
 
 ## Add Acrylic Paint
@@ -94,7 +94,7 @@ For this model of the Santa Fe Trail, we wanted to create something larger than 
   caption="Touch terrain screenshot of SF Trail"
   image-path="images/sftrail-touchter-select.jpg"
 %}
-<br style="clear: both">
+<br class="clear">
 Then we sliced the model on two plates, as shown in the image below.
 
 {% include figure.html

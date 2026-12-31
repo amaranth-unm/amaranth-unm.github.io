@@ -46,4 +46,4 @@ We can help you at any stage:
 
 The barrier to starting is lower than you think. Come in with an idea.
 
-<p style="text-align: right"><a href="/public-scholarship/podcast-guide" class="btn-cta">How to make one →</a></p>
+<p class="text-end"><a href="/public-scholarship/podcast-guide" class="btn-cta">How to make one →</a></p>

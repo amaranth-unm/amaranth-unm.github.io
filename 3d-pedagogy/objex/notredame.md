@@ -27,7 +27,7 @@ To increase our chances of success with this model, we chose to print in High De
 %}
 The team of 3D model creators named [MiniWorld3D](https://www.printables.com/@MiniWorld3D) created [this model](https://www.printables.com/model/274437-notre-dame-de-paris-france/files) of the Cathedral de Notre Dame in Paris.
 
-<br style="clear: both">
+<br class="clear">
 We downloaded it and printed it at an enlarged size and high detail. The filament is a translucent gray. The print time was about ten hours. 
 
 {% include figure.html
@@ -36,7 +36,7 @@ We downloaded it and printed it at an enlarged size and high detail. The filamen
   caption="Sliced view of Notre Dame model"
   image-path="/assets/images/headers/notre-dame-sliced.jpg"
 %}
-<br style="clear: both">
+<br class="clear">
 Compare the roof in the preview with the view from above. Which details can you still pick out in the translucent gray print?
 
 {% include figure.html

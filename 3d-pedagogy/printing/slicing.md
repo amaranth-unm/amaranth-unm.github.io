@@ -22,7 +22,7 @@ A slicer shows you how the printer will build your object one layer at a time. H
   caption="Printer settings in Orca Slicer"
   image-path="images/orca-printer-settings.jpg"
 %}
-  <br style="clear: both">
+  <br class="clear">
 - Ensure the filament type matches the one loaded in the printer.
 - Import the file for your model, usually in 3MF or STL format.
 - After rotating it and snapping it to the build plate, it should look like what you see in the below screenshot.
@@ -32,7 +32,7 @@ A slicer shows you how the printer will build your object one layer at a time. H
   caption="Printer settings in Orca Slicer"
   image-path="images/orca-slicer1.jpg"
 %}
-  <br style="clear: both">
+  <br class="clear">
 - Adjust the print settings (e.g., layer height, infill percentage) based on your desired print quality.
 - Click 'Slice plate' at the top right corner of the screen. After the slicing is complete, it should look like the screenshot below.
 {% include figure.html
@@ -41,5 +41,5 @@ A slicer shows you how the printer will build your object one layer at a time. H
   caption="Model after slicing"
   image-path="images/orca-slicer2.jpg"
 %}
-  <br style="clear: both">
+  <br class="clear">
 - You can preview each layer, and nozzle position within each layer, by moving the toggle bars at the right and bottom of the screen. Save the sliced file as a .gcode file to an SD card or USB drive for printing.

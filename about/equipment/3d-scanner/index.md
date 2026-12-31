@@ -11,7 +11,7 @@ header-id: 3d-scanner-revopoint-pop3
 header-parent: /about/space#whats-here
 ---
 
-The following information guides users through some of the basic steps and troubleshooting for using the 3D scanner available in the Amaranth studio. For a full step-by-step explanation, watch the video at the bottom of this page.<br style="clear: both">
+The following information guides users through some of the basic steps and troubleshooting for using the 3D scanner available in the Amaranth studio. For a full step-by-step explanation, watch the video at the bottom of this page.<br class="clear">
 
 For more information about the Revopoint POP3 scanner and software, visit their [online support documentation](https://support.revopoint3d.com/hc/en-us).
 
@@ -24,7 +24,7 @@ For more information about the Revopoint POP3 scanner and software, visit their 
   caption="The physical setup of the 3D scanner"
   image-path="images/3Dphysicalsetup.jpg"
 %}
-  <br style="clear: both">
+  <br class="clear">
 
 ### Scanning Every Surface
 
@@ -36,7 +36,7 @@ For more information about the Revopoint POP3 scanner and software, visit their 
   caption="Initial scanned material"
   image-path="images/Revoscan-procedures-1.jpg"
 %}
-  <br style="clear: both">
+  <br class="clear">
 
 ### Fusion and Merging
 
@@ -49,7 +49,7 @@ For more information about the Revopoint POP3 scanner and software, visit their 
   caption="Overlapping images for merging"
   image-path="images/Revoscan-merging.jpg"
 %}
-  <br style="clear: both">
+  <br class="clear">
 
 ### Merging and Exporting the Model
 
@@ -59,7 +59,7 @@ For more information about the Revopoint POP3 scanner and software, visit their 
 - Choose which type of file format for your Export:
   1. For 3D printing, export in STL format
   2. For viewing in 3D in a virtual environment on the internet, choose GLTF format
-     <br style="clear: both">
+     <br class="clear">
 
 ### Video on the Revopoint POP3
 

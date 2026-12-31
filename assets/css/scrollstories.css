@@ -66,7 +66,7 @@ SCROLLSTORIES — Amaranth's plates, and its colors for Xanthan's scrolling pict
   color: var(--madder);
   text-decoration: none;
   font-weight: 500;
-  border-bottom: 1px solid #84333c59;
+  border-bottom: 1px solid var(--madder-tint);
   transition: all 0.2s ease;
 }
 
