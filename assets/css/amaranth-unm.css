@@ -210,8 +210,7 @@ main > .container {
 /* Full-width alternating section backgrounds for visual rhythm */
 .section-alt {
   background-color: var(--charcoal-dark);
-  margin-top: 3rem;
-  padding: 5rem 0 2rem;
+  padding: 0 0 2rem;
 }
 
 .section-alt h2 {
@@ -486,69 +485,57 @@ a:hover {
 
 
 /*****************************************************
-NAVBAR — Bootstrap overrides
-Aesthetic: specimen-sheet lightness, cherry-tinted dark
+NAVBAR
+Bootstrap opens and closes the menus; these rules set the look. This file loads
+after Bootstrap, so a rule here wins without as long as its selector
+is at least as specific as the one it replaces.
 *****************************************************/
 .navbar {
-  background-color: #1c1e21f7 !important;
-  border-bottom: 1px solid var(--madder) !important;
-  padding: 0 !important;
-  height: var(--navbar-height) !important;
-  position: sticky !important;
-  top: 0 !important;
-  z-index: 1030 !important;
-  margin-bottom: 0 !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+  background-color: #1c1e21f7;
+  border-bottom: 1px solid var(--madder);
+  padding: 0;
+  height: var(--navbar-height);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  margin-bottom: 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 
-.navbar > .container,
 .navbar > .container-fluid {
-  display: flex !important;
-  align-items: center !important;
-  height: var(--navbar-height) !important;
-  padding-top: 0 !important;
-  padding-bottom: 0 !important;
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
-  padding-left: 2rem !important;
-  padding-right: 2rem !important;
+  height: var(--navbar-height);
+  padding: 0 2rem;
 }
 
 .navbar-collapse {
-  flex-grow: 0 !important;
-  align-self: center !important;
+  flex-grow: 0;
+  align-self: center;
 }
 
-.navbar + *,
-.navbar ~ *,
-.navbar ~ main > * {
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-/* Brand — Space Mono with bracket treatment */
+/* The wordmark */
 .navbar-brand {
-  font-family: 'Space Mono', monospace !important;
-  font-size: 1.35rem !important;
-  font-weight: 400 !important;
-  color: white !important;
-  text-decoration: none !important;
-  letter-spacing: 0.04em !important;
-  line-height: 1.2 !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  text-transform: none !important;
-  display: flex !important;
-  align-items: center !important;
-  height: var(--navbar-height) !important;
+  font-family: 'Space Mono', monospace;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  padding: 0;
+  margin: 0;
+  text-transform: none;
+  display: flex;
+  align-items: center;
+  height: var(--navbar-height);
 }
 
 .navbar-brand span {
   color: var(--amaranth);
 }
 
-.navbar-brand:hover {
-  color: white !important;
+.navbar-brand:is(:hover, :focus) {
+  color: white;
+  text-decoration: none;
 }
 
 .navbar-brand:hover span {
@@ -557,9 +544,9 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
 
 /* The section labels echo the wordmark. Dropdowns keep their own type. */
 .navbar-nav {
-  margin-bottom: 0 !important;
-  align-items: center !important;
-  height: var(--navbar-height) !important;
+  margin-bottom: 0;
+  align-items: center;
+  height: var(--navbar-height);
   gap: .25rem;
 }
 
@@ -585,7 +572,7 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
 }
 
 .navbar-nav .dropdown-toggle[aria-expanded="true"] {
-  color: white !important;
+  color: white;
   box-shadow: inset 0 -2px var(--amaranth);
 }
 
@@ -714,29 +701,29 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
   }
 }
 
-.dropdown-item.disabled {
-  color: var(--text-muted) !important;
-  opacity: 0.5 !important;
+.navbar .dropdown-item.disabled {
+  color: var(--text-muted);
+  opacity: 0.5;
 }
 
 .navbar-toggler {
-  border: 1px solid var(--stem) !important;
-  padding: 0.4rem !important;
-  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--stem);
+  padding: 0.4rem;
+  border-radius: var(--radius-sm);
 }
 
 .navbar-toggler:focus {
-  box-shadow: 0 0 0 2px #a1883d59 !important;
+  box-shadow: 0 0 0 2px #a1883d59;
 }
 
 .navbar-toggler-icon {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.5%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.5%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
 /* Mobile shortcuts and the full menu use the same dropdown include. */
 @media (max-width: 991.98px) {
-  .navbar > .container-fluid { padding-inline: clamp(.75rem, 4vw, 2rem) !important; }
-  .navbar-brand { font-size: clamp(1rem, 5vw, 1.35rem) !important; }
+  .navbar > .container-fluid { padding-inline: clamp(.75rem, 4vw, 2rem); }
+  .navbar-brand { font-size: clamp(1rem, 5vw, 1.35rem); }
   .nav-shortcuts { margin-right: .65rem; }
   .nav-shortcuts .dropdown { position: static; }
   .navbar .nav-shortcuts .dropdown-toggle {
@@ -756,22 +743,22 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
     overflow-y: auto;
   }
   .navbar-collapse {
-    position: absolute !important;
-    top: var(--navbar-height) !important;
-    left: 0 !important;
-    right: 0 !important;
+    position: absolute;
+    top: var(--navbar-height);
+    left: 0;
+    right: 0;
     max-height: calc(100dvh - var(--navbar-height));
     overflow-y: auto;
     overscroll-behavior: contain;
-    z-index: 1029 !important;
-    background-color: #1c1e21fc !important;
-    padding: 0.5rem 0 0.75rem !important;
-    border-top: 1px solid var(--stem) !important;
+    z-index: 1029;
+    background-color: #1c1e21fc;
+    padding: 0.5rem 0 0.75rem;
+    border-top: 1px solid var(--stem);
   }
 
   .navbar-collapse .navbar-nav {
-    height: auto !important;
-    align-items: stretch !important;
+    height: auto;
+    align-items: stretch;
   }
 
   .navbar-collapse .dropdown-toggle { width: 100%; }
@@ -792,8 +779,6 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
   .nav-question { font-size: 1rem; }
   .nav-hand { display: none; }
 }
-
-.mb-2 { margin-bottom: 0 !important; }
 
 
 /*****************************************************
@@ -877,20 +862,20 @@ CARDS
 
 /* Team cards (About page) */
 .card-horizontal .card-subtitle {
-  color: var(--text-secondary) !important;
-  margin-bottom: 0.1rem !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.05em !important;
+  color: var(--text-secondary);
+  margin-bottom: 0.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
 .card-horizontal .card-title {
-  color: var(--ochre-light) !important;
-  margin-top: 0.2rem !important;
-  margin-bottom: 1rem !important;
+  color: var(--ochre-light);
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
 }
 
 .card-horizontal .card-text {
-  color: var(--text-secondary) !important;
+  color: var(--text-secondary);
 }
 
 .card-features {
@@ -1116,29 +1101,32 @@ BUTTONS
 }
 
 .btn-cta {
-  background-color: var(--madder) !important;
-  color: white !important;
-  font-family: 'Space Grotesk', sans-serif !important;
-  font-weight: 600 !important;
-  font-size: 1rem !important;
-  padding: 0.7rem 2.25rem !important;
-  border: none !important;
-  border-radius: var(--radius-md) !important;
-  text-decoration: none !important;
-  display: inline-block !important;
-  transition: var(--transition) !important;
+  background-color: var(--madder);
+  color: white;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.7rem 2.25rem;
+  border: none;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  display: inline-block;
+  transition: var(--transition);
 }
 
 .btn-cta:hover {
-  background-color: var(--madder-hover) !important;
-  transform: translateY(-1px) !important;
+  color: white;
+  text-decoration: none;
+  background-color: var(--madder-hover);
+  transform: translateY(-1px);
 }
 
 .btn-cta:focus {
-  background-color: var(--madder-hover) !important;
-  outline: none !important;
-  box-shadow: 0 0 0 3px var(--unm-high-noon) !important;
+  background-color: var(--madder-hover);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--unm-high-noon);
 }
+
 
 /*****************************************************
 CODE
@@ -1442,7 +1430,7 @@ HOMEPAGE — Botanical illustration
   overflow: hidden;
   background: var(--charcoal);
   box-sizing: content-box;
-  padding: 22vh 0 120px;
+  padding: 0 0 120px;
 }
 
 .header-studio::after {
@@ -2017,8 +2005,7 @@ HOMEPAGE — Botanical illustration
   text-wrap: pretty;
 }
 
-/* The rule carries the space above the note. On some pages the note follows the last
-   container, where `.navbar ~ *` clears a top margin or padding of its own. */
+/* The rule carries the space above the note. */
 .scrollstory-note::before {
   content: '';
   display: block;
@@ -2200,8 +2187,6 @@ SECTION OVERVIEWS
 
 .dh-invitation p { margin: 0; }
 .dh-invitation p + p { flex: 1 1 18rem; font-size: 1rem; }
-.dh-invitation .btn-cta { background: var(--madder) !important; }
-.dh-invitation .btn-cta:hover { background: var(--madder-hover) !important; }
 
 .illustrated-example {
   display: grid;
@@ -2527,15 +2512,11 @@ shows when printing or if JavaScript doesn't load.
 FOOTER — studio colophon
 *****************************************************/
 .site-footer {
+  margin-top: 3.5rem;
   clear: both;
   background: #1c1d21;
   border-top: 1px solid #f1e9d826;
   color: var(--text-secondary);
-}
-
-/* The sticky navbar clears the top margin of its following siblings. */
-.navbar ~ .site-footer {
-  margin-top: 3.5rem !important;
 }
 
 .colophon {
@@ -2677,7 +2658,7 @@ RESPONSIVE
   }
 
   #digital-humanities { gap: 1.5rem; }
-  .feature-block .btn-cta { padding-inline: 1.25rem !important; }
+  .feature-block .btn-cta { padding-inline: 1.25rem; }
 
   #digital-humanities .feature-block-image {
     height: clamp(10rem, 53vw, 17.5rem);

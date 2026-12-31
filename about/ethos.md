@@ -67,8 +67,8 @@ That takes collaboration across departments and with partners beyond the univers
     </div>
     <div class="col-md-8">
       <div class="card-body">
-        <h6 class="card-subtitle mb-1">{{ member.position }}</h6>
-        <h4 class="card-title mb-2">{{ member.name }}</h4>
+        <h6 class="card-subtitle">{{ member.position }}</h6>
+        <h4 class="card-title">{{ member.name }}</h4>
         <p class="card-text">{{ member.bio }}</p>
         {% if member.link %}
         <p class="card-text"><small class="text-muted"><a href="{{ member.link }}" target="_blank">{{ member.link }}</a></small></p>
