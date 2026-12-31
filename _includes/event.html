@@ -1,57 +1,50 @@
-<!--Separate events into upcoming and past based on date-->
-{% assign today = site.time | date: "%Y-%m-%d" %}
-{% assign upcoming_events = "" | split: "" %}
-{% assign past_events = "" | split: "" %}
+{%- comment -%}
+  Lists events from _data/events.yml: upcoming ones soonest first, then past ones
+  newest first. An event moves to "Past" the day after its date, the next time the
+  site is built.
 
-{% for event in include.events %}
-  {% assign event_date_parts = event.date | split: "/" %}
-  {% assign event_date = event_date_parts[2] | append: "-" | append: event_date_parts[0] | append: "-" | append: event_date_parts[1] %}
-  {% if event_date >= today %}
-    {% assign upcoming_events = upcoming_events | push: event %}
-  {% else %}
-    {% assign past_events = past_events | push: event %}
-  {% endif %}
-{% endfor %}
+  Write each date as MM/DD/YYYY. The sort needs the year first, so this makes a
+  sortable key for each event, such as "2026-03-06|4" (the date, then its place in the file).
+{%- endcomment -%}
+{%- assign today = site.time | date: "%Y-%m-%d" -%}
+{%- assign upcoming = "" | split: "" -%}
+{%- assign past = "" | split: "" -%}
+{%- for event in include.events -%}
+  {%- assign d = event.date | split: "/" -%}
+  {%- capture day -%}{{ d[2] }}-{{ d[0] }}-{{ d[1] }}{%- endcapture -%}
+  {%- capture key -%}{{ day }}|{{ forloop.index0 }}{%- endcapture -%}
+  {%- if day >= today -%}
+    {%- assign upcoming = upcoming | push: key -%}
+  {%- else -%}
+    {%- assign past = past | push: key -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign upcoming = upcoming | sort -%}
+{%- assign past = past | sort | reverse -%}
+{%- assign groups = "Upcoming,Past" | split: "," -%}
 
-<!--Display Upcoming Events-->
-{% if upcoming_events.size > 0 %}
-<div class="event-section-label">Upcoming</div>
-{% assign upcoming_events_sorted = upcoming_events | sort: "date" %}
-{% for event in upcoming_events_sorted %}
-<div class="event-entry">
+{%- for group in groups -%}
+{%- if group == "Past" %}{% assign keys = past %}{% else %}{% assign keys = upcoming %}{% endif -%}
+{%- if keys.size > 0 %}
+<div class="event-section-label">{{ group }}</div>
+{%- for key in keys -%}
+{%- assign parts = key | split: "|" -%}
+{%- assign index = parts[1] | plus: 0 -%}
+{%- assign event = include.events[index] %}
+<div class="event-entry{% if group == 'Past' %} event-past{% endif %}">
   <div class="event-date">
-    <span class="event-month">{{event.month}}</span>
-    <span class="event-day">{{event.day}}</span>
-    <span class="event-weekday">{{event.weekday}}</span>
+    <span class="event-month">{{ event.month }}</span>
+    <span class="event-day">{{ event.day }}</span>
+    <span class="event-weekday">{{ event.weekday }}</span>
   </div>
   <div class="event-body">
-    <div class="event-meta">{% if event.time %}{{event.time}}{% endif %}{% if event.time and event.place %} · {% endif %}{% if event.place %}{{event.place}}{% endif %}</div>
-    {% if event.person %}<div class="event-speaker">{{event.person}}{% if event.affiliation %}, {{event.affiliation}}{% endif %}</div>{% endif %}
-    <h2 class="event-title">{% if event.url %}<a href="{{event.url}}">{{event.title}}</a>{% else %}{{event.title}}{% endif %}</h2>
-    {% if event.abstract %}<div class="event-abstract">{{event.abstract | markdownify}}</div>{% endif %}
-    {% if event.paper-links %}{% for paper in event.paper-links %}<div class="event-download"><a href="{{paper[1]}}">{{paper[0]}}</a></div>{% endfor %}{% endif %}
+    <div class="event-meta">{{ event.time }}{% if event.time and event.place %} · {% endif %}{{ event.place }}</div>
+    {% if event.person %}<div class="event-speaker">{{ event.person }}{% if event.affiliation %}, {{ event.affiliation }}{% endif %}</div>{% endif %}
+    <h2 class="event-title">{% if event.url and group == "Upcoming" %}<a href="{{ event.url }}">{{ event.title }}</a>{% else %}{{ event.title }}{% endif %}</h2>
+    {% if event.abstract %}<div class="event-abstract">{{ event.abstract | markdownify }}</div>{% endif %}
+    {% if event.paper-links and group == "Upcoming" %}{% for paper in event.paper-links %}<div class="event-download"><a href="{{ paper[1] }}">{{ paper[0] }}</a></div>{% endfor %}{% endif %}
   </div>
 </div>
-{% endfor %}
-{% endif %}
-
-<!--Display Past Events-->
-{% if past_events.size > 0 %}
-<div class="event-section-label" style="margin-top: 3rem;">Past</div>
-{% assign past_events_sorted = past_events | sort: "date" | reverse %}
-{% for event in past_events_sorted %}
-<div class="event-entry event-past">
-  <div class="event-date">
-    <span class="event-month">{{event.month}}</span>
-    <span class="event-day">{{event.day}}</span>
-    <span class="event-weekday">{{event.weekday}}</span>
-  </div>
-  <div class="event-body">
-    <div class="event-meta">{% if event.time %}{{event.time}}{% endif %}{% if event.time and event.place %} · {% endif %}{% if event.place %}{{event.place}}{% endif %}</div>
-    {% if event.person %}<div class="event-speaker">{{event.person}}{% if event.affiliation %}, {{event.affiliation}}{% endif %}</div>{% endif %}
-    <h2 class="event-title">{{event.title}}</h2>
-    {% if event.abstract %}<div class="event-abstract">{{event.abstract | markdownify}}</div>{% endif %}
-  </div>
-</div>
-{% endfor %}
-{% endif %}
+{%- endfor %}
+{%- endif -%}
+{%- endfor %}
