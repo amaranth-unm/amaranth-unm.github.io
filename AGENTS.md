@@ -136,6 +136,8 @@ The script lists every file it copies and leaves everything else alone. Look thr
 | `assets/css/xanthan-amaranth.css` | Amaranth's colors and fonts for Xanthan's components |
 | `assets/css/posters.css`, `annual-report.css` | Styles for one page, loaded by `css:` in its front matter |
 
+Amaranth's stylesheets don't use `!important`. If a rule doesn't take effect, make its selector as specific as the one it's replacing.
+
 Pan-and-zoom's stylesheet is the one exception. It loads outside the layer, because it adjusts the text boxes.
 
 **Amaranth's own includes** are the ones directly in `_includes/`, plus `scrollybox/plate.html` and `scrollybox/closing-note.html`. For a picture that floats beside the text use Amaranth's `figure.html`; for a centered one, or one that links to a page, use `images/figure.html`.

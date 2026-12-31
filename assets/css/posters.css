@@ -44,7 +44,7 @@ main > .container:has(.poster-essay) > :is(p, h2) {
 .poster-wall--lectures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .poster-wall .poster-print {
-  margin: 0 !important;
+  margin: 0;
   display: flex;
   flex-direction: column;
 }
