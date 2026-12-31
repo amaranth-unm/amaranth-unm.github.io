@@ -87,7 +87,6 @@ assets/css/story-map.css
 assets/css/story-sequence.css
 assets/css/tags.css
 assets/css/toc.css
-assets/js/map-features.js
 assets/js/pan-zoom.js
 assets/js/slides.js
 assets/js/story-map.js

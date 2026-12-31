@@ -1,7 +1,6 @@
 ---
 layout: null
 sitemap: false
-search_exclude: true
 ---
 {::nomarkdown}
 <!doctype html>

@@ -164,20 +164,16 @@ main > .container {
 }
 
 /* Homepage intro paragraphs — larger lead text.
-   Targets the intro container specifically: it's the only .container
-   that has .showcase-strip as a subsequent sibling. */
-.container:has(~ .showcase-strip) p {
+   Only the homepage uses the full-screen header. */
+.header-studio--hero ~ main > .container p {
   font-size: 1.15rem;
   line-height: 1.65;
 }
 
-.container:has(~ .showcase-strip) p.lead {
+.header-studio--hero ~ main > .container p.lead {
   font-size: 1.6rem;
   line-height: 1.6;
 }
-
-.section { padding: 4rem 0; }
-.section-title { text-align: center; margin-bottom: 3rem; }
 
 /* Full-width alternating section backgrounds for visual rhythm */
 .section-alt {
@@ -193,14 +189,6 @@ main > .container {
 .section-alt h2:first-child,
 .section-alt .container > h2:first-child {
   margin-top: 0;
-}
-
-.section-alt h3 {
-  margin-top: 2.5rem;
-}
-
-.section-alt h3:first-of-type {
-  margin-top: 1rem;
 }
 
 /* Feature blocks — image + text rows with alternating layout */
@@ -231,14 +219,6 @@ main > .container {
 
 .feature-block:nth-child(even)::before {
   background-color: #22252a;
-}
-
-.feature-block:first-of-type {
-  border-top: none;
-}
-
-.feature-block-reverse {
-  flex-direction: row-reverse;
 }
 
 /* Alternate image/text sides automatically for plain feature blocks
@@ -438,104 +418,6 @@ main > .container {
 #digital-humanities .feature-block-links a {
   text-decoration: underline;
   text-underline-offset: 0.18em;
-}
-
-/* Showcase strip — homepage gallery preview */
-/* Hidden for now — remove display:none to restore */
-.showcase-strip {
-  display: none;
-  padding: 4.5rem 0 4rem;
-  margin: 1.5rem 0;
-  background-color: #84333c66;
-  border-top: 3px solid var(--madder);
-  border-bottom: 3px solid var(--madder);
-}
-
-.showcase-strip h2 {
-  margin-top: 0;
-}
-
-.showcase-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
-}
-
-.showcase-thumb {
-  display: block;
-  text-decoration: none;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.showcase-thumb:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-lg);
-  text-decoration: none;
-}
-
-.showcase-thumb img {
-  width: 100%;
-  height: 140px;
-  object-fit: cover;
-  object-position: top;
-  display: block;
-  margin: 0;
-}
-
-.showcase-thumb span {
-  display: block;
-  padding: 0.5rem 0.1rem;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-  background: transparent;
-  letter-spacing: 0.02em;
-}
-
-.showcase-thumb:hover span {
-  color: var(--text-secondary);
-}
-
-.showcase-link {
-  margin-top: 1rem;
-  margin-bottom: 0;
-}
-
-.showcase-link a {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
-@media (max-width: 768px) {
-  .showcase-row {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .showcase-row {
-    grid-template-columns: 1fr 1fr;
-    gap: 0.75rem;
-  }
-  .showcase-thumb img {
-    height: 100px;
-  }
-}
-
-
-/* Warm accent section — for invitations and calls to action */
-.section-warm {
-  background-color: #84333c1f;
-  border-top: 3px solid var(--madder);
-  border-bottom: 3px solid var(--madder);
-  padding: 3rem 0 2rem;
-}
-
-.section-warm h2:first-child,
-.section-warm .container > h2:first-child {
-  margin-top: 0;
 }
 
 /*****************************************************
@@ -862,7 +744,7 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
   .nav-hand { display: none; }
 }
 
-.mb-2, .mb-lg-0, .me-auto { margin-bottom: 0 !important; }
+.mb-2 { margin-bottom: 0 !important; }
 
 
 /*****************************************************
@@ -910,18 +792,6 @@ CARDS
 }
 
 .card-img-top + .card-body { padding-top: 0.75rem; }
-
-.card-content {
-  color: var(--text-muted);
-  line-height: 1.4;
-  flex-grow: 1;
-  font-size: 0.85rem;
-  transition: color 0.25s ease;
-}
-
-.card:hover .card-content {
-  color: var(--text-secondary);
-}
 
 .card .row { display: flex; align-items: center; }
 
@@ -1191,40 +1061,8 @@ EVENTS — botanical specimen aesthetic
 
 
 /*****************************************************
-GRIDS
-*****************************************************/
-.grid { display: grid; gap: 2rem; margin: 2rem 0; }
-.grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-.grid-3 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
-.grid-4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
-
-.image-gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1.5rem;
-  margin: 2rem 0;
-}
-
-.image-gallery figure {
-  margin: 0;
-  float: none !important;
-}
-
-
-/*****************************************************
 BUTTONS
 *****************************************************/
-.btn-primary {
-  background: var(--madder);
-  color: white;
-  border: none;
-}
-
-.btn-primary:hover {
-  background: var(--madder-hover);
-  transform: translateY(-1px);
-}
-
 .btn-secondary {
   background: transparent;
   color: var(--ochre-light);
@@ -1260,27 +1098,6 @@ BUTTONS
   outline: none !important;
   box-shadow: 0 0 0 3px var(--unm-high-noon) !important;
 }
-
-.btn-cta-nav {
-  font-family: 'DM Sans', sans-serif !important;
-  font-size: 0.72rem !important;
-  font-weight: 500 !important;
-  padding: 0.3rem 0.85rem !important;
-  letter-spacing: 0.05em !important;
-  text-transform: uppercase !important;
-  margin-left: 0.75rem !important;
-  border-radius: 2px !important;
-  background-color: transparent !important;
-  border: 1px solid var(--ochre) !important;
-  color: var(--text-secondary) !important;
-}
-
-.btn-cta-nav:hover {
-  background-color: var(--stem) !important;
-  border-color: var(--ochre) !important;
-  color: var(--paper) !important;
-}
-
 
 /*****************************************************
 CODE
@@ -2688,26 +2505,6 @@ shows when printing or if JavaScript doesn't load.
 
 
 /*****************************************************
-FEATURE LIST
-*****************************************************/
-.feature-list { list-style: none; margin: 0; }
-
-.feature-list li {
-  background: var(--surface);
-  padding: 1.5rem;
-  margin-bottom: 1rem;
-  border-radius: var(--radius-md);
-  border-left: 4px solid var(--ochre);
-  transition: var(--transition);
-}
-
-.feature-list li:hover {
-  background: var(--surface-hover);
-  transform: translateX(4px);
-}
-
-
-/*****************************************************
 FOOTER — studio colophon
 *****************************************************/
 .site-footer {
@@ -2823,28 +2620,10 @@ FOOTER — studio colophon
 
 
 /*****************************************************
-UTILITY
-*****************************************************/
-.text-center { text-align: center; }
-.text-left { text-align: left; }
-.text-right { text-align: right; }
-.accent-line { height: 3px; background: var(--ochre); border-radius: 2px; margin: 2rem 0; }
-.highlight { background: #84333c66; padding: 0.25rem 0.5rem; border-radius: var(--radius-sm); color: var(--text-primary); }
-.fade-in { animation: fadeInUp 0.6s ease-out; }
-
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-
-/*****************************************************
 RESPONSIVE
 *****************************************************/
 @media (max-width: 768px) {
   .container { padding: 0 1rem; }
-  .section { padding: 2rem 0; }
-  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .card { padding: 1.25rem; }
   .card-title { font-size: 1.2rem; }
 
@@ -2863,7 +2642,6 @@ RESPONSIVE
 
 
   .feature-block,
-  .feature-block.feature-block-reverse,
   .feature-block:not(.feature-block-screenshot):nth-child(even),
   .feature-block-screenshot:nth-child(even) {
     flex-direction: column;

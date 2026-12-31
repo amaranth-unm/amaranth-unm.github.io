@@ -99,36 +99,6 @@ That’s the sort of thing we like to figure out together. We can help with the 
 
 {% include feature-blocks.html %}
 
-{::nomarkdown}
-</div>
-<div class="showcase-strip">
-  <div class="container">
-    <h2>Research and Teaching in Practice</h2>
-    <div class="showcase-row">
-      <a href="https://amaranth.unm.edu/campus-history/" class="showcase-thumb">
-        <img src="/assets/images/projects/campus.jpg" alt="Campus Histories">
-        <span>Campus Histories</span>
-      </a>
-      <a href="https://unm-historiography.github.io/metahistory/" class="showcase-thumb">
-        <img src="/assets/images/projects/metahistory.jpg" alt="Metahistory">
-        <span>Metahistory</span>
-      </a>
-      <a href="https://hadas496.github.io/comics-and-Reaganomics-/" class="showcase-thumb">
-        <img src="/assets/images/projects/asylum.jpg" alt="Arkham Asylum">
-        <span>Arkham Asylum</span>
-      </a>
-      <a href="https://jeseyfried.github.io/medieval-marriages/" class="showcase-thumb">
-        <img src="/assets/images/projects/medieval-marriages.jpg" alt="Medieval Marriages">
-        <span>Medieval Marriages</span>
-      </a>
-    </div>
-    <p class="showcase-link"><a href="/public-scholarship/gallery">See more public projects →</a></p>
-  </div>
-</div>
-<div class="container">
-{:/nomarkdown}
-
-
 ## Come talk with us
 {: #bring-the-question-early}
 

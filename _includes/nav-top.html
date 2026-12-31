@@ -26,15 +26,6 @@
           <a class="nav-link nav-collaborate" href="{{site.baseurl}}/collaborate">Collaborate</a>
         </li>
       </ul>
-      <!-- Workshop Mode Toggle (only visible on guide pages) -->
-      {% if page.url contains '/guides/' or page.workshop_mode %}
-      <div class="navbar-workshop-toggle me-3">
-        <div class="form-check form-switch">
-          <input class="form-check-input" type="checkbox" id="workshopModeToggle" role="switch">
-          <label class="form-check-label" for="workshopModeToggle">Workshop Mode</label>
-        </div>
-      </div>
-      {% endif %}
     </div>
   </div>
 </nav>
