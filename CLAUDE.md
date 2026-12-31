@@ -55,6 +55,7 @@ Then visit http://localhost:4000
 │   └── team/            # Team photos (1200px max)
 ├── scripts/             # Utility scripts
 │   ├── README.md            # shared with Xanthan — don't edit
+│   ├── update-xanthan.sh    # copies in newer Xanthan components
 │   ├── optimize-images.sh   # shared with Xanthan — don't edit
 │   └── update-image-refs.sh # shared with Xanthan — don't edit
 ├── about/               # "About" menu: studio pages, equipment/, name-origins/
@@ -106,14 +107,27 @@ header-image: /assets/images/headers/image-name.jpg
 ```
 
 ## Components shared with Xanthan
-Xanthan is the source for shared functionality. Amaranth uses these files and doesn't change them:
+Amaranth uses Xanthan 2.0's components (`_data/xanthan.yml` says which version). Xanthan is the source: don't edit its files here. Fix or extend them in [xanthan-web](https://github.com/xanthan-web/xanthan-web.github.io), then copy the new versions in from a local copy of Xanthan:
 
-- `_includes/scrollybox/pan-zoom.html`
-- `_includes/helpers/image-path.html`
-- `assets/js/pan-zoom.js`
-- `assets/css/pan-zoom.css`
+```bash
+bash scripts/update-xanthan.sh ../xanthan
+```
 
-Fix or extend them in [xanthan-web](https://github.com/xanthan-web/xanthan-web.github.io), then copy all four over the ones here. Amaranth's colors and spacing for a tour are in `assets/css/backgrounds.css`. To plan a tour, or revise a published one, use Xanthan's [Area Finder](https://xanthan-web.github.io/docs/scrollstories/area-finder).
+The script lists every file it copies and leaves everything else alone. Look through the site locally before committing. Xanthan's [Component Library](https://xanthan-web.github.io/docs/reference/component-library) explains each component; the ones that work here are the ones in that list.
+
+**Amaranth's styles always win.** Xanthan's styles load in a lower CSS layer (`assets/css/xanthan.css`), so any rule in Amaranth's own stylesheets overrides them:
+
+| File | What it holds |
+|------|---------------|
+| `assets/css/amaranth-unm.css` | The palette, text, header, menus, footer, and everything particular to Amaranth |
+| `assets/css/scrollstories.css` | Plates, and the paper text boxes that pass over pictures |
+| `assets/css/xanthan-amaranth.css` | Amaranth's colors and fonts for Xanthan's components |
+
+Pan-and-zoom's stylesheet is the one exception. It loads outside the layer, because it adjusts the text boxes.
+
+**Amaranth's own includes** are the ones directly in `_includes/`, plus `scrollybox/plate.html` and `scrollybox/closing-note.html`. For a picture that floats beside the text use Amaranth's `figure.html`; for a centered one, or one that links to a page, use `images/figure.html`.
+
+To plan a pan-and-zoom tour, or revise a published one, use Xanthan's [Area Finder](https://xanthan-web.github.io/docs/scrollstories/area-finder).
 
 ## Image Management
 

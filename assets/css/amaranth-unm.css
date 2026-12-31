@@ -50,7 +50,11 @@ charcoal, and for headings on anything lighter than charcoal.
 /*****************************************************
 BASE
 *****************************************************/
-* { margin: 0; padding: 0; box-sizing: border-box; }
+/* In a layer beneath Xanthan's (see xanthan.css), so that this reset doesn't take
+   the padding out of Xanthan's buttons and captions. */
+@layer amaranth-reset {
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+}
 
 html {
   --navbar-height: 52px;
@@ -152,10 +156,10 @@ LAYOUT
   padding: 0 2rem;
 }
 
-/* Prose containers (direct children of body) are narrower for readability.
+/* Prose containers (direct children of main) are narrower for readability.
    Feature blocks live inside .section-alt > .container, which is NOT a direct
-   child of body, so they stay at 60rem. */
-body > .container {
+   child of main, so they stay at 60rem. */
+main > .container {
   max-width: 52rem;
 }
 
@@ -534,17 +538,6 @@ body > .container {
   margin-top: 0;
 }
 
-main {
-  margin-top: 0;
-  padding: 0;
-  min-height: calc(100vh - 200px);
-  margin-bottom: 3rem;
-  display: flex;
-  flex-direction: column;
-}
-
-main .container { display: block; }
-
 /*****************************************************
 LINKS
 *****************************************************/
@@ -596,7 +589,8 @@ Aesthetic: specimen-sheet lightness, cherry-tinted dark
 }
 
 .navbar + *,
-.navbar ~ * {
+.navbar ~ *,
+.navbar ~ main > * {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
@@ -1510,9 +1504,9 @@ IMAGES & FIGURES
 img { margin-bottom: 0.25rem; }
 
 /* Keep embedded maps and video within the text column. */
-body > .container iframe { max-width: 100%; }
+main > .container iframe { max-width: 100%; }
 
-body > .container iframe[src*="youtube.com/embed/"]:not(.portrait-video) {
+main > .container iframe[src*="youtube.com/embed/"]:not(.portrait-video) {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
@@ -1580,21 +1574,6 @@ TABLES
 .table tbody tr:hover td { background-color: var(--surface-hover); }
 .table-bordered, .table-bordered th, .table-bordered td { border: 1px solid var(--border-color); }
 .table img { max-width: 120px; height: auto; border-radius: var(--radius-sm); }
-
-
-/*****************************************************
-CAROUSEL
-*****************************************************/
-.carousel {
-  margin: 2rem auto;
-  max-width: 70%;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-}
-
-.carousel img { height: 400px; object-fit: cover; object-position: center; }
-.carousel-control-prev, .carousel-control-next { width: 5%; }
-.carousel-indicators { margin-bottom: 1rem; }
 
 
 /*****************************************************
@@ -1935,7 +1914,7 @@ HOMEPAGE — Botanical illustration
   padding: 2rem;
 }
 
-.page-header + .container > :first-child {
+.page-header + main > .container:first-child > :first-child {
   margin-top: 0;
 }
 
@@ -2343,7 +2322,7 @@ Usage: <p class="lead">First paragraph of a page.</p>
 }
 
 @media (max-width: 768px) {
-  .page-header + .container > .lead:first-child,
+  .page-header + main > .container:first-child > .lead:first-child,
   .digital-humanities-lead {
     font-size: 1.3rem;
     line-height: 1.45;
@@ -2397,7 +2376,7 @@ SECTION OVERVIEWS
   border-top: 1px solid rgba(255, 255, 255, .15);
 }
 
-body > .container .illustrated-example h2:first-child {
+main > .container .illustrated-example h2:first-child {
   font-size: clamp(1.4rem, 2.5vw, 1.65rem);
   margin-top: 0;
 }
@@ -2868,7 +2847,6 @@ RESPONSIVE
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .card { padding: 1.25rem; }
   .card-title { font-size: 1.2rem; }
-  main { margin-top: 60px; padding: 2rem 0; }
 
   figure:not(.page-header__art) {
     width: 100% !important;
@@ -2883,8 +2861,6 @@ RESPONSIVE
     height: auto;
   }
 
-  .carousel { max-width: 95%; }
-  .carousel img { height: 250px; }
 
   .feature-block,
   .feature-block.feature-block-reverse,
@@ -2987,7 +2963,7 @@ ALERTS & CALLOUTS
 /*****************************************************
 EXPANDABLE SECTIONS
 *****************************************************/
-.xanthan-expandable {
+.expandable {
   margin: 1rem 0;
   border: 1px solid rgba(167, 168, 170, 0.28);
   border-radius: var(--radius-md);
@@ -2996,52 +2972,41 @@ EXPANDABLE SECTIONS
   overflow: hidden;
 }
 
-.xanthan-expandable__summary {
+.expandable > summary {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
   gap: 1rem;
   padding: 1rem 1.1rem;
-  cursor: pointer;
   color: var(--text-primary);
-  list-style: none;
-  transition: var(--transition);
-}
-
-.xanthan-expandable__summary::-webkit-details-marker {
-  display: none;
-}
-
-.xanthan-expandable__summary:hover {
-  background: #84333c59;
-}
-
-.xanthan-expandable__title {
   font-family: 'Space Grotesk', sans-serif;
   font-size: 1.05rem;
   font-weight: 600;
+  line-height: 1.6;
+  transition: var(--transition);
 }
 
-.xanthan-expandable__icon {
+.expandable > summary:hover {
+  background: #84333c59;
+}
+
+/* The arrow, which turns over when the panel is open */
+.expandable > summary::after {
   width: 0.7rem;
   height: 0.7rem;
-  border-right: 2px solid var(--ochre-light);
-  border-bottom: 2px solid var(--ochre-light);
+  margin: 0;
+  border-color: var(--ochre-light);
   transform: rotate(45deg);
-  transition: transform 0.2s ease;
-  flex: 0 0 auto;
 }
 
-.xanthan-expandable[open] .xanthan-expandable__icon {
+.expandable[open] > summary::after {
   transform: rotate(225deg);
 }
 
-.xanthan-expandable__content {
+.expandable-body {
   padding: 0.25rem 1.35rem 1.1rem;
   border-top: 1px solid rgba(167, 168, 170, 0.2);
 }
 
-.xanthan-expandable__content > :last-child {
+.expandable-body > :last-child {
   margin-bottom: 0;
 }
 

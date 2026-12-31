@@ -6,7 +6,8 @@
 {%- endcomment -%}
 {%- assign heading = page.header-title | default: page.title -%}
 {%- if page.header-image -%}
-  {%- capture image_url -%}{% include image-path.html image-path=page.header-image %}{%- endcapture -%}
+  {%- capture image_url -%}{% include helpers/image-path.html image-path=page.header-image %}{%- endcapture -%}
+  {%- assign image_url = image_url | strip -%}
 {%- endif -%}
 
 {% if page.url == '/' %}

@@ -12,17 +12,17 @@ This site is built on **Xanthan** (sister repo in this workspace), a reusable Je
 - **amaranth-unm.github.io/**: Production site with content about studio equipment, processes, events
 - **xanthan/**: Component library and documentation/template site that Amaranth borrows from
 
-Both sites share nearly identical `_includes/` components (figure.html, card-grid.html, scrollybox/, etc.) with minor path-handling differences.
+Amaranth copies Xanthan's components with `scripts/update-xanthan.sh` and doesn't edit them. See "Components shared with Xanthan" in `CLAUDE.md`.
 
 ### Key Architectural Patterns
 
 **1. Component Reuse via Jekyll Includes**
-- Shared components in `_includes/`: `figure.html`, `card-grid.html`, `carousel.html`, `jumbotron.html`, `juxtapose.html`, etc.
+- Shared components in `_includes/`: `images/`, `layout/`, `nav/`, `media/`, `maps/`, `scrollstory/`; Amaranth's own, such as `figure.html` and `card-grid.html`, are at the top level
 - Scrolly-telling components in `_includes/scrollybox/`: `bg.html`, `bg-sticky.html`, `bg-switch.html`, `bg-multi-long.html`
 - Each include accepts parameters passed from page frontmatter or inline
 
 **2. Image Path Resolution**
-- `_includes/image-path.html` centralizes path logic
+- `_includes/helpers/image-path.html` centralizes path logic
 - Amaranth: Simple baseurl prepending for absolute paths (`/assets/images/...`)
 - Xanthan: More complex logic handling external URLs, relative paths, and page-specific directories
 - Relative image paths resolve from `page.dir` unless overridden with `page-dir` parameter
@@ -136,7 +136,7 @@ date: YYYY-MM-DD  # used for sorting/changelog
 ### CSS Customization
 - Base styles: `assets/css/main.css` (or equivalent)
 - Scrollstory-specific: `assets/css/scrollstory.css` (Xanthan)
-- Background effects: `assets/css/backgrounds.css`
+- Background effects: `assets/css/scrollstories.css`
 
 ### Data-Driven Content
 - Events: `_data/events.yml` → rendered on `/events` page
@@ -174,7 +174,7 @@ Edit `_data/top-nav.yml`:
 - `_config.yml`: Site title, baseurl, repository settings
 - `_layouts/base.html`: Primary page template
 - `_includes/nav-top.html`: Bootstrap navbar rendering
-- `_includes/image-path.html`: Image URL resolution logic
+- `_includes/helpers/image-path.html`: Image URL resolution logic
 - `Gemfile`: Always use `gem 'github-pages'` for GitHub Pages compatibility
 
 ## Debugging Tips

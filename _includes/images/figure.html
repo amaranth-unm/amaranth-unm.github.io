@@ -1,0 +1,40 @@
+{% comment %}
+  Standalone Image — a single centered image with caption
+  Parameters:
+    - image-path:  path to image (required)
+    - image-width: CSS width of the image (default: 40%)
+    - caption:     caption below the image (optional; markdown supported)
+    - alt-text:    accessibility description (optional; falls back to caption)
+    - link:        where a click on the picture goes, a page of the site or a
+                   web address (default: the picture at full size)
+  For an image beside text, use images/figure-wrap.html instead.
+{% endcomment %}
+
+{% capture img_url %}
+{% include helpers/image-path.html image-path=include.image-path %}
+{% endcapture %}
+
+{% assign img_url = img_url | strip %}
+{%- comment -%}With no alt-text the caption stands in, as plain words: no links, no quotation marks that would end the attribute early{%- endcomment -%}
+{% assign caption_words = include.caption | markdownify | strip_html | strip %}
+
+{% assign img_href = img_url %}
+{% if include.link and include.link != '' %}{% capture img_href %}{% include helpers/link-path.html link=include.link %}{% endcapture %}{% endif %}
+
+{% if img_url != '' %}
+  <figure class="center" style="width: {{ include.image-width | default: '40%' }}">
+
+    <a class="image" href="{{ img_href | strip }}"><img src="{{ img_url }}" alt="{{ include.alt-text | default: caption_words | escape_once }}" width="100%"></a>
+
+    {% if include.caption %}
+      <figcaption>
+        {{ include.caption | markdownify }}
+      </figcaption>
+    {% endif %}
+
+  </figure>
+{% else %}
+  <div class="xanthan-warning">
+    image-path missing &mdash; check the image-path parameter in this figure include
+  </div>
+{% endif %}

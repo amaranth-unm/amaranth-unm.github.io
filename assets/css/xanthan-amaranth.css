@@ -1,0 +1,125 @@
+/*****************************************************
+XANTHAN IN AMARANTH'S COLORS
+
+Xanthan's components read their colors and fonts from settings such as
+--bg-card. This file gives those settings Amaranth's values, so a component
+dropped into a page already looks like the rest of the site. To restyle one
+component, add a rule at the end.
+
+Loaded after xanthan.css and before amaranth-unm.css, where the palette is.
+*****************************************************/
+:root {
+  /* Surfaces */
+  --bg-page: var(--charcoal);
+  --bg-card: var(--surface);
+  --bg-accent: #22252a;
+  --bg-code: var(--surface);
+  --bg-code-block: #1c1d21;
+  --bg-section-alt: #22252a;
+  --bg-section-alt-flat: #22252a;
+  --bg-feature-band: #1c1d21;
+  --bg-page-header: #18191b;
+  --bg-scrim: #18191b;
+  --bg-tile: #1c1d21;
+  --bg-field: var(--paper);
+
+  /* Text */
+  --text-body: var(--paper);
+  --text-on-dark: var(--paper);
+  --text-lede: var(--paper);
+  --text-kicker: var(--ochre-light);
+  --text-h1: var(--paper);
+  --text-h2: var(--amaranth);
+  --text-h3: var(--amaranth);
+  --text-h4: var(--ochre-light);
+  --text-h5: var(--text-secondary);
+  --card-text-color: var(--text-secondary);
+
+  /* Links, buttons, lines */
+  --accent-primary: var(--ochre-light);
+  --accent-primary-dark: var(--ochre-light);
+  --accent-border: var(--madder);
+  --interactive-hover: var(--paper);
+  --interactive-hover-bg: var(--madder-hover);
+  --button-bg: var(--madder);
+  --tag-bg: var(--madder);
+  --border-light: #f1e9d826;
+  --border-medium: #f1e9d84d;
+  --border-on-dark: #f1e9d84d;
+
+  /* A note to whoever is editing the page */
+  --warning: var(--ochre-light);
+  --warning-bg: #1c1d21;
+
+  /* The widest a landing-page band goes (Xanthan keeps this in home.css) */
+  --home-measure: 64rem;
+
+  /* Fonts */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+/* Xanthan's text column is a grid, where a wide component claims the full
+   width. Amaranth's is a plain block, so these step out of it by themselves. */
+.container > :is(.jumbotron, .story-sequence, .slides, .story-map-intro, .gallery-grid--bleed) {
+  width: 100vw;
+  max-width: none;
+  margin-inline: calc(50% - 50vw);
+}
+
+/* The menu stays at the top of the window. */
+.slides { --slides-top: var(--navbar-height); }
+
+.xanthan-warning {
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  border: 2px dashed var(--warning);
+  border-radius: var(--radius-sm);
+  background: var(--warning-bg);
+  font: 0.85rem/1.5 var(--font-mono);
+}
+
+/* A wide table scrolls in its own box (assets/js/tables.js). */
+.table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 2px solid var(--unm-high-noon); }
+.table-scroll-hint { margin-bottom: 0.5rem; font-size: 0.875rem; color: var(--text-muted); }
+
+/* On a phone, four columns or more are kept readable, and the table scrolls. */
+@media (max-width: 768px) {
+  .table-scroll > table:has(tr > :nth-child(4)) { min-width: 36rem; }
+}
+
+/* The first thing the Tab key reaches: past the menus, to the page. */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 2000;
+  padding: 0.6rem 1rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+.skip-link:focus { top: 0.5rem; }
+
+/* Carousel (images/carousel.html) */
+.xanthan-carousel { margin: 2rem auto; }
+.xanthan-carousel-slide figcaption { color: var(--text-secondary); }
+
+/* Amaranth's figures float and its cards are Bootstrap's. Both share class names
+   with Xanthan's, so what theirs leaves unsaid is said here. */
+.left, .right, .center { justify-self: auto; }
+figcaption { clear: none; }
+.card-horizontal { opacity: 1; }
+
+/* Amaranth's plain headings, paragraphs and lists have their own spacing. Inside
+   these components, Xanthan's closer spacing fits better. */
+.person-name { margin: 0; font-size: 1.25rem; }
+.person-role { margin: 0.2rem 0 0; }
+.person-contact { margin: 0.5rem 0 0; padding: 0; }
+.card.v-card .card-body { height: auto; justify-content: flex-start; }
+.v-card h3, .card-stack h3 { margin-top: 0; }
+
+/* Titles over a picture */
+.gallery-grid :is(h2, h3, h4, h5, h6) { margin: 0; color: var(--paper); font-size: 1.05rem; }

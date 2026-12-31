@@ -1,23 +1,59 @@
+{% comment %}
+  Peekaboo Background — a picture that holds still while the page slides over it
+
+  Parameters:
+    - image-path:          path to the picture (required)
+    - height:              how tall the opening is, as a CSS length such as 80vh
+                           (default: 100vh, or with box-content, as tall as the
+                           text and its spacing)
+    - background-position: which part of the picture to keep in view
+                           (default: center)
+    - box-content:         text that scrolls past the picture (optional; markdown
+                           supported)
+    - box-align:           left | center | right (default: center)
+    - above-box-space:     empty space before the text box, as a CSS length (optional)
+    - below-box-space:     empty space after it, as a CSS length (optional)
+    - title:               a page title printed on the picture (optional). It is
+                           an h1, so use it once, at the top of a page
+    - text:                a subtitle under the title (optional)
+{% endcomment %}
+
+{% capture image-path %}
+{% include helpers/image-path.html image-path=include.image-path %}
+{% endcapture %}
+
+{% assign image-path = image-path | strip %}
+{% if image-path == '' %}<div class="xanthan-warning">bg include needs an image-path.</div>{% endif %}
+
+
 {::nomarkdown}
 </div>
+{:/nomarkdown}
 
-<div class="bg-image" style="background-image: url('{% include image-path.html image-path=include.image-path %}'); height: {{ include.height }}vh">
-  {% if include.title %}<h2 class="scrolly-title">{{ include.title }}</h2>{% endif %}
-  {% if include.text %}<h3 class="scrolly-subtitle">{{ include.text }}</h3>{% endif %}
+<div class="bg-image" style="background-image: url('{{ image-path }}'); {% if include.height %}height: {{ include.height }}{% elsif include.box-content %}height: auto{% else %}height: 100vh{% endif %}{% if include.background-position %}; background-position: {{ include.background-position }}{% endif %}">
+  {% if include.title %}<h1 id="page-title">{{ include.title }}</h1>{% endif %}
+  {% if include.text %}<h2 id="page-subtitle">{{ include.text }}</h2>{% endif %}
 
   {% if include.box-content %}
 
-    <div style="height: {{ include.pre-box-space }}vh">
+    <div style="height: {{ include.above-box-space }}">
       &nbsp;
     </div>
 
-    <div class="bg-text-box">
-      <p>{{ include.box-content }}</p>
+    {% assign box_align = include.box-align | default: 'center' %}
+    <div class="bg-text-box{% if box_align != 'center' %} bg-text-box--{{ box_align }}{% endif %}">
+      {{ include.box-content | strip | markdownify }}
+    </div>
+
+    <div style="height: {{ include.below-box-space }}">
+      &nbsp;
     </div>
 
   {% endif %}
 
+
 </div>
 
+{::nomarkdown}
 <div class="container">
 {:/nomarkdown}

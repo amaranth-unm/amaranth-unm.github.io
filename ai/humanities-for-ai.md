@@ -132,7 +132,7 @@ I keep coming back to those three lines under the dolphin. We know who collected
 
 <p class="section-link-bar"><a href="/ai/humanities-research">Work with us on AI research →</a></p>
 
-{% include expandable/open.html title="Bibliography" %}
+{% include layout/expandable.html title="Bibliography" %}
 
 - Bastani, Hamsa, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, and Rei Mariman. "Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics." *Proceedings of the National Academy of Sciences* 122, no. 26 (2025). <https://doi.org/10.1073/pnas.2422633122>.
 - "Chicago Sun-Times Admits Summer Book Guide Included Fake AI-Generated Titles." *NBC News*, May 20, 2025. <https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325>.
@@ -152,9 +152,9 @@ I keep coming back to those three lines under the dolphin. We know who collected
 - Weatherby, Leif. *Language Machines: Cultural AI and the End of Remainder Humanism*. Minneapolis: University of Minnesota Press, 2025.
 {: .bibliography}
 
-{% include expandable/close.html %}
+{% include layout/expandable-end.html %}
 
-{% include expandable/open.html title="Image credits" %}
+{% include layout/expandable.html title="Image credits" %}
 
 - **Header:** Aldus's printer's mark from Dante, *Le terze rime* (Venice: Aldus, 1502). Biblioteca nazionale centrale di Firenze, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alighieri_-_Le_terze_rime,_Aldo,_1502_(page_496_crop).jpg). Public domain.
 - **Print shop:** Jan van der Straet (Stradanus), *Impressio Librorum*, plate 4 of the *Nova Reperta* series, engraved in Antwerp after designs from the late 1580s. Public domain. The file in this repository does not record which impression it was scanned from.
@@ -164,7 +164,7 @@ I keep coming back to those three lines under the dolphin. We know who collected
 - **Aldine Virgil:** Virgil, *Opera* (Venice: Aldus, 1501). British Library, C.19.f.7, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Page_from_the_edition_of_Virgil_printed_by_Aldus_Manutius_in_1501.jpg). CC0.
 {: .bibliography}
 
-{% include expandable/close.html %}
+{% include layout/expandable-end.html %}
 
 
 [^geanakoplos]: Deno J. Geanakoplos, "Erasmus and the Aldine Academy of Venice: A Neglected Chapter in the Transmission of Graeco-Byzantine Learning to the West," *Greek, Roman and Byzantine Studies* 3, no. 2 (1960): 107–34.

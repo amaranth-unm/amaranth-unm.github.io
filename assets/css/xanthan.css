@@ -1,0 +1,31 @@
+/*****************************************************
+XANTHAN — the shared component styles
+
+Everything here goes into a layer named "xanthan". A rule outside a layer always
+beats a rule inside one, however specific, so anything Amaranth's own
+stylesheets say wins without !important.
+
+Copied by scripts/update-xanthan.sh; don't edit the files it lists. Amaranth's
+colors and fonts for these components are in xanthan-amaranth.css. Xanthan's
+page-wide styles (base, typography, nav, header, footer) are left out on purpose.
+*****************************************************/
+@layer amaranth-reset, xanthan;
+
+@import url("xanthan-tokens.css") layer(xanthan);
+@import url("feature-grid.css") layer(xanthan);
+@import url("jumbotron.css") layer(xanthan);
+@import url("images.css") layer(xanthan);
+@import url("media.css") layer(xanthan);
+@import url("buttons.css") layer(xanthan);
+@import url("cards.css") layer(xanthan);
+@import url("tags.css") layer(xanthan);
+@import url("gallery.css") layer(xanthan);
+@import url("collection.css") layer(xanthan);
+@import url("people.css") layer(xanthan);
+@import url("expandable.css") layer(xanthan);
+@import url("toc.css") layer(xanthan);
+@import url("story-sequence.css") layer(xanthan);
+@import url("backgrounds.css") layer(xanthan);
+@import url("slides.css") layer(xanthan);
+@import url("story-map.css") layer(xanthan);
+@import url("map.css") layer(xanthan);

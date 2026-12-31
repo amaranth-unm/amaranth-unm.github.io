@@ -1,0 +1,259 @@
+/*****************************************************
+SCROLLSTORIES — Amaranth's plates, and its colors for Xanthan's scrolling pictures
+(xanthan.css, loaded before this file)
+*****************************************************/
+
+.bg-image {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 250vh;
+  position: relative;
+}
+
+/* Scrolling text box over background image */
+.bg-text-box {
+  width: 40%;
+  max-width: 650px;
+  margin: 0 auto;
+  margin-bottom: 85vh;
+  padding: 3rem 2.5rem;
+  background: #f1e9d8f2;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  border: 1px solid #f1e9d84d;
+  border-left: 4px solid var(--madder);
+  position: relative;
+  z-index: 1;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+
+.bg-text-box h1,
+.bg-text-box h2,
+.bg-text-box h3,
+.bg-text-box h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-bottom: 1rem;
+  text-shadow: none;
+}
+
+.bg-text-box h1 { font-size: 1.8rem; }
+.bg-text-box h2 { font-size: 1.5rem; }
+.bg-text-box h3 { font-size: 1.3rem; }
+.bg-text-box h4 { font-size: 1.1rem; }
+
+.bg-text-box p {
+  margin-bottom: 1.5rem;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.bg-text-box strong,
+.bg-text-box b {
+  color: var(--madder);
+  font-weight: 600;
+}
+
+.bg-text-box a {
+  color: var(--madder);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid #84333c59;
+  transition: all 0.2s ease;
+}
+
+.bg-text-box a:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+
+/* The long background leaves a screen of picture after its text (bg-multi-long-end.html),
+   so its box needs no space of its own. */
+.bg-multi-container > .bg-text-box { margin-bottom: 0; }
+
+/* box-align: left | right in the includes */
+.bg-text-box--left { margin-left: 5%; }
+.bg-text-box--right { margin-right: 5%; }
+
+/* Every box that passes over a picture is paper with ink, like .bg-text-box. */
+:is(.sticky-bg-content, .slides__card, .story-sequence-card, .story-map-panel) {
+  background: #f1e9d8f2;
+  border-left: 4px solid var(--madder);
+  color: var(--ink);
+}
+:is(.sticky-bg-content, .slides__card, .story-sequence-card, .story-map-panel) :is(p, li, h1, h2, h3, h4, h5) { color: var(--ink); }
+:is(.sticky-bg-content, .slides__card, .story-sequence-card, .story-map-panel) :is(a, strong, b) { color: var(--madder); }
+:is(.slides__card, .story-sequence-card) :is(h1, h2, h3, h4, h5) { margin-top: 0; }
+
+/* ScrollStory plates use the same text boxes as the full-screen backgrounds. */
+.scrollstory-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.45rem;
+  font-size: 1.1rem;
+  margin-block: 1.5rem;
+}
+
+.scrollstory-chapters a { text-decoration: underline; text-underline-offset: .2em; }
+
+.container:has(.scrollstory-plate) :is(figure.right, figure.center) figcaption,
+.container:has(.scrollstory-plate) :is(figure.right, figure.center) figcaption a,
+.container:has(.scrollstory-plate) .pull-quote cite {
+  color: var(--text-secondary);
+}
+
+.scrollstory-plate {
+  clear: both;
+  width: 100vw;
+  margin: clamp(2rem, 5vw, 4rem) calc(50% - 50vw);
+  background: #18191b;
+}
+
+.scrollstory-plate figure {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+}
+
+.scrollstory-plate img {
+  grid-area: 1 / 1;
+  align-self: start;
+  position: sticky;
+  top: var(--navbar-height);
+  display: block;
+  width: 100%;
+  height: calc(100svh - var(--navbar-height));
+  object-fit: cover;
+  margin: 0;
+}
+
+/* A whole page, map or manuscript on the left, with its box scrolling up beside it.
+   The pair is centred. The picture stays put until the box has nearly reached the top. */
+.scrollstory-plate--document figure {
+  grid-template-columns: auto minmax(0, 26rem);
+  justify-content: center;
+  column-gap: clamp(1.25rem, 3vw, 3rem);
+  padding-inline: 3vw;
+}
+
+.scrollstory-plate--document img {
+  width: auto;
+  max-width: 56vw;
+  object-fit: contain;
+  padding-block: clamp(.75rem, 2vh, 1.5rem);
+}
+
+.scrollstory-plate figcaption {
+  grid-area: 1 / 1;
+  align-self: start;
+  justify-self: end;
+  width: min(26rem, 48%);
+  margin: 60svh 6vw 36svh 0;
+  padding: 1.5rem 1.75rem;
+  background: #f1e9d8f7;
+  letter-spacing: normal;
+  font-style: normal;
+}
+
+.scrollstory-plate figcaption strong {
+  display: block;
+  font: 700 .85rem/1.4 'Space Grotesk', sans-serif;
+  letter-spacing: .04em;
+  color: var(--madder);
+}
+
+.scrollstory-plate figcaption p { margin: .5em 0; line-height: 1.55; }
+.scrollstory-plate figcaption a { color: var(--madder); font-size: .9rem; }
+
+.scrollstory-plate--document figcaption {
+  grid-area: 1 / 2;
+  justify-self: stretch;
+  width: auto;
+  margin: 60svh 0;
+}
+
+/* Each map stays in the same window as its caption passes. The edge between
+   figures reveals the next map without a scroll listener or a timed switch. */
+.scrollstory-pair .scrollstory-plate:first-child { margin-bottom: 0; }
+.scrollstory-pair .scrollstory-plate:last-child { margin-top: 0; }
+
+@media screen and (min-width: 769px) and (min-height: 540px) and (prefers-reduced-motion: no-preference) {
+  .scrollstory-pair figure { clip-path: inset(0); }
+  .scrollstory-pair img { position: fixed; left: 0; }
+  .scrollstory-pair figcaption { margin-block: 70svh 45svh; }
+}
+
+@media (max-width: 768px), (max-height: 539px), (prefers-reduced-motion: reduce), print {
+  .scrollstory-plate figure { display: block; margin: 0 !important; padding: 0; }
+
+  .scrollstory-plate img {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 60svh;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .scrollstory-plate figcaption.bg-text-box {
+    width: auto !important;
+    max-width: none;
+    margin: 0;
+    padding: 1.25rem max(1rem, calc(50vw - 24rem));
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.scrollstory-plate) { scroll-behavior: auto; }
+}
+
+
+/* Pan-and-zoom tours are Xanthan's (pan-zoom.css).
+   These are only Amaranth's colors, and how a tour fits this site's pages. */
+.pan-zoom {
+  --pan-zoom-top: var(--navbar-height);
+  --bg-page-header: #18191b;
+  --border-on-dark: #f1e9d84d;
+  --text-kicker: var(--madder);
+  --font-heading: 'Space Grotesk', sans-serif;
+  --spacing-sm: 1rem;
+  clear: both;
+  width: 100vw;
+  margin: clamp(2rem, 5vw, 4rem) calc(50% - 50vw);
+}
+.pan-zoom .bg-text-box { padding: 1.5rem 1.75rem; background: #f1e9d8f7; letter-spacing: normal; }
+@media (min-width: 769px) { .pan-zoom .bg-text-box p { line-height: 1.6; } }
+.pan-zoom .bg-text-box .pan-zoom__label { letter-spacing: .04em; }
+
+/*****************************************************
+MOBILE — Scrollybox responsive overrides
+*****************************************************/
+@media (max-width: 768px) {
+
+  .scrollstory-chapters {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: .6rem .5rem;
+    font-size: clamp(.92rem, 4.5vw, 1.1rem);
+  }
+
+  /* Widen text boxes and reduce font — the scroll behavior works as-is. */
+  .bg-text-box {
+    width: 90% !important;
+    font-size: 0.95rem;
+    padding: 1.5rem 1.25rem;
+    margin-bottom: 100vh;
+  }
+
+}

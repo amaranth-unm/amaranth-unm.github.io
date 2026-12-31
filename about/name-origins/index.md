@@ -111,11 +111,11 @@ What the Spanish clergy did prohibit was the offering. Shaping amaranth into god
 
 Amaranth didn’t vanish right away. In a colonial survey of 1577 to 1580, it was still a staple in central Mexico. The decline came afterward, and it had many causes. Epidemics killed much of the population, fields were abandoned, and the knowledge of how to work them was lost. Wheat and barley took up land. By the 1890s, a government survey of Mexican agriculture didn’t record a single village growing it.
 
-<!-- this is an unclosed div that needs to be closed with bg-multi-long-close-->
+<!-- this is an unclosed div that needs to be closed with bg-multi-long-end-->
 {% include scrollybox/bg-multi-long.html
   bg-id="bg1"
   image-path="images/amaranth-field-temoac.jpg"
-  pre-box-space="60"
+  above-box-space="60vh"
 %}
 
 ### Survival in Small Plots
@@ -132,7 +132,7 @@ A dramatic ban makes a better story than a slow decline, but the slow decline ma
 A ban on a ritual isn’t a ban on a plant, but it can change what the plant means. Preservation is never only technical; it is cultural, political, and often a matter of small, repeated acts.
 </div>
 
-{% include scrollybox/bg-multi-long-close.html %}
+{% include scrollybox/bg-multi-long-end.html %}
 
 
 ## A Modern Revival
@@ -178,9 +178,9 @@ Survival can look like resilience in one context and resistance in another. Mean
 ## The Contradictions Humanists Explore
 
 {% include scrollybox/bg.html
-  height="220"
+  height="220vh"
   image-path="images/amaranth-varieties-collage.jpg"
-  pre-box-space="100"
+  above-box-space="100vh"
   box-content="With over sixty species, amaranth ranges from sacred grain to superfood to agricultural pest---embodying the contradictions that make humanities inquiry essential."
 %}
 
@@ -241,7 +241,7 @@ Come by our studio in Mesa Vista Hall. Let's grow something together.
 
 ## References
 
-{% include expandable/open.html title="Image Credits" %}
+{% include layout/expandable.html title="Image Credits" %}
 
 * **Globe amaranth flowers:** [*Gomphrena globosa* 2](https://commons.wikimedia.org/wiki/File:Gomphrena_globosa_2.jpg) by Vinayaraj, 2012. Licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 * **Header and Parkinson amaranthus page:** John Parkinson, *Paradisi in Sole Paradisus Terrestris* (London, 1629), page 373, “Flower gentle.” From a hand-colored copy of the first edition at the Getty Research Institute, [digitized at the Internet Archive](https://archive.org/details/gri_33125012606931/page/373/mode/1up); public domain. For the text, Project Gutenberg has a [transcription of the 1904 Methuen reprint](https://www.gutenberg.org/cache/epub/69425/pg69425-images.html).
@@ -256,10 +256,10 @@ Come by our studio in Mesa Vista Hall. Let's grow something together.
 * **Hopi Red Dye amaranth:** [Amaranthus cruentus 'Hopi Red Dye' kz01](https://commons.wikimedia.org/wiki/File:Amaranthus_cruentus_%27Hopi_Red_Dye%27_kz01.jpg) by Krzysztof Ziarnek (Kenraiz), PAN Botanical Garden, Warsaw, 2021. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped and resized.
 * **Alegría candy:** [Alegrias03.JPG](https://commons.wikimedia.org/wiki/File:Alegrias03.JPG) by [AlejandroLinaresGarcia](https://commons.wikimedia.org/wiki/User:AlejandroLinaresGarcia). Licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
-{% include expandable/close.html %}
+{% include layout/expandable-end.html %}
 
 
-{% include expandable/open.html title="Sources and Further Reading" %}
+{% include layout/expandable.html title="Sources and Further Reading" %}
 
 - Beilin, Kata. [“The World According to Amaranth: Interspecies Memory in Tehuacán Valley.”](https://conservancy.umn.edu/server/api/core/bitstreams/ef512485-b598-4995-b2dc-12ff2ac9201a/content) *Hispanic Issues On Line* 24, 2019. Notes that Daniel Early found no law against planting amaranth.
 - Gaines, Todd A., et al. [“Gene amplification confers glyphosate resistance in *Amaranthus palmeri*.”](https://doi.org/10.1073/pnas.0906649107) *PNAS*, 2010.
@@ -275,4 +275,4 @@ Come by our studio in Mesa Vista Hall. Let's grow something together.
 - [Genetic Literacy Project: Palmer Amaranth Superweed](https://geneticliteracyproject.org/2020/02/28/how-the-pigweed-palmer-amaranth-became-a-super-weed-and-what-it-tells-us-about-preventing-herbicide-resistance/)
 - [United Nations University: Rethinking a Weed](https://ourworld.unu.edu/en/rethinking-a-weed-the-truth-about-amaranth)
 
-{% include expandable/close.html %}
+{% include layout/expandable-end.html %}

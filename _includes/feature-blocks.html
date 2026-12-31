@@ -26,7 +26,8 @@
 
     {% for feature in items %}
     {% assign block_path = feature.image | default: feature.thumbnail %}
-    {% capture block_image %}{% include image-path.html image-path=block_path %}{% endcapture %}
+    {% capture block_image %}{% include helpers/image-path.html image-path=block_path %}{% endcapture %}
+    {% assign block_image = block_image | strip %}
     {% assign block_text = feature.text | default: feature.description %}
     {% assign is_external = false %}
     {% if feature.link contains 'http' %}{% assign is_external = true %}{% endif %}

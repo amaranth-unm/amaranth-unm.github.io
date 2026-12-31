@@ -31,14 +31,9 @@
       buttonTemplate: '<button aria-label="Footnote <%= number %>" class="littlefoot__button"><%= number %></button>'
     });
   </script>
-  <script type="text/javascript">
-  const myCarouselElement = document.querySelector('#carouselExample')
 
-  if (myCarouselElement) {
-    new bootstrap.Carousel(myCarouselElement, {
-      interval: 20000,
-      touch: false
-    })
-  }
-</script>
+  <!-- Splide: only on pages with a carousel (images/carousel.html) -->
+  {% if content contains 'xanthan-carousel' %}<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/js/splide.min.js"></script>{% endif %}
 
+  <!-- Wide tables scroll in their own box -->
+  <script src="{{ '/assets/js/tables.js' | relative_url }}"></script>

@@ -55,9 +55,18 @@ images/multi-color-mid-print.jpg,
 images/multicolor-sw-nwmex.jpg" | split: ','
 %}
 
-{% include carousel.html
+{% assign image_descriptions =
+"The Touch Terrain website, with a red box drawn over a map of the Southwest and northern Mexico, and the vertical exaggeration set to 50|
+Touch Terrain's gray preview of the model, with Baja California along its left side|
+The model partly printed: blue filament for the Gulf of California, brown for low land, and open gridwork where the mountains will go|
+The finished print in four colors: blue water, brown lowlands, orange higher ground, and white mountains" | split: '|'
+%}
+
+{% include images/carousel.html
 images = images
-id = "carouselExample"
+alt-texts = image_descriptions
+width = "min(100%, 42rem)"
+height = "400px"
 %}
 
 

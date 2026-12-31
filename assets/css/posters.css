@@ -1,7 +1,7 @@
 /* Give posters the width of a wall while keeping the prose at reading width. */
-body > .container:has(.poster-essay) { max-width: 74rem; }
+main > .container:has(.poster-essay) { max-width: 74rem; }
 .poster-essay, .poster-essay * { min-width: 0; }
-body > .container:has(.poster-essay) > :is(p, h2) {
+main > .container:has(.poster-essay) > :is(p, h2) {
   max-width: 48rem;
   margin-inline: auto;
 }

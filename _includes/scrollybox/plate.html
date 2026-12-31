@@ -13,7 +13,7 @@
 
   On phones the picture sits above its text and nothing is pinned.
 {% endcomment %}
-{% capture plate_url %}{% include image-path.html image-path=include.image-path %}{% endcapture %}
+{% capture plate_url %}{% include helpers/image-path.html image-path=include.image-path %}{% endcapture %}
 <div class="scrollstory-plate{% if include.document %} scrollstory-plate--document{% endif %}">
   <figure>
     <img src="{{ plate_url | strip }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async">

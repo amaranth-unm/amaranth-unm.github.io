@@ -189,13 +189,13 @@ Maybe you left that mapping workshop with a good question. We’d be happy to si
 [Email Amaranth](mailto:amaranth@unm.edu?subject=Trying%20a%20digital%20humanities%20method) · [Explore five DH methods](/digital-humanities/#selected-work) · [DH + AI](/ai/humanities-research)
 </div>
 
-{% include expandable/open.html title="More examples and further reading" %}
+{% include layout/expandable.html title="More examples and further reading" %}
 
 - [Why Digital Humanities?](/digital-humanities/) looks at how digital methods can bring more people into a research project.
 - [From a Census Scan to an Interactive Dashboard](/ai-workbench/research/census-dashboard.html#dashboard) shows why three blank cells in a New Mexico census table matter for a chart. Compare it with the [original report, p. 158](https://usa.ipums.org/usa/resources/voliii/pubdocs/1910/Vol3/36894832v3ch2.pdf).
 - [The history of *The Valley of the Shadow*](https://valley.newamericanhistory.org/about/history-project) follows the project through the years of work it took to keep the archive usable.
 
-{% include expandable/close.html %}
+{% include layout/expandable-end.html %}
 
 [^busa]: Roberto Busa, [“The Annals of Humanities Computing: The Index Thomisticus”](https://www.alice.id.tue.nl/references/busa-1980.pdf), *Computers and the Humanities* 14 (1980), pp. 83–90.
 [^operators]: Melissa Terras and Julianne Nyhan, [“Father Busa’s Female Punch Card Operatives”](https://dhdebates.gc.cuny.edu/read/untitled/section/1e57217b-f262-4f25-806b-4fcf1548beb5), *Debates in the Digital Humanities* (2016).

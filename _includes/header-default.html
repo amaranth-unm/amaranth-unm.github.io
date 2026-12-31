@@ -84,9 +84,15 @@
   <!-- littlefoot CSS: footnotes as popups (same library as Xanthan; styled in amaranth-unm.css) -->
   <link rel="stylesheet" href="https://unpkg.com/littlefoot@4.1.4/dist/littlefoot.css">
 
-  <!-- default CSS-->
+  <!-- Splide CSS: only on pages with a carousel -->
+  {% if content contains 'xanthan-carousel' %}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4/dist/css/splide.min.css">{% endif %}
+
+  <!-- Xanthan's components load first, in a layer that Amaranth's own styles always override -->
+  <link href="{{site.baseurl}}/assets/css/xanthan.css" rel="stylesheet">
+  <!-- Pan-and-zoom tours restyle the ScrollStory text box, so their file stays out of the layer -->
   <link href="{{site.baseurl}}/assets/css/pan-zoom.css" rel="stylesheet">
-  <link href="{{site.baseurl}}/assets/css/backgrounds.css" rel="stylesheet">
+  <link href="{{site.baseurl}}/assets/css/xanthan-amaranth.css" rel="stylesheet">
+  <link href="{{site.baseurl}}/assets/css/scrollstories.css" rel="stylesheet">
   <link href="{{site.baseurl}}/assets/css/amaranth-unm.css" rel="stylesheet">
   
   <!-- if the YAML has a css parameter, load the file specified -->

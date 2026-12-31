@@ -1,0 +1,227 @@
+/* Xanthan's settings, copied from the :root block of its base.css by
+   scripts/update-xanthan.sh. Don't edit this file: Amaranth's own values are in
+   xanthan-amaranth.css. */
+  :root {
+  /* ===== NAMED COLORS - Friendly Modern Palette ===== */
+  /* Sage/green family (lightest to darkest) */
+  --sage-pale: #b2cdbc;    /* Lightest sage tint */
+  --sage: #6b8e7f;         /* Primary sage green */
+  --sage-deep: #3d4e42;    /* Deep sage */
+  --sage-dark: #2d3e35;    /* Darkest sage, almost black */
+
+  /* Warm neutrals */
+  --warm-white: #f5f3f0;   /* Warm off-white */
+  --warm-light: #e8e4df;   /* Light warm tone for cards */
+  --golden-wash: color-mix(in srgb, var(--golden-clay) 18%, var(--bg-page));  /* Clay-tinted wash for special sections */
+
+  /* Syntax highlighting tints — legible on a dark code block */
+  --syntax-sand: #dcc89c;
+  --syntax-mint: #a9caa1;
+  --syntax-sky: #9ec0d6;
+  --syntax-coral: #dfa084;
+  --syntax-quiet: #93a89a;
+
+  /* Accent colors */
+  --golden-clay: #b8956a;  /* Warm clay */
+  --golden-clay-dark: #8b6f47;  /* Darker warm clay for headings */
+  --amber: #f59e0b;        /* Bright amber */
+  --trail-red: #8c2f10;    /* Route lines over pale map scans, where clay and sage both vanish */
+  --river-blue: #3f6c88;
+  --info: var(--river-blue); /* Information stays distinct from green success notes. */
+
+  /* ===== SEMANTIC COLOR SYSTEM ===== */
+  /* Backgrounds */
+  --bg-page: var(--warm-white);
+  --bg-card: var(--warm-light);
+  --bg-accent: var(--golden-wash);
+  --bg-code: var(--sage-pale);
+
+  /* Fenced code blocks are dark; inline code stays light inside prose */
+  --bg-code-block: var(--sage-dark);
+  --text-code-block: var(--warm-white);
+  --code-key: var(--syntax-sand);
+  --code-string: var(--syntax-mint);
+  --code-name: var(--syntax-sky);
+  --code-literal: var(--syntax-coral);
+  --code-quiet: var(--syntax-quiet);
+  --bg-nav: var(--sage-deep);
+  --bg-section-alt: var(--bg-card);
+  /* A flat stand-in for the alt band, for components that need a colour rather
+     than a background — a gradient cannot be a colour stop inside another
+     gradient. Themes whose alt band is a gradient must override this with a
+     representative solid. */
+  --bg-section-alt-flat: var(--bg-card);
+  --border-section-alt: color-mix(in srgb, var(--accent-primary) 16%, transparent);
+  --shadow-section-alt: inset 0 1px 0 var(--border-section-alt), inset 0 -1px 0 var(--border-section-alt);
+  --text-section-alt-heading: var(--text-h2);
+  --text-section-cool-heading: var(--text-h2);
+  --bg-section-cool: color-mix(in srgb, var(--accent-primary) 10%, var(--bg-page));
+  --border-section-cool: color-mix(in srgb, var(--accent-primary) 20%, transparent);
+  --shadow-section-cool: inset 0 1px 0 var(--border-section-cool), inset 0 -1px 0 var(--border-section-cool);
+  --bg-section-warm: var(--bg-accent);
+  --text-section-warm: var(--text-body);
+  --text-section-warm-heading: var(--text-h2);
+  --text-section-warm-link: var(--accent-primary);
+  --text-section-warm-link-hover: var(--interactive-hover);
+  --border-section-warm: var(--accent-border);
+  --border-section-accent: var(--accent-primary);
+  --hero-tagline-color: var(--text-muted);
+  --button-bg: var(--accent-primary);
+  --button-hover-bg: var(--interactive-hover-bg);
+  --button-text: var(--text-on-dark);
+  --button-hover-text: var(--text-on-dark);
+  --tag-bg: var(--accent-primary);
+  --tag-hover-bg: var(--interactive-hover-bg);
+  --tag-text: var(--text-on-dark);
+  --card-bg: var(--bg-card);
+  --card-border: var(--border-light);
+  --card-hover-border: var(--interactive-hover);
+  --card-heading-color: var(--text-body);
+  --card-text-color: var(--text-muted);
+  --bg-feature-card: var(--bg-card);
+  --text-feature-card: var(--text-body);
+  --text-feature-card-muted: var(--text-muted);
+  --border-feature-card: var(--border-light);
+  --border-feature-card-hover: var(--interactive-hover);
+  --bg-feature-band: var(--sage-deep);
+  /* The dark laid over a photograph so light text stays readable on top of it.
+     Kept separate from --overlay-dark, which is neutral black; this one takes
+     the theme's own darkest tone so scrims sit in the same family as the page. */
+  --bg-scrim: var(--sage-dark);
+  /* Surface behind an image tile — visible while the image loads, and around it
+     if the image does not fill the tile. Darker than the band tiles sit on, so
+     a tile still reads as a tile before its picture arrives. */
+  --bg-tile: var(--sage-dark);
+  /* Translucent scrim for text laid directly over a photograph, as in a
+     jumbotron in image mode. Dark enough to carry light text, sheer enough
+     that the picture still reads through it. */
+  --bg-scrim-sheer: color-mix(in srgb, var(--bg-scrim) 72%, transparent);
+  --text-feature-band: var(--text-on-dark);
+  --text-feature-band-muted: color-mix(in srgb, var(--text-on-dark) 74%, transparent);
+  --text-feature-band-link: var(--sage-pale);
+  --text-feature-band-link-hover: var(--white);
+  --bg-editorial-note: color-mix(in srgb, var(--accent-primary) 9%, var(--bg-page));
+  --border-editorial-note: var(--accent-border);
+  --text-lede: color-mix(in srgb, var(--text-body) 82%, var(--accent-primary));
+  --text-kicker: var(--accent-primary-dark);
+  --metadata-border: color-mix(in srgb, var(--accent-primary) 28%, transparent);
+
+  /* Text */
+  --text-body: var(--sage-dark);
+  --text-on-dark: var(--warm-white);
+  --text-muted: #666;
+
+  /* Accents & Interactive */
+  --accent-primary: var(--sage);
+  --accent-border: var(--golden-clay);
+  --interactive-hover: var(--amber);
+  --interactive-hover-bg: var(--interactive-hover);
+  --interactive-subtle: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  --interactive-subtle-hover: color-mix(in srgb, var(--interactive-hover) 18%, transparent);
+  /* The line under a text link: its weight and its style. A theme changes
+     these instead of restyling `a`, because a rule on `a` also reaches every
+     component that is built from a link. The line's colour is the accent. */
+  --link-underline-width: 1px;
+  --link-underline-style: dotted;
+
+  /* Status colors */
+  --success: #28a745;
+  --warning: #ffc107;
+  --warning-bg: #fff3cd;
+  --error: #dc3545;
+  --alert-accent: var(--info);
+
+  /* Heading colors — override these in themes to change heading hierarchy */
+  --text-h1: var(--golden-clay);
+  --text-h2: var(--sage);
+  --text-h3: var(--sage-deep);
+  --text-h4: var(--sage-dark);
+  --text-h5: var(--golden-clay-dark);
+
+  /* Utility */
+  --overlay-dark: rgba(0, 0, 0, 0.8);
+  --gallery-caption-rest: color-mix(in srgb, var(--overlay-dark) 82%, transparent);
+  --gallery-caption-active: color-mix(in srgb, var(--overlay-dark) 94%, transparent);
+  /* The caption strip of gallery-grid--strip. It borrows the warm band's pair,
+     which every theme keeps legible together, and lets a little of the
+     picture through so the strip does not sit on the tile as a solid block. */
+  --gallery-strip-bg: color-mix(in srgb, var(--bg-section-warm) 80%, transparent);
+  --gallery-strip-text: var(--text-section-warm);
+  --white: #ffffff;
+  /* Pure white, not the warm off-white of --text-on-dark. For text sitting on a
+     photograph or a near-black overlay, where the extra contrast is doing real
+     work and a warm tint reads as dirty. */
+  --text-on-photo: var(--white);
+  /* An input or panel that has to look like a writable surface, so it stays
+     white even on themes whose page background is tinted. */
+  --bg-field: var(--white);
+  --border-light: rgba(0, 0, 0, 0.1);
+  --border-medium: color-mix(in srgb, var(--text-body) 20%, transparent);
+  --border-on-dark: rgba(255, 255, 255, 0.2); /* Borders/dividers on dark backgrounds */
+  --accent-primary-dark: var(--sage-deep);     /* Darker accent for active/selected states */
+
+  /* Story maps. These are read by assets/js/story-map.js through
+     getComputedStyle rather than used in a rule, because Leaflet writes them
+     as SVG presentation attributes, where var() does not resolve. Changing
+     them here still changes the map — that indirection is the whole point. */
+  --map-route: var(--trail-red);               /* Route and boundary lines */
+  --map-place: var(--amber);                   /* Place markers */
+  --map-marker-edge: var(--sage-dark);         /* Outline around place markers */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 4px 12px color-mix(in srgb, var(--interactive-hover) 40%, transparent);
+
+  /* Fonts */
+  --font-heading: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Source Sans 3', sans-serif;
+  --font-serif: 'Lora', serif;
+  --font-mono: 'Fira Mono', 'Consolas', 'Menlo', monospace;
+
+  /* Visual story pacing */
+  --story-demo-height: clamp(24rem, 80vh, 48rem);
+  --story-sequence-view-height: 100vh;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  /* The profile rail (layout/profile-rail.html): how wide the column down the
+     left of every page is, on a site that turns it on. */
+  --profile-rail-width: clamp(17rem, 24vw, 22rem);
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 1s ease-in-out;
+
+  /* Footer */
+  --bg-footer: var(--sage);
+  --bg-footer-bottom: var(--sage-deep);
+  --text-footer-link: var(--warm-white);
+  --text-footer-bottom: var(--sage-pale);
+
+  /* Page headers */
+  --bg-page-header: #161618;
+  --page-header-grid-line: rgba(255, 255, 255, 1);
+  --page-header-divider-line: rgba(255, 255, 255, 0.12);
+  --page-header-divider-text: rgba(255, 255, 255, 0.28);
+  --page-header-subtitle: rgba(255, 255, 255, 0.70);
+  --page-header-caption: rgba(255, 255, 255, 0.75);
+  --page-header-caption-hover: rgba(255, 255, 255, 0.85);
+  --page-header-title-shadow: 0 1px 4px rgba(0, 0, 0, 0.6), 0 0 30px rgba(0, 0, 0, 0.35);
+  --page-header-subtitle-shadow: 0 1px 4px rgba(0, 0, 0, 0.75), 0 0 28px rgba(0, 0, 0, 0.45);
+  --page-header-section-title-shadow: 0 0 25px rgba(0, 0, 0, 0.95), 0 0 55px rgba(0, 0, 0, 0.75), 0 0 90px rgba(0, 0, 0, 0.45);
+  --page-header-top-scrim: rgba(0, 0, 0, 0.45);
+  --page-header-caption-scrim: rgba(0, 0, 0, 0.72);
+}
