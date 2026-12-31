@@ -268,6 +268,23 @@ main > .container {
   filter: grayscale(0.85) sepia(0.2) brightness(0.85);
 }
 
+/* On the homepage each picture fades in and rises a little as it scrolls into view.
+   The text never moves. Browsers without scroll-driven animation, and visitors who
+   ask for reduced motion, get the pictures as they are. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .header-studio--hero ~ main .feature-block-image {
+      animation: picture-arrives linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 90%;
+    }
+  }
+}
+
+@keyframes picture-arrives {
+  from { opacity: .1; transform: translateY(1.75rem); }
+}
+
 /* Woodcut filter — additional warmth for European woodcuts */
 .feature-block-image.filter-woodcut {
   filter: grayscale(0.85) sepia(0.3) brightness(0.85);
