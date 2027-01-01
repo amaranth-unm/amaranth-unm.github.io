@@ -14,6 +14,9 @@ header-image: /assets/images/headers/studio-in-august.jpg
 header-position: 47% 46%
 header-caption: "The studio’s worktable, big enough for a seminar, with VR headsets out and the 3D printer behind."
 header-color: true
+redirect_from:
+  - /about/equipment/photo-printer/
+  - /equipment/photo-printer/
 ---
 
 You’ll find us in Mesa Vista Hall 2068. Drop by during studio hours, with or without a project. Students, faculty, staff, and community members are all welcome.
